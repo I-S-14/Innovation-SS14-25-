@@ -1,0 +1,36 @@
+- type: tile
+  parent: [ BaseStationTile, FloorPlanetGrassLight ]
+  id: FloorPaleAstroGrass
+  name: tiles-pale-astro-grass
+  edgeSpritePriority: 0
+  indestructible: false
+  itemDrop: FloorTileItemPaleAstroGrass
+  tileRipResistance: 50
+
+- type: entity
+  parent: FloorTileItemAstroGrass
+  id: FloorTileItemPaleAstroGrass
+  name: pale astro-grass
+  components:
+  - type: Sprite
+    state: grasslight
+  - type: Item
+    heldPrefix: grasslight
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorPaleAstroGrass
+  - type: Stack
+    stackType: FloorTilePaleAstroGrass
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTilePaleAstroGrass
+  name: stack-pale-astro-grass-floor
+  spawn: FloorTileItemPaleAstroGrass
+
+- type: latheRecipe
+  parent: BaseFauxTileRecipe
+  id: FauxTilePaleAstroGrass
+  result: FloorTileItemPaleAstroGrass
+  iconPath: /Textures/_Lavaland/Tiles/Planet/LightGrass/grass.png
