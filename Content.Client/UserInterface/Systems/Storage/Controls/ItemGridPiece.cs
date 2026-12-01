@@ -9,7 +9,7 @@ using Robust.Client.Graphics;
 using Robust.Client.UserInterface;
 using Robust.Client.UserInterface.CustomControls;
 
-using Content.Client._IS14.Atmos; // IS14-change: retained pipe tint for stored item sprites.
+using Content.Client.Atmos.EntitySystems; // IS14-change: retained pipe tint for stored item sprites.
 
 namespace Content.Client.UserInterface.Systems.Storage.Controls;
 

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-using Content.Shared._IS14.Atmos; // IS14-change: shared pipe colors retain console notifications.
+using Content.Shared.Atmos.Piping; // IS14-change: shared pipe colors retain console notifications.
 using Content.Server.NodeContainer.EntitySystems;
 using Content.Server.NodeContainer.NodeGroups;
 using Content.Server.NodeContainer.Nodes;
