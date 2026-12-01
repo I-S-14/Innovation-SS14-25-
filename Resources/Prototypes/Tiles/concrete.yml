@@ -1,8 +1,14 @@
 - type: tile
   id: FloorConcrete
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  variants: 4
   parent: BaseStationTile
   name: tiles-concrete-tile
-  sprite: /Textures/Tiles/Concrete/concrete.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/Planet/Concrete/concrete.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemConcrete
@@ -12,10 +18,15 @@
 
 - type: tile
   id: FloorConcreteMono
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
   parent: BaseStationTile
   name: tiles-concrete-slab
-  sprite: /Textures/Tiles/Concrete/concrete-mono.png
-  variants: 2
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/Planet/Concrete/concrete_mono.png
+  variants: 4
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemConcreteMono
@@ -24,10 +35,15 @@
 
 - type: tile
   id: FloorConcreteSmooth
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
   parent: BaseStationTile
   name: tiles-concrete-smooth
-  sprite: /Textures/Tiles/Concrete/concrete-smooth.png
-  variants: 2
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/Planet/Concrete/concrete_smooth.png
+  variants: 4
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemConcreteSmooth

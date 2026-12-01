@@ -162,23 +162,41 @@
 
 - type: tile
   id: FloorSteelCheckerLight
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  variants: 4
   parent: BaseStationTile
   name: tiles-steel-floor-checker-light
-  sprite: /Textures/Tiles/Checker/checker-light.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/cafeteria.png
   itemDrop: FloorTileItemSteelCheckerLight
 
 - type: tile
   id: FloorSteelCheckerDark
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  variants: 4
   parent: BaseStationTile
   name: tiles-steel-floor-checker-dark
-  sprite: /Textures/Tiles/Checker/checker-dark.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/checker_dark.png
   itemDrop: FloorTileItemSteelCheckerDark
 
 - type: tile
   id: FloorWood
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  variants: 4
   parent: BaseStationTile
   name: tiles-wood
-  sprite: /Textures/Tiles/Wood/wood.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/wood.png
   footstepSounds:
     collection: FootstepWood
   barestepSounds:
@@ -200,7 +218,7 @@
   id: FloorLino
   parent: BaseStationTile
   name: tiles-linoleum-floor
-  sprite: /Textures/Tiles/lino.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/lino.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemLino
@@ -292,7 +310,7 @@
   id: FloorArcadeBlue
   parent: BaseStationTile
   name: tiles-blue-arcade-floor
-  sprite: /Textures/Tiles/arcadeblue.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/arcadeblue.png
   footstepSounds:
     collection: FootstepCarpet
   barestepSounds:
@@ -305,7 +323,7 @@
   id: FloorArcadeRed
   parent: BaseStationTile
   name: tiles-red-arcade-floor
-  sprite: /Textures/Tiles/arcadered.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/arcadered.png
   footstepSounds:
     collection: FootstepCarpet
   barestepSounds:
@@ -318,7 +336,7 @@
   id: FloorCarpetClown
   parent: BaseStationTile
   name: tiles-clown-carpet-floor
-  sprite: /Textures/Tiles/carpetclown.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/carpetclown.png
   footstepSounds:
     collection: FootstepCarpet
   barestepSounds:
@@ -331,7 +349,7 @@
   id: FloorCarpetOffice
   parent: BaseStationTile
   name: tiles-office-carpet-floor
-  sprite: /Textures/Tiles/carpetoffice.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/carpetoffice.png
   footstepSounds:
     collection: FootstepCarpet
   barestepSounds:
@@ -365,7 +383,7 @@
   id: FloorGold
   parent: BaseStationTile
   name: tiles-gold-tile
-  sprite: /Textures/Tiles/gold.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/gold.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemGold
@@ -375,7 +393,7 @@
   id: FloorSilver
   parent: BaseStationTile
   name: tiles-silver-tile
-  sprite: /Textures/Tiles/silver.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/silver.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemSilver
@@ -425,9 +443,15 @@
 
 - type: tile
   id: FloorTechMaint3
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  variants: 4
   parent: BaseStationTile
   name: tiles-techmaint3-floor
-  sprite: /Textures/Tiles/grating-maint.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/grating_maint.png
   footstepSounds:
     collection: FootstepHull
   itemDrop: FloorTileItemGratingMaint
@@ -435,9 +459,15 @@
 
 - type: tile
   id: FloorWoodTile
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  variants: 4
   parent: BaseStationTile
   name: tiles-wood2
-  sprite: /Textures/Tiles/Wood/wood-tile.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/wood_tile.png
   footstepSounds:
     collection: FootstepWood
   barestepSounds:
@@ -460,9 +490,15 @@
 
 - type: tile
   id: FloorWoodLarge
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  variants: 4
   parent: BaseStationTile
   name: tiles-wood-large
-  sprite: /Textures/Tiles/Wood/wood-large.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/wood_large.png
   footstepSounds:
     collection: FootstepWood
   barestepSounds:

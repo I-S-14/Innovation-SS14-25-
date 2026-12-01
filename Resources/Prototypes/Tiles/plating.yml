@@ -68,7 +68,7 @@
   id: PlatingAsteroid
   parent: BasePlating
   name: tiles-asteroid-plating
-  sprite: /Textures/Tiles/Asteroid/asteroid_plating.png
+  sprite: /Textures/Tiles/Asteroid/asteroid-plating.png
   # Goobstation - Fireaxe plating prying
   deconstructTools: [ Axing ]
   deconstructTimeMultiplier: 5 # Goobstation

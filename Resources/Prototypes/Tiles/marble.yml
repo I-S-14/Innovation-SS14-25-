@@ -1,9 +1,18 @@
 - type: tile
   id: FloorWhiteMarble
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
   parent: BaseStationTile
   name: tiles-white-marble
-  sprite: /Textures/Tiles/Marble/white-marble.png
-  variants: 6
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/white_marble.png
+  variants: 8
   footstepSounds:
     collection: FootstepTile
   friction: 0.8
@@ -19,10 +28,19 @@
 
 - type: tile
   id: FloorDarkMarble
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
   parent: FloorWhiteMarble
   name: tiles-dark-marble
-  sprite: /Textures/Tiles/Marble/dark-marble.png
-  variants: 6
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/dark_marble.png
+  variants: 8
   itemDrop: FloorTileItemDarkMarble
 
 - type: tile

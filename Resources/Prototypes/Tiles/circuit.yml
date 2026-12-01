@@ -3,8 +3,7 @@
   tileRipResistance: 225 # IS14: Goob tile balance belongs on the tile, not its lathe recipe.
   parent: BaseStationTile
   name: tiles-green-circuit-floor
-  sprite: /Textures/Tiles/Circuit/circuit-green.png
-  variants: 2
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/green_circuit.png
   footstepSounds:
     collection: FootstepHull
   itemDrop: FloorTileItemGCircuit
@@ -14,8 +13,7 @@
   tileRipResistance: 225 # IS14: retain Goob circuit-floor resistance.
   parent: BaseStationTile
   name: tiles-blue-circuit-floor
-  sprite: /Textures/Tiles/Circuit/circuit-blue.png
-  variants: 2
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/blue_circuit.png
   footstepSounds:
     collection: FootstepHull
   itemDrop: FloorTileItemBCircuit
@@ -24,8 +22,7 @@
   id: FloorRedCircuit
   parent: BaseStationTile
   name: tiles-red-circuit-floor
-  sprite: /Textures/Tiles/Circuit/circuit-red.png
-  variants: 2
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/red_circuit.png
   footstepSounds:
     collection: FootstepHull
   itemDrop: FloorTileItemRCircuit
