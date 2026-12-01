@@ -59,7 +59,7 @@
 - type: startingGear
   id: ChiefEngineerGear
   equipment:
-    id: CEPDA
+    id: IS14_PdaCE
     eyes: ClothingEyesGlassesMeson
     ears: ClothingHeadsetAltEngineering # Goobstation
     belt: ClothingBeltUtilityEngineering

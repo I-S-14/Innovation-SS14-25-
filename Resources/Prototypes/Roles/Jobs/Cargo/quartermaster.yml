@@ -58,7 +58,7 @@
 - type: startingGear
   id: QuartermasterGear
   equipment:
-    id: QuartermasterPDA
+    id: IS14_PdaQM
 #   belt: BoxFolderClipboardThreePapers # IS14-edit: moved to the IS14QmBelt loadout group
     ears: ClothingHeadsetAltCargo # Goobstation
     pocket1: AppraisalTool

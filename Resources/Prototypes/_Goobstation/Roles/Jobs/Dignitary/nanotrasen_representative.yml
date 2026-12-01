@@ -2,6 +2,7 @@
 
 - type: job
   id: NanotrasenRepresentative
+  setPreference: false # IS14: only the IS14 roster is selectable.
   name: job-name-ntr
   description: job-description-ntr
   playTimeTracker: JobNanotrasenRepresentative

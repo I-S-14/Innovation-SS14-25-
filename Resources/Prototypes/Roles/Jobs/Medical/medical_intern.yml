@@ -34,7 +34,7 @@
   id: MedicalInternGear
   equipment:
     shoes: ClothingShoesColorWhite
-    id: MedicalInternPDA
+    id: IS14_PdaIntern
     ears: ClothingHeadsetMedical
     pocket2: BookMedicalReferenceBook
 

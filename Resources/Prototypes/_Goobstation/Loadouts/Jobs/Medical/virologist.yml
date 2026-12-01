@@ -45,7 +45,7 @@
 - type: loadout
   id: VirologistPDA
   equipment:
-    id: VirologistPDA
+    id: IS14_PdaDoctor
 
 # Envirosuit Helmet
 - type: loadout

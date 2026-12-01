@@ -33,7 +33,7 @@
 - type: startingGear
   id: ChemistGear
   equipment:
-    id: ChemistryPDA
+    id: IS14_PdaPharmacist
     ears: ClothingHeadsetMedical
     belt: ChemBagFilled
     pocket1: HandLabeler

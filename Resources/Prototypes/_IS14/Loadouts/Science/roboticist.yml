@@ -106,7 +106,7 @@
 - type: loadout
   id: IS14RoboticistPDA
   equipment:
-    id: RoboticistPDA
+    id: IS14_PdaRoboticist
 
 - type: loadout
   id: IS14RoboticistWintercoat

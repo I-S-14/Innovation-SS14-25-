@@ -2,6 +2,7 @@
 
 - type: job
   id: Brigmedic
+  setPreference: false # IS14: only the IS14 roster is selectable.
   name: job-name-brigmedic
   description: job-description-brigmedic
   playTimeTracker: JobBrigmedic

@@ -134,7 +134,7 @@
 - type: loadout
   id: MedicalDoctorPDA
   equipment:
-    id: MedicalPDA
+    id: IS14_PdaDoctor
 
 # IS14 Edit - Senior loadout закомментирован
 #- type: loadout

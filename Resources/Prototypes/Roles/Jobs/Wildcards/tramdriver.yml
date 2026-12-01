@@ -1,5 +1,6 @@
 - type: job
   id: TramDriver
+  setPreference: false # IS14: only the IS14 roster is selectable.
   name: job-name-tram-driver
   description: job-description-tram-driver
   playTimeTracker: JobTramDriver

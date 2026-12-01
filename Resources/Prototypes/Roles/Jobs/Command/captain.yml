@@ -63,7 +63,7 @@
    # shoes: ClothingShoesBootsLaceup - Goobstation
     eyes: ClothingEyesGlassesCommand
     #gloves: ClothingHandsGlovesCaptain - Goobstation, moved to loadouts
-    id: CaptainPDA
+    id: IS14_PdaCaptain
     ears: ClothingHeadsetAltCommand
   storage:
     back:

@@ -1,5 +1,6 @@
 - type: job
   id: Surgeon
+  setPreference: false # IS14: only the IS14 roster is selectable.
   name: job-name-surgeon
   description: job-description-surgeon
   playTimeTracker: JobSurgeon

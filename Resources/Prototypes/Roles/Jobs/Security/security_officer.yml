@@ -2,6 +2,7 @@
 
 - type: job
   id: SecurityOfficer
+  setPreference: false # IS14: only the IS14 roster is selectable.
   name: job-name-security
   description: job-description-security
   playTimeTracker: JobSecurityOfficer

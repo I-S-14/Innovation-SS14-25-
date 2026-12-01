@@ -39,7 +39,7 @@
     neck: ExecutiveIDCard # Goobstation - Executive Access!
     gloves: ClothingHandsGlovesColorPurple
     outerClothing: ClothingOuterHardsuitERTJanitor
-    id: ERTJanitorPDA
+    id: IS14_PdaIntelOfficer
     ears: ClothingHeadsetAltCentCom
     belt: ClothingBeltMilitaryWebbingERT # Goobstation fuck it
     pocket2: CombatKnife

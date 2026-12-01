@@ -19,7 +19,7 @@
   id: ReporterGear
   equipment:
     shoes: ClothingShoesColorWhite
-    id: ReporterPDA
+    id: IS14_PdaCorrespondent
     ears: ClothingHeadsetService
   storage: # DeltaV: Give reporters tape recording equipment
     back:

@@ -75,7 +75,7 @@
   equipment:
     eyes: ClothingEyesGlassesBSO
     #gloves: ClothingHandsGlovesCombat - Goobstation, moved to loadouts
-    id: BlueshieldPDA
+    id: IS14_PdaOfficerMOCO
     ears: ClothingHeadsetAltBlueshield
     belt: ClothingBeltMilitaryWebbingFilled
     pocket1: UniqueBlueshieldOfficerLockerTeleporter

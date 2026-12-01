@@ -26,7 +26,6 @@
             # cargo
             Quartermaster: [ 1, 1 ]
             SalvageSpecialist: [ 2, 2 ]
-            ShaftMiner: [ 2, 2 ]
             CargoTechnician: [ 3, 3 ]
             # engineering
             ChiefEngineer: [ 1, 1 ]
@@ -67,7 +66,6 @@
             Musician: [ 1, 2 ]
             ServiceWorker: [ 2, 2 ]
             Passenger: [ -1, -1 ]
-            RadioHost: [ 1, 1 ]
             # silicon
             StationAi: [ 1, 1 ]
             Borg: [ 2, 2 ]

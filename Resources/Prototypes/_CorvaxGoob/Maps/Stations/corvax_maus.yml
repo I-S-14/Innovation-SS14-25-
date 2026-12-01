@@ -27,7 +27,6 @@
             Quartermaster: [ 1, 1 ]
             SalvageSpecialist: [ 2, 2 ]
             CargoTechnician: [ 2, 2 ]
-            ShaftMiner: [ 2, 2 ]
             # engineering
             ChiefEngineer: [ 1, 1 ]
             AtmosphericTechnician: [ 2, 3 ]
@@ -69,7 +68,6 @@
             Reporter: [ 1, 1 ]
             ServiceWorker: [ 2, 2 ]
             Passenger: [ -1, -1 ]
-            RadioHost: [ 1, 1 ]
             # silicon
             StationAi: [ 1, 1 ]
             Borg: [ 1, 2 ] # Goob

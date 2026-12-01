@@ -25,7 +25,7 @@
   id: ResearchAssistantGear
   equipment:
     shoes: ClothingShoesColorWhite
-    id: ResearchAssistantPDA
+    id: IS14_PdaResearchAssistant
     ears: ClothingHeadsetScience
     pocket2: BookScientistsGuidebook
   #storage:
