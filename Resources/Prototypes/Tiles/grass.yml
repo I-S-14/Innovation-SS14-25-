@@ -50,15 +50,8 @@
 - type: tile
   id: FloorGrassJungle
   name: tiles-jungle-grass-floor
-  sprite: /Textures/Tiles/grassjungle.png
-  # Corvax-Goob-GrassResprite-start
-  variants: 4
-  placementVariants:
-  - 1.0
-  - 1.0
-  - 1.0
-  - 1.0
-  # Corvax-Goob-GrassResprite-end
+  sprite: /Textures/Tiles/GrassJungle/grass.png
+  variants: 6
   edgeSpritePriority: 4
   edgeSprites:
     SouthEast: /Textures/Tiles/GrassJungle/single_edge_SE.png
