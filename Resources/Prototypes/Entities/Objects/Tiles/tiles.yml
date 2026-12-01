@@ -1025,6 +1025,7 @@
   id: FloorTileItemGold
   components:
   - type: Sprite
+    sprite: _IS14/Objects/Tiles/precious.rsi
     state: gold
   - type: Item
     heldPrefix: gold
@@ -1046,6 +1047,7 @@
   id: FloorTileItemSilver
   components:
   - type: Sprite
+    sprite: _IS14/Objects/Tiles/precious.rsi
     state: silver
   - type: Item
     heldPrefix: silver

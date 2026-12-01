@@ -11,6 +11,8 @@
   parent: FloorTileItemGold
   name: gold rich tile
   components:
+  - type: Sprite
+    sprite: Objects/Tiles/tile.rsi
   - type: FloorTile
     outputs:
     - Plating
@@ -38,6 +40,8 @@
   parent: FloorTileItemSilver
   name: silver rich tile
   components:
+  - type: Sprite
+    sprite: Objects/Tiles/tile.rsi
   - type: FloorTile
     outputs:
     - Plating
