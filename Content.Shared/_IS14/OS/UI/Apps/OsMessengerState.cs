@@ -16,7 +16,7 @@ public sealed class OsMessengerState : IS14OsAppState
 
     public List<OsChatSummary> Chats = new();
 
-    /// <summary>Everyone on the station running the messenger. Populated only on the directory tab.</summary>
+    /// <summary>Crew-issued devices on the station. Populated only on the directory tab.</summary>
     public List<OsDirectoryEntry>? Directory;
 
     public string? OpenChat;
@@ -27,11 +27,9 @@ public sealed class OsMessengerState : IS14OsAppState
     public List<OsFileMeta> Files = new();
 
     /// <summary>
-    ///     Bytes of the one attached photo the client asked for, so it can be drawn inside its
-    ///     message bubble. Exactly one payload per update: a transcript full of photos would
-    ///     otherwise push a megabyte every time somebody typed.
+    ///     Only the attachment explicitly opened by the reader, without saving it.
     /// </summary>
-    public OsFilePayload? Photo;
+    public OsFilePayload? AttachmentPayload;
 
     public bool Muted;
     public string? Error;
@@ -64,6 +62,8 @@ public sealed class OsChatMessage
 
     /// <summary>Metadata of an attached file. The bytes are fetched separately, on demand.</summary>
     public OsFileMeta? Attachment;
+
+    public bool Downloaded;
 }
 
 [Serializable, NetSerializable]
@@ -95,15 +95,25 @@ public sealed class OsMessengerSendEvent : IS14OsAppEvent
 }
 
 /// <summary>
-///     Asks for the bytes of one photo attachment in the open chat. The client walks the
-///     transcript one photo at a time and stops asking once it has them all.
+///     Opens one attachment in the current chat without saving it to device storage.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class OsMessengerViewPhotoEvent : IS14OsAppEvent
+public sealed class OsMessengerOpenAttachmentEvent : IS14OsAppEvent
 {
     public int? File;
 
-    public OsMessengerViewPhotoEvent(int? file)
+    public OsMessengerOpenAttachmentEvent(int? file)
+    {
+        File = file;
+    }
+}
+
+[Serializable, NetSerializable]
+public sealed class OsMessengerDownloadAttachmentEvent : IS14OsAppEvent
+{
+    public int File;
+
+    public OsMessengerDownloadAttachmentEvent(int file)
     {
         File = file;
     }

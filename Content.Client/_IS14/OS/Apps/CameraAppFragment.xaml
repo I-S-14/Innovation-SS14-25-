@@ -7,7 +7,7 @@
          drags the window or pokes the world behind the picture. -->
     <PanelContainer Name="ViewPanel" HorizontalExpand="True" VerticalExpand="True" Margin="0 0 4 0">
         <viewport:ScalingViewport Name="View" HorizontalExpand="True" VerticalExpand="True"
-                                  MouseFilter="Ignore" />
+                                  StretchMode="Nearest" MouseFilter="Ignore" />
         <controls:DragSurface Name="ViewDrag" HorizontalExpand="True" VerticalExpand="True" />
     </PanelContainer>
 

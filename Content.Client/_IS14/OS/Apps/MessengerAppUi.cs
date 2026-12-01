@@ -42,7 +42,8 @@ public sealed class MessengerAppUi : IS14OsAppUi
         Fragment.OnDeleteChat += address => SendAppEvent(AppId, new OsMessengerDeleteChatEvent(address));
         Fragment.OnSend += (address, text, file) =>
             SendAppEvent(AppId, new OsMessengerSendEvent(address, text, file));
-        Fragment.OnViewPhoto += file => SendAppEvent(AppId, new OsMessengerViewPhotoEvent(file));
+        Fragment.OnOpenAttachment += file => SendAppEvent(AppId, new OsMessengerOpenAttachmentEvent(file));
+        Fragment.OnDownloadAttachment += file => SendAppEvent(AppId, new OsMessengerDownloadAttachmentEvent(file));
     }
 
     public override void UpdateState(IS14OsAppState state)
@@ -83,16 +84,14 @@ public sealed partial class MessengerAppFragment : BoxContainer
     private int? _attachment;
     private bool _pickingAttachment;
 
-    private int? _photoRequest;
-    private int _photoMisses;
-    private OsMessengerState? _photoAccounted;
 
     public event Action<string?>? OnOpenChat;
     public event Action<bool>? OnDirectory;
     public event Action? OnMute;
     public event Action<string>? OnDeleteChat;
     public event Action<string, string, int?>? OnSend;
-    public event Action<int?>? OnViewPhoto;
+    public event Action<int?>? OnOpenAttachment;
+    public event Action<int>? OnDownloadAttachment;
 
     public MessengerAppFragment()
     {
@@ -302,81 +301,28 @@ public sealed partial class MessengerAppFragment : BoxContainer
 
         MessageScroll.SetScrollValue(new Vector2(0, float.MaxValue));
 
-        RequestNextPhoto(state);
     }
 
     #region Photos
 
-    /// <summary>Decodes whatever payload the server sent along with this update, if any.</summary>
+    /// <summary>Decode only the photo explicitly opened by the reader.</summary>
     private void TakePhoto(OsMessengerState state)
     {
-        if (state.Photo is { } payload)
+        if (state.AttachmentPayload is not { Data: { } data } payload || _photos.ContainsKey(payload.Id))
+            return;
+
+        if (_photos.Count >= MaxCachedPhotos)
+            _photos.Clear();
+
+        try
         {
-            _photoMisses = 0;
-
-            if (_photoRequest == payload.Id)
-                _photoRequest = null;
-
-            if (_photos.ContainsKey(payload.Id))
-                return;
-
-            // A gallery-heavy conversation would otherwise pile up textures for the whole session.
-            if (_photos.Count >= MaxCachedPhotos)
-                _photos.Clear();
-
-            try
-            {
-                using var stream = new MemoryStream(payload.Data ?? Array.Empty<byte>());
-                _photos[payload.Id] = Texture.LoadFromPNGStream(stream);
-            }
-            catch (Exception)
-            {
-                // A corrupt or hostile payload must not take the chat down with it.
-                _photos[payload.Id] = null;
-            }
-
-            return;
+            using var stream = new MemoryStream(data);
+            _photos[payload.Id] = Texture.LoadFromPNGStream(stream);
         }
-
-        if (_photoRequest is not { } pending || ReferenceEquals(state, _photoAccounted))
-            return;
-
-        _photoAccounted = state;
-
-        // We asked and got nothing back twice running, so the file is gone. Remember that,
-        // or the app would ask for it again on every single update.
-        if (++_photoMisses < 2)
-            return;
-
-        _photos[pending] = null;
-        _photoRequest = null;
-        _photoMisses = 0;
-    }
-
-    /// <summary>
-    ///     Pulls the transcript's photos down one at a time. Asking for all of them at once
-    ///     would mean a megabyte of PNG in a single state push.
-    /// </summary>
-    private void RequestNextPhoto(OsMessengerState state)
-    {
-        if (_photoRequest != null)
-            return;
-
-        foreach (var message in state.Messages)
+        catch (Exception)
         {
-            if (message.Attachment is not { Kind: OsFileKind.Photo } photo || _photos.ContainsKey(photo.Id))
-                continue;
-
-            _photoRequest = photo.Id;
-            _photoMisses = 0;
-            OnViewPhoto?.Invoke(photo.Id);
-            return;
+            _photos[payload.Id] = null;
         }
-
-        // Everything is on hand: drop the server's request so it stops attaching the last
-        // photo to every update from here on.
-        if (state.Photo != null)
-            OnViewPhoto?.Invoke(null);
     }
 
     private Control BuildPhoto(OsFileMeta attachment)
@@ -448,10 +394,53 @@ public sealed partial class MessengerAppFragment : BoxContainer
 
             box.AddChild(chip);
 
-            // A photo is the message: show it here rather than making the reader go dig it
-            // out of the file manager.
-            if (attachment.Kind == OsFileKind.Photo)
-                box.AddChild(BuildPhoto(attachment));
+            var actions = new BoxContainer { Orientation = LayoutOrientation.Horizontal };
+            var download = new IconTile
+            {
+                Palette = _palette,
+                Compact = true,
+                Caption = Loc.GetString(message.Downloaded
+                    ? "is14-os-messenger-downloaded"
+                    : "is14-os-messenger-download"),
+                Disabled = message.Downloaded,
+                Margin = new Thickness(0, 0, 4, 0),
+            };
+            download.OnPressed += _ => OnDownloadAttachment?.Invoke(attachment.Id);
+            actions.AddChild(download);
+
+            var open = new IconTile
+            {
+                Palette = _palette,
+                Compact = true,
+                Caption = Loc.GetString("is14-os-messenger-open"),
+            };
+            open.OnPressed += _ => OnOpenAttachment?.Invoke(
+                _state?.AttachmentPayload?.Id == attachment.Id ? null : attachment.Id);
+            actions.AddChild(open);
+            box.AddChild(actions);
+
+            if (_state?.AttachmentPayload is { } payload && payload.Id == attachment.Id)
+            {
+                if (attachment.Kind == OsFileKind.Photo)
+                    box.AddChild(BuildPhoto(attachment));
+                else
+                {
+                    var contents = new RichTextLabel();
+                    var text = payload.Text ?? string.Empty;
+                    FormattedMessage document;
+                    try
+                    {
+                        document = FormattedMessage.FromMarkupPermissive(text);
+                    }
+                    catch (Exception)
+                    {
+                        document = FormattedMessage.FromUnformatted(text);
+                    }
+
+                    contents.SetMessage(document, _palette.Text);
+                    box.AddChild(contents);
+                }
+            }
         }
 
         if (message.Text.Length > 0)

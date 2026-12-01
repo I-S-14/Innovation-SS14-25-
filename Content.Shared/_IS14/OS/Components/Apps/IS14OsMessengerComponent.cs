@@ -1,4 +1,5 @@
 using Robust.Shared.Audio;
+using Content.Shared._IS14.OS.Files;
 
 namespace Content.Shared._IS14.OS.Components.Apps;
 
@@ -9,6 +10,14 @@ namespace Content.Shared._IS14.OS.Components.Apps;
 [RegisterComponent]
 public sealed partial class IS14OsMessengerComponent : Component
 {
+    /// <summary>Station that issued this device to a round-start or late-joining crew member.</summary>
+    [ViewVariables]
+    public EntityUid? DirectoryStation;
+
+    /// <summary>Crew member this device was issued to, including devices without an ID slot.</summary>
+    [ViewVariables]
+    public string? DirectoryName;
+
     /// <summary>Conversations keyed by the other device's network address.</summary>
     [DataField]
     public Dictionary<string, OsChatLog> Chats = new();
@@ -20,12 +29,13 @@ public sealed partial class IS14OsMessengerComponent : Component
     [ViewVariables]
     public bool ShowDirectory;
 
-    /// <summary>
-    ///     File the client is currently asking the bytes of, so a photo can be drawn inside its
-    ///     bubble. One at a time, and never persisted — a request, not state.
-    /// </summary>
+    /// <summary>Attachment explicitly opened by the reader. Never saved to device storage.</summary>
     [ViewVariables]
-    public int? ViewPhoto;
+    public int? ViewAttachment;
+
+    /// <summary>Negative IDs distinguish chat attachments from files in device storage.</summary>
+    [DataField]
+    public int NextAttachmentId = -1;
 
     [DataField]
     public bool Muted;
@@ -88,4 +98,8 @@ public sealed partial class OsChatEntry
     /// <summary>Id of the attached file on *this* device, once it has been copied over.</summary>
     [DataField]
     public int? Attachment;
+
+    /// <summary>Snapshot offered in the chat; saved to device storage only on request.</summary>
+    [DataField]
+    public OsFile? OfferedAttachment;
 }

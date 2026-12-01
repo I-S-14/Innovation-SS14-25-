@@ -10,6 +10,7 @@ using Content.Shared._IS14.OS.UI;
 using Content.Shared._IS14.OS.UI.Apps;
 using Content.Shared.Access.Components;
 using Content.Shared.DeviceNetwork.Components;
+using Content.Shared.GameTicking;
 using Content.Shared.PDA;
 using Content.Shared.PDA.Ringer;
 using Robust.Server.GameObjects;
@@ -51,6 +52,31 @@ public sealed class IS14OsMessengerSystem : EntitySystem
         SubscribeLocalEvent<IS14OsMessengerComponent, OsAppEventRaised>(OnAppEvent);
 
         SubscribeNetworkEvent<OsMessengerOpenRequest>(OnOpenRequest);
+        SubscribeLocalEvent<PlayerSpawnCompleteEvent>(OnPlayerSpawned);
+    }
+
+    private void OnPlayerSpawned(PlayerSpawnCompleteEvent args)
+    {
+        if (args.JobId == null)
+            return;
+
+        // Register issued equipment, including laptops and devices inside bags. Merely
+        // spawning a spare PDA on the station must not add it to the crew directory.
+        var query = EntityQueryEnumerator<IS14OsMessengerComponent>();
+        while (query.MoveNext(out var uid, out var messenger))
+        {
+            var current = uid;
+            while (_container.TryGetContainingContainer((current, null), out var container))
+            {
+                current = container.Owner;
+                if (current != args.Mob)
+                    continue;
+
+                messenger.DirectoryStation = args.Station;
+                messenger.DirectoryName = args.Profile.Name;
+                break;
+            }
+        }
     }
 
     #region State
@@ -81,7 +107,7 @@ public sealed class IS14OsMessengerSystem : EntitySystem
                 Unread = chat.Unread,
                 Preview = last == null
                     ? string.Empty
-                    : last.Attachment != null && last.Text.Length == 0
+                    : (last.OfferedAttachment != null || last.Attachment != null) && last.Text.Length == 0
                         ? Loc.GetString("is14-os-messenger-preview-attachment")
                         : last.Text,
             });
@@ -98,7 +124,8 @@ public sealed class IS14OsMessengerSystem : EntitySystem
 
             foreach (var entry in log.Messages)
             {
-                var file = entry.Attachment is { } id && memory != null ? _files.Get(memory, id) : null;
+                var saved = entry.Attachment is { } id && memory != null ? _files.Get(memory, id) : null;
+                var file = entry.OfferedAttachment ?? saved;
 
                 state.Messages.Add(new OsChatMessage
                 {
@@ -106,17 +133,19 @@ public sealed class IS14OsMessengerSystem : EntitySystem
                     Text = entry.Text,
                     Time = entry.Time,
                     Attachment = file?.ToMeta(),
+                    Downloaded = saved != null,
                 });
 
-                // The bytes only leave the server for the one photo the client asked about, and
+                // The payload only leaves the server after an explicit open request, and
                 // only if it really is hanging in this conversation.
-                if (file == null || file.Id != ent.Comp.ViewPhoto || file.Kind != OsFileKind.Photo)
+                if (file == null || file.Id != ent.Comp.ViewAttachment)
                     continue;
 
-                state.Photo = new OsFilePayload
+                state.AttachmentPayload = new OsFilePayload
                 {
                     Id = file.Id,
                     Data = file.Data,
+                    Text = file.Text,
                 };
             }
         }
@@ -134,7 +163,7 @@ public sealed class IS14OsMessengerSystem : EntitySystem
     }
 
     /// <summary>
-    ///     Everyone on the same station running the messenger. This is the phone book: without
+    ///     Crew-issued devices on the same station running the messenger. This is the phone book: without
     ///     it nobody could ever start a conversation, since addresses are not printed anywhere.
     /// </summary>
     private List<OsDirectoryEntry> BuildDirectory(EntityUid self)
@@ -143,16 +172,19 @@ public sealed class IS14OsMessengerSystem : EntitySystem
         var station = _station.GetOwningStation(self);
         var selfAddress = GetAddress(self);
 
+        if (station == null)
+            return result;
+
         var query = EntityQueryEnumerator<IS14OsMessengerComponent, DeviceNetworkComponent>();
-        while (query.MoveNext(out var uid, out _, out var network))
+        while (query.MoveNext(out var uid, out var messenger, out var network))
         {
             if (uid == self || network.Address == Content.Shared.DeviceNetwork.DeviceAddress.Invalid || Content.Shared.DeviceNetwork.DeviceLocalizationHelpers.GetAddressFromId(network) == selfAddress)
                 continue;
 
-            if (_station.GetOwningStation(uid) != station)
+            if (messenger.DirectoryStation != station || _station.GetOwningStation(uid) != station)
                 continue;
 
-            var name = GetOwnerName(uid);
+            var name = messenger.DirectoryName;
             if (string.IsNullOrEmpty(name))
                 continue;
 
@@ -182,15 +214,20 @@ public sealed class IS14OsMessengerSystem : EntitySystem
             case OsMessengerOpenChatEvent open:
                 ent.Comp.OpenChat = open.Address;
                 ent.Comp.Error = null;
-                ent.Comp.ViewPhoto = null;
+                ent.Comp.ViewAttachment = null;
 
                 if (open.Address != null && ent.Comp.Chats.TryGetValue(open.Address, out var log))
                     log.Unread = false;
 
                 break;
 
-            case OsMessengerViewPhotoEvent photo:
-                ent.Comp.ViewPhoto = photo.File;
+            case OsMessengerOpenAttachmentEvent attachment:
+                ent.Comp.Error = null;
+                ent.Comp.ViewAttachment = attachment.File;
+                break;
+
+            case OsMessengerDownloadAttachmentEvent download:
+                DownloadAttachment(ent, download.File);
                 break;
 
             case OsMessengerDirectoryEvent directory:
@@ -239,9 +276,9 @@ public sealed class IS14OsMessengerSystem : EntitySystem
         }
 
         OsFile? attachment = null;
-        if (send.Attachment is { } fileId && TryComp(ent, out IS14OsMemoryComponent? ownMemory))
+        if (send.Attachment is { } fileId)
         {
-            attachment = _files.Get(ownMemory, fileId);
+            attachment = TryComp(ent, out IS14OsMemoryComponent? ownMemory) ? _files.Get(ownMemory, fileId) : null;
             if (attachment == null)
             {
                 ent.Comp.Error = "is14-os-messenger-no-file";
@@ -256,28 +293,6 @@ public sealed class IS14OsMessengerSystem : EntitySystem
             return;
         }
 
-        // Deliver first: if the recipient has no room for the attachment the sender should be
-        // told, rather than believing a photo arrived that never did.
-        int? deliveredAttachment = null;
-        if (attachment != null)
-        {
-            if (!TryComp(target, out IS14OsDeviceComponent? targetDevice)
-                || !TryComp(target, out IS14OsMemoryComponent? targetMemory))
-            {
-                ent.Comp.Error = "is14-os-messenger-unreachable";
-                return;
-            }
-
-            var copy = _files.Copy((target, targetDevice, targetMemory), attachment);
-            if (copy == null)
-            {
-                ent.Comp.Error = "is14-os-messenger-their-memory";
-                return;
-            }
-
-            deliveredAttachment = copy.Id;
-        }
-
         ent.Comp.LastSend = _timing.CurTime;
 
         Append(ent, send.Address, GetOwnerName(target), GetOwnerJob(target), new OsChatEntry
@@ -286,6 +301,7 @@ public sealed class IS14OsMessengerSystem : EntitySystem
             Text = text,
             Time = _timing.CurTime,
             Attachment = send.Attachment,
+            OfferedAttachment = Snapshot(ent.Comp, attachment),
         });
 
         var targetMessenger = Comp<IS14OsMessengerComponent>(target);
@@ -294,14 +310,62 @@ public sealed class IS14OsMessengerSystem : EntitySystem
             Outgoing = false,
             Text = text,
             Time = _timing.CurTime,
-            Attachment = deliveredAttachment,
+            OfferedAttachment = Snapshot(targetMessenger, attachment),
         });
 
-        Notify((target, targetMessenger), ownAddress, GetOwnerName(ent), text, deliveredAttachment != null);
+        Notify((target, targetMessenger), ownAddress, GetOwnerName(ent), text, attachment != null);
         _os.UpdateUi(target);
     }
 
     #endregion
+
+    private static OsFile? Snapshot(IS14OsMessengerComponent messenger, OsFile? source)
+    {
+        if (source == null)
+            return null;
+
+        // Payloads are immutable. Retain the sent version even if the original is edited or deleted.
+        return new OsFile
+        {
+            Id = messenger.NextAttachmentId--,
+            Name = source.Name,
+            Kind = source.Kind,
+            Size = source.Size,
+            Created = source.Created,
+            Author = source.Author,
+            Text = source.Text,
+            Data = source.Data,
+        };
+    }
+
+    private void DownloadAttachment(Entity<IS14OsMessengerComponent> ent, int attachmentId)
+    {
+        ent.Comp.Error = null;
+        // Resolve only attachments actually present in this device's open conversation.
+        if (ent.Comp.OpenChat is not { } address || !ent.Comp.Chats.TryGetValue(address, out var chat))
+            return;
+
+        var entry = chat.Messages.FirstOrDefault(message => message.OfferedAttachment?.Id == attachmentId);
+        if (entry?.OfferedAttachment is not { } file
+            || !TryComp(ent, out IS14OsDeviceComponent? device)
+            || !TryComp(ent, out IS14OsMemoryComponent? memory))
+        {
+            ent.Comp.Error = "is14-os-messenger-no-file";
+            return;
+        }
+
+        // Repeated presses must not save multiple copies of the same attachment.
+        if (entry.Attachment is { } saved && _files.Get(memory, saved) != null)
+            return;
+
+        if (_files.Copy((ent.Owner, device, memory), file) is not { } copy)
+        {
+            ent.Comp.Error = "is14-os-messenger-no-memory";
+            return;
+        }
+
+        entry.Attachment = copy.Id;
+    }
 
     private void Append(Entity<IS14OsMessengerComponent> ent,
         string address,
@@ -421,7 +485,7 @@ public sealed class IS14OsMessengerSystem : EntitySystem
 
         messenger.OpenChat = msg.Address;
         messenger.Error = null;
-        messenger.ViewPhoto = null;
+        messenger.ViewAttachment = null;
 
         if (messenger.Chats.TryGetValue(msg.Address, out var log))
             log.Unread = false;

@@ -78,7 +78,7 @@ public sealed class IS14OsFileSystem : EntitySystem
         return null;
     }
 
-    /// <summary>Copies a file onto another device — how an attachment actually arrives.</summary>
+    /// <summary>Stores a copy of a file, including an attachment the reader chose to download.</summary>
     public OsFile? Copy(Entity<IS14OsDeviceComponent, IS14OsMemoryComponent> target, OsFile source)
     {
         return TryAdd(target,
