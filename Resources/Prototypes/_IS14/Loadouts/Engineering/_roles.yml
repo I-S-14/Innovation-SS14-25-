@@ -4,6 +4,7 @@
   id: JobChiefEngineer
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - SurvivalExtended
   - Trinkets
@@ -32,6 +33,7 @@
   id: JobAtmosphericTechnician
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - SurvivalExtended
   - Trinkets
@@ -45,6 +47,7 @@
   id: JobStationEngineer
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - SurvivalExtended
   - Trinkets
@@ -58,6 +61,7 @@
   id: JobTechnicalAssistant
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - SurvivalExtended
   - Trinkets

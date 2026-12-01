@@ -4,6 +4,7 @@
   id: JobCaptain
   groups:
   - Inventory
+  - ISCardSticker
   - Survival
   - Trinkets
   - Animals

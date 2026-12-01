@@ -72,6 +72,7 @@ public sealed partial class StationSpawningSystem : EntitySystem
             }
         }
 
+        ApplyCardStickerLoadout(entity, loadout);
         EquipRoleName(entity, loadout, roleProto);
     }
 
@@ -389,6 +390,9 @@ public sealed partial class StationSpawningSystem : EntitySystem
         {
             SetPdaAndIdCardData(entity.Value, metaData.EntityName, prototype, station);
         }
+
+        if (loadout != null)
+            ApplyCardStickerLoadout(entity.Value, loadout);
 
         DoJobSpecials(job, entity.Value);
         _identity.QueueIdentityUpdate(entity.Value);

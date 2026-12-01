@@ -15,6 +15,7 @@
   id: JobSurgeon
   groups:
   - Inventory
+  - ISCardSticker
   - SurgeonHead
   - MedicalEyewear
   - SurgeonJumpsuit
@@ -34,6 +35,7 @@
   id: JobWardenHelper
   groups:
   - Inventory
+  - ISCardSticker
   - WardenHead
   - WardenJumpsuit
   - WardenBackpack
@@ -54,6 +56,7 @@
   id: JobPilot
   groups:
   - Inventory
+  - ISCardSticker
   - PilotHead
   - PilotJumpsuit
   - SecurityBackpack
