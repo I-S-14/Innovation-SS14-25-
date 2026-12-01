@@ -46,10 +46,10 @@ public sealed partial class StationSpawningSystem : EntitySystem
     [Dependency] private SharedIdCardSystem _cardSystem = default!;
     [Dependency] private SharedPdaSystem _pdaSystem = default!;
 
-    [Dependency] private EntityQuery<HandsComponent> _handsQuery;
-    [Dependency] private EntityQuery<InventoryComponent> _inventoryQuery;
-    [Dependency] private EntityQuery<StorageComponent> _storageQuery;
-    [Dependency] private EntityQuery<TransformComponent> _xformQuery;
+    [Dependency] private EntityQuery<HandsComponent> _handsQuery = default!;
+    [Dependency] private EntityQuery<InventoryComponent> _inventoryQuery = default!;
+    [Dependency] private EntityQuery<StorageComponent> _storageQuery = default!;
+    [Dependency] private EntityQuery<TransformComponent> _xformQuery = default!;
 
     /// <summary>
     ///     Equips the data from a `RoleLoadout` onto an entity.
