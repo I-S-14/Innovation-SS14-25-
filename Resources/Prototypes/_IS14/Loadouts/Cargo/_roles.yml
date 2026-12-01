@@ -4,6 +4,7 @@
   id: JobQuartermaster
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - Glasses
   - Survival
@@ -35,6 +36,7 @@
   id: JobSalvageSpecialist
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - Glasses
   - Survival
@@ -56,6 +58,7 @@
   id: JobCargoTechnician
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - Glasses
   - Survival

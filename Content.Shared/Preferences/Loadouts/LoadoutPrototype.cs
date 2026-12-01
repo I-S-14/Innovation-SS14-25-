@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+using Content.Shared._IS14.CardSticker;
 using Content.Shared.Preferences.Loadouts.Effects;
 using Content.Shared.Roles;
 using Robust.Shared.Prototypes;
@@ -32,6 +33,12 @@ public sealed partial class LoadoutPrototype : IPrototype, IEquipmentLoadout
 
     [DataField]
     public ProtoId<StartingGearPrototype>? StartingGear;
+
+    /// <summary>
+    /// Sticker applied to the equipped ID card after starting gear is equipped.
+    /// </summary>
+    [DataField]
+    public ProtoId<CardStickerPrototype>? CardSticker;
 
     /// <summary>
     /// Effects to be applied when the loadout is applied.

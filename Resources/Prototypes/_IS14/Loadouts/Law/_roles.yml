@@ -19,6 +19,7 @@
   id: JobMagistrate
   groups:
   - Inventory
+  - ISCardSticker
   - IS14MagistrateHead
   - IS14MagistrateJumpsuit
   - IS14MagistrateOuterClothing

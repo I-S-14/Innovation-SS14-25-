@@ -1,0 +1,78 @@
+- type: loadoutGroup
+  id: ISCardSticker
+  name: loadout-group-card-sticker
+  minLimit: 0
+  maxLimit: 1
+  loadouts:
+  - IS_CardStickerGalaxy
+  - IS_CardStickerMementoUltionis
+  - IS_CardStickerSkull
+  - IS_CardStickerSyndicate
+  - IS_CardStickerUSSP
+  - IS_CardStickerOrange
+  - IS_CardStickerHolo
+  - IS_CardStickerMashunist
+  - IS_CardStickerMelon
+  - IS_CardStickerMIA
+  - IS_CardStickerPlasma
+  - IS_CardStickerEmag
+
+- type: loadout
+  id: IS_CardStickerGalaxy
+  dummyEntity: IS_CardStickerGalaxy
+  cardSticker: IS_CardStickerGalaxy
+
+- type: loadout
+  id: IS_CardStickerMementoUltionis
+  dummyEntity: IS_CardStickerMementoUltionis
+  cardSticker: IS_CardStickerMementoUltionis
+
+- type: loadout
+  id: IS_CardStickerSkull
+  dummyEntity: IS_CardStickerSkull
+  cardSticker: IS_CardStickerSkull
+
+- type: loadout
+  id: IS_CardStickerSyndicate
+  dummyEntity: IS_CardStickerSyndicate
+  cardSticker: IS_CardStickerSyndicate
+
+- type: loadout
+  id: IS_CardStickerUSSP
+  dummyEntity: IS_CardStickerUSSP
+  cardSticker: IS_CardStickerUSSP
+
+- type: loadout
+  id: IS_CardStickerOrange
+  dummyEntity: IS_CardStickerOrange
+  cardSticker: IS_CardStickerOrange
+
+- type: loadout
+  id: IS_CardStickerHolo
+  dummyEntity: IS_CardStickerHolo
+  cardSticker: IS_CardStickerHolo
+
+- type: loadout
+  id: IS_CardStickerMashunist
+  dummyEntity: IS_CardStickerMashunist
+  cardSticker: IS_CardStickerMashunist
+
+- type: loadout
+  id: IS_CardStickerMelon
+  dummyEntity: IS_CardStickerMelon
+  cardSticker: IS_CardStickerMelon
+
+- type: loadout
+  id: IS_CardStickerMIA
+  dummyEntity: IS_CardStickerMIA
+  cardSticker: IS_CardStickerMIA
+
+- type: loadout
+  id: IS_CardStickerPlasma
+  dummyEntity: IS_CardStickerPlasma
+  cardSticker: IS_CardStickerPlasma
+
+- type: loadout
+  id: IS_CardStickerEmag
+  dummyEntity: IS_CardStickerEmag
+  cardSticker: IS_CardStickerEmag

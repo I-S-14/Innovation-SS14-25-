@@ -4,6 +4,7 @@
   id: JobChiefMedicalOfficer
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - MedicalEyewear
   - SurvivalMedical
@@ -35,6 +36,7 @@
   id: JobChemist
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - SurvivalMedical
   - Trinkets
@@ -48,6 +50,7 @@
   id: JobMedicalDoctor
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - MedicalEyewear
   - SurvivalMedical
@@ -62,6 +65,7 @@
   id: JobParamedic
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - MedicalEyewear
   - SurvivalMedical
@@ -76,6 +80,7 @@
   id: JobPsychologist
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - Glasses
   - Survival
@@ -90,6 +95,7 @@
   id: JobMedicalIntern
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - MedicalEyewear
   - SurvivalMedical

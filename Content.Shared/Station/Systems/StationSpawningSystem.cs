@@ -46,10 +46,10 @@ public sealed partial class StationSpawningSystem : EntitySystem
     [Dependency] private SharedIdCardSystem _cardSystem = default!;
     [Dependency] private SharedPdaSystem _pdaSystem = default!;
 
-    [Dependency] private EntityQuery<HandsComponent> _handsQuery;
-    [Dependency] private EntityQuery<InventoryComponent> _inventoryQuery;
-    [Dependency] private EntityQuery<StorageComponent> _storageQuery;
-    [Dependency] private EntityQuery<TransformComponent> _xformQuery;
+    [Dependency] private EntityQuery<HandsComponent> _handsQuery = default!;
+    [Dependency] private EntityQuery<InventoryComponent> _inventoryQuery = default!;
+    [Dependency] private EntityQuery<StorageComponent> _storageQuery = default!;
+    [Dependency] private EntityQuery<TransformComponent> _xformQuery = default!;
 
     /// <summary>
     ///     Equips the data from a `RoleLoadout` onto an entity.
@@ -72,6 +72,7 @@ public sealed partial class StationSpawningSystem : EntitySystem
             }
         }
 
+        ApplyCardStickerLoadout(entity, loadout);
         EquipRoleName(entity, loadout, roleProto);
     }
 
@@ -389,6 +390,9 @@ public sealed partial class StationSpawningSystem : EntitySystem
         {
             SetPdaAndIdCardData(entity.Value, metaData.EntityName, prototype, station);
         }
+
+        if (loadout != null)
+            ApplyCardStickerLoadout(entity.Value, loadout);
 
         DoJobSpecials(job, entity.Value);
         _identity.QueueIdentityUpdate(entity.Value);

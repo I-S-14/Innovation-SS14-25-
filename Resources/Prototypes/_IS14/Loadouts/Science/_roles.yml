@@ -4,6 +4,7 @@
   id: JobResearchDirector
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - Glasses
   - Survival
@@ -33,6 +34,7 @@
   id: JobScientist
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - Glasses
   - Survival
@@ -47,6 +49,7 @@
   id: JobRoboticist
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - IS14RoboticistHead
   - IS14RoboticistGlasses
@@ -68,6 +71,7 @@
   id: JobResearchAssistant
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - Glasses
   - Survival

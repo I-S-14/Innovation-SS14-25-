@@ -4,6 +4,7 @@
   id: JobBlueshieldOfficer
   groups:
   - Inventory
+  - ISCardSticker
   - IS14BlueshieldOfficerHead
   - IS14BlueshieldOfficerJumpsuit
   - IS14BlueshieldOfficerBackpack

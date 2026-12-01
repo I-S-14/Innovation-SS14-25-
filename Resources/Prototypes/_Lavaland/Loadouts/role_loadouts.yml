@@ -2,6 +2,7 @@
   id: JobShaftMiner
   groups:
   - Inventory # CorvaxGoob-loadouts
+  - ISCardSticker
   - GroupTankHarness
   - SalvageSpecialistNeck # TODO add a special cloak specifically for shaft miners
   - ShaftMinerJumpsuit #Goob

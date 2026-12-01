@@ -4,6 +4,7 @@
   id: JobNanotrasenRepresentative
   groups:
   - Inventory # CorvaxGoob-loadouts
+  - ISCardSticker
   - GroupTankHarness
   - NanotrasenRepresentativeHead
   - NanotrasenRepresentativeJumpsuit
@@ -49,6 +50,7 @@
   id: JobNanotrasenCareerTrainer
   groups:
   - Inventory # CorvaxGoob-loadouts
+  - ISCardSticker
   - GroupTankHarness
   - NanotrasenTrainerHead
   - NanotrasenTrainerJumpsuit
@@ -101,6 +103,7 @@
   id: JobBrigmedic
   groups:
   - Inventory # CorvaxGoob-loadouts
+  - ISCardSticker
   - BrigmedicHead
   #- MedicalMask
   - BrigmedicMask # CorvaxGoob-Brigmedic-Loadout : Replaced from MedicalMask
@@ -126,6 +129,7 @@
   id: JobRadioHost
   groups:
   - Inventory # CorvaxGoob-loadouts
+  - ISCardSticker
   - RadioHostJumpsuit
   - RadiohostGlasses # CorvaxGoob-loadouts
   - CommonBackpack
@@ -174,6 +178,7 @@
   id: JobVirologist
   groups:
    - Inventory # CorvaxGoob-loadouts
+   - ISCardSticker
    - GroupTankHarness
    - MedicalDoctorHead
    - MedicalMask

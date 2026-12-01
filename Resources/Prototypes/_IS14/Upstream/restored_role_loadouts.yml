@@ -4,6 +4,7 @@
   id: JobLawyer
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - Glasses
   - Survival
@@ -17,6 +18,7 @@
   id: JobHeadOfSecurity
   groups:
   - Inventory
+  - ISCardSticker
   - SurvivalSecurity
   - Trinkets
   - HeadofSecurityJobTrinkets
@@ -30,6 +32,7 @@
   id: JobWarden
   groups:
   - Inventory
+  - ISCardSticker
   - SurvivalSecurity
   - Trinkets
   - WardenJobTrinkets
@@ -42,6 +45,7 @@
   id: JobSecurityOfficer
   groups:
   - Inventory
+  - ISCardSticker
   - SurvivalSecurity
   - Trinkets
   - SecurityJobTrinkets
@@ -54,6 +58,7 @@
   id: JobDetective
   groups:
   - Inventory
+  - ISCardSticker
   - SurvivalSecurity
   - Trinkets
   - DetectiveJobTrinkets
@@ -67,6 +72,7 @@
   id: JobSecurityCadet
   groups:
   - Inventory
+  - ISCardSticker
   - SurvivalSecurity
   - Trinkets
   - Animals
@@ -78,6 +84,7 @@
   id: JobZookeeper
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - CommonBackpack
   - Glasses
@@ -92,6 +99,7 @@
   id: JobBoxer
   groups:
   - Inventory
+  - ISCardSticker
   - GroupTankHarness
   - Glasses
   - Survival
