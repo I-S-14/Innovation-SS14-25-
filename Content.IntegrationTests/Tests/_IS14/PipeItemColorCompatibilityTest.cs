@@ -1,8 +1,7 @@
 using System.Linq;
-using Content.Client._IS14.Atmos;
 using Content.Client.Atmos.EntitySystems;
 using Content.Server.Atmos.Piping.EntitySystems;
-using Content.Shared._IS14.Atmos;
+using Content.Shared.Atmos.Piping;
 using Content.Shared.Hands.Components;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Item;
