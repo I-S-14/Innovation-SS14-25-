@@ -336,7 +336,7 @@
   id: FloorCarpetClown
   parent: BaseStationTile
   name: tiles-clown-carpet-floor
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/carpetclown.png
+  sprite: /Textures/Tiles/carpetclown.png
   footstepSounds:
     collection: FootstepCarpet
   barestepSounds:
@@ -349,7 +349,7 @@
   id: FloorCarpetOffice
   parent: BaseStationTile
   name: tiles-office-carpet-floor
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/carpetoffice.png
+  sprite: /Textures/Tiles/carpetoffice.png
   footstepSounds:
     collection: FootstepCarpet
   barestepSounds:
@@ -383,7 +383,7 @@
   id: FloorGold
   parent: BaseStationTile
   name: tiles-gold-tile
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/gold.png
+  sprite: /Textures/Tiles/gold.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemGold
@@ -393,7 +393,7 @@
   id: FloorSilver
   parent: BaseStationTile
   name: tiles-silver-tile
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/silver.png
+  sprite: /Textures/Tiles/silver.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemSilver

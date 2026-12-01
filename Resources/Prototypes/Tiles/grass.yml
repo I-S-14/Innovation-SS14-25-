@@ -27,9 +27,14 @@
 - type: tile
   id: FloorGrass
   name: tiles-planet-grass-floor
-  sprite: /Textures/Tiles/Grass/grass.png
+  sprite: /Textures/Tiles/grass.png
   # Corvax-Goob-GrassResprite-start
-  variants: 6
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
   # Corvax-Goob-GrassResprite-end
   baseTurf: FloorDirt
   footstepSounds:

@@ -3,6 +3,8 @@
   recipes:
   - FloorTileItemGold
   - FloorTileItemSilver
+  - FloorTileItemGoldRich
+  - FloorTileItemSilverRich
   - FloorTileItemRockVault
   - FloorTileItemLino
   - FloorTileItemArcadeBlue
