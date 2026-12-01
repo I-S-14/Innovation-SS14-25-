@@ -13,7 +13,8 @@
   name: pale astro-grass
   components:
   - type: Sprite
-    state: grasslight
+    sprite: _IS14/Objects/Tiles/astro_grass.rsi
+    state: pale
   - type: Item
     heldPrefix: grasslight
   - type: FloorTile

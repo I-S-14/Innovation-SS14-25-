@@ -413,7 +413,6 @@ stack-ironsand-concrete-smooth = гладкий бетонный пол из ж�
 
 stack-dark-astro-grass-floor = тёмная астро-трава
 
-stack-light-astro-grass-floor = светлая астро-трава
 
 stack-desert-astro-sand-floor = пустынный астро-песок
 

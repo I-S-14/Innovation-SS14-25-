@@ -27,6 +27,16 @@
 - type: tile
   id: FloorGrass
   name: tiles-planet-grass-floor
+  edgeSpritePriority: 2
+  edgeSprites:
+    SouthEast: /Textures/_IS14/Tiles/GrassMowed/single_edge_SE.png
+    NorthEast: /Textures/_IS14/Tiles/GrassMowed/single_edge_NE.png
+    NorthWest: /Textures/_IS14/Tiles/GrassMowed/single_edge_NW.png
+    SouthWest: /Textures/_IS14/Tiles/GrassMowed/single_edge_SW.png
+    South: /Textures/_IS14/Tiles/GrassMowed/double_edge_S.png
+    East: /Textures/_IS14/Tiles/GrassMowed/double_edge_E.png
+    North: /Textures/_IS14/Tiles/GrassMowed/double_edge_N.png
+    West: /Textures/_IS14/Tiles/GrassMowed/double_edge_W.png
   sprite: /Textures/Tiles/grass.png
   # Corvax-Goob-GrassResprite-start
   variants: 4

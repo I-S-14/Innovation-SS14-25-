@@ -1480,3 +1480,8 @@
 - type: tileAlias
   id: FloorAsphalt
   target: FloorConcrete
+
+# IS14: removed duplicate light astro-grass; preserve existing maps.
+- type: tileAlias
+  id: FloorLightAstroGrass
+  target: FloorMowedAstroGrass

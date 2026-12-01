@@ -8,7 +8,8 @@
   description: Fake grass that covers up wires and even comes with realistic NanoTrimmings!
   components:
   - type: Sprite
-    state: astrograss
+    sprite: _IS14/Objects/Tiles/astro_grass.rsi
+    state: astro
   - type: Item
     heldPrefix: grass
   - type: FloorTile
@@ -32,7 +33,8 @@
   description: Fake grass that covers up wires and even comes with realistic NanoTrimmings!
   components:
   - type: Sprite
-    state: grass
+    sprite: _IS14/Objects/Tiles/astro_grass.rsi
+    state: mowed
   - type: Item
     heldPrefix: grass
   - type: FloorTile
@@ -55,7 +57,8 @@
   description: Fake grass that covers up wires and even comes with realistic NanoTrimmings!
   components:
   - type: Sprite
-    state: grassjungle
+    sprite: _IS14/Objects/Tiles/astro_grass.rsi
+    state: jungle
   - type: Item
     heldPrefix: grass
   - type: FloorTile
@@ -80,7 +83,8 @@
   description: Fake grass that covers up wires and even comes with realistic NanoTrimmings!
   components:
   - type: Sprite
-    state: grassdark
+    sprite: _IS14/Objects/Tiles/astro_grass.rsi
+    state: dark
   - type: Item
     heldPrefix: darkgrass
   - type: FloorTile

@@ -67,17 +67,6 @@
   edgeSpritePriority: 0
   tileRipResistance: 125
 - type: tile
-  id: FloorLightAstroGrass
-  itemDrop: FloorTileItemLightAstroGrass
-  parent: FloorAstroGrass
-  name: tiles-light-astro-grass
-  baseTurf: Plating
-  isSubfloor: false
-  deconstructTools:
-  - Cutting
-  tileRipResistance: 125
-  weather: true
-- type: tile
   id: FloorUraniumMarble
   itemDrop: FloorTileItemUraniumMarble
   parent: FloorDarkMarble
