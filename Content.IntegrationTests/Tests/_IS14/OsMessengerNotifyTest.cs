@@ -3,11 +3,14 @@
 #nullable enable
 
 using System.Globalization;
+using System.Collections.Generic;
 using System.Linq;
 using Content.Client._IS14.OS;
 using Content.IntegrationTests.Pair;
 using Content.Server._IS14.OS.Apps;
+using Content.Server._IS14.OS;
 using Content.Server.GameTicking;
+using Content.Server.Station.Systems;
 using Content.Shared._IS14.OS.Components;
 using Content.Shared._IS14.OS.Components.Apps;
 using Content.Shared._IS14.OS.UI;
@@ -35,8 +38,9 @@ public sealed class OsMessengerNotifyTest
 {
     private const string LocId = "is14-os-messenger-chat-notification";
 
-    [Test]
-    public async Task ReplyLinkOpensTheConversation()
+    [TestCase(false)]
+    [TestCase(true)]
+    public async Task ReplyLinkOpensTheConversation(bool lateJoin)
     {
         await using var pair = await PoolManager.GetServerClient(new PoolSettings
         {
@@ -52,8 +56,13 @@ public sealed class OsMessengerNotifyTest
 
         await server.WaitPost(() =>
         {
-            ticker.ToggleReadyAll(true);
+            ticker.ToggleReadyAll(!lateJoin);
             ticker.StartRound();
+            if (lateJoin)
+            {
+                var station = server.System<ServerStationSystem>().GetStationsSet().First();
+                ticker.MakeJoinGame(pair.Player!, station);
+            }
         });
         await pair.RunTicksSync(10);
 
@@ -86,6 +95,17 @@ public sealed class OsMessengerNotifyTest
 
             Assert.That(myAddress, Is.Not.Empty, "the worn PDA never got a network address");
             Assert.That(theirAddress, Is.Not.Empty, "the spawned PDA never got a network address");
+
+            Assert.That(entMan.GetComponent<IS14OsMessengerComponent>(mine).DirectoryStation,
+                Is.Not.Null, "the arriving crew member's PDA was not registered");
+            Assert.That(entMan.GetComponent<IS14OsMessengerComponent>(theirs).DirectoryStation,
+                Is.Null, "a separately spawned PDA was registered as crew equipment");
+
+            var directory = GetDirectory(entMan, theirs);
+            Assert.That(directory.Any(entry => entry.Address == myAddress), Is.True,
+                "the crew PDA is missing from the directory");
+            Assert.That(GetDirectory(entMan, mine).Any(entry => entry.Address == theirAddress), Is.False,
+                "a separately spawned PDA appeared in the crew directory");
 
             var ringer = entMan.GetComponent<RingerComponent>(mine);
             var mineMessenger = entMan.GetComponent<IS14OsMessengerComponent>(mine);
@@ -199,5 +219,15 @@ public sealed class OsMessengerNotifyTest
             from);
 
         entMan.EventBus.RaiseLocalEvent(from, ref ev);
+    }
+
+    private static List<OsDirectoryEntry> GetDirectory(IEntityManager entMan, EntityUid device)
+    {
+        var messenger = entMan.GetComponent<IS14OsMessengerComponent>(device);
+        messenger.ShowDirectory = true;
+        var ev = new OsAppGetStateEvent(IS14OsMessengerSystem.AppId);
+        entMan.EventBus.RaiseLocalEvent(device, ref ev);
+        messenger.ShowDirectory = false;
+        return ((OsMessengerState) ev.State!).Directory!;
     }
 }

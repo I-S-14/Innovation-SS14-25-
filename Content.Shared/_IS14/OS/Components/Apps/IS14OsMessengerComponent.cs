@@ -9,6 +9,14 @@ namespace Content.Shared._IS14.OS.Components.Apps;
 [RegisterComponent]
 public sealed partial class IS14OsMessengerComponent : Component
 {
+    /// <summary>Station that issued this device to a round-start or late-joining crew member.</summary>
+    [ViewVariables]
+    public EntityUid? DirectoryStation;
+
+    /// <summary>Crew member this device was issued to, including devices without an ID slot.</summary>
+    [ViewVariables]
+    public string? DirectoryName;
+
     /// <summary>Conversations keyed by the other device's network address.</summary>
     [DataField]
     public Dictionary<string, OsChatLog> Chats = new();

@@ -10,6 +10,7 @@ using Content.Shared._IS14.OS.UI;
 using Content.Shared._IS14.OS.UI.Apps;
 using Content.Shared.Access.Components;
 using Content.Shared.DeviceNetwork.Components;
+using Content.Shared.GameTicking;
 using Content.Shared.PDA;
 using Content.Shared.PDA.Ringer;
 using Robust.Server.GameObjects;
@@ -51,6 +52,31 @@ public sealed class IS14OsMessengerSystem : EntitySystem
         SubscribeLocalEvent<IS14OsMessengerComponent, OsAppEventRaised>(OnAppEvent);
 
         SubscribeNetworkEvent<OsMessengerOpenRequest>(OnOpenRequest);
+        SubscribeLocalEvent<PlayerSpawnCompleteEvent>(OnPlayerSpawned);
+    }
+
+    private void OnPlayerSpawned(PlayerSpawnCompleteEvent args)
+    {
+        if (args.JobId == null)
+            return;
+
+        // Register issued equipment, including laptops and devices inside bags. Merely
+        // spawning a spare PDA on the station must not add it to the crew directory.
+        var query = EntityQueryEnumerator<IS14OsMessengerComponent>();
+        while (query.MoveNext(out var uid, out var messenger))
+        {
+            var current = uid;
+            while (_container.TryGetContainingContainer((current, null), out var container))
+            {
+                current = container.Owner;
+                if (current != args.Mob)
+                    continue;
+
+                messenger.DirectoryStation = args.Station;
+                messenger.DirectoryName = args.Profile.Name;
+                break;
+            }
+        }
     }
 
     #region State
@@ -134,7 +160,7 @@ public sealed class IS14OsMessengerSystem : EntitySystem
     }
 
     /// <summary>
-    ///     Everyone on the same station running the messenger. This is the phone book: without
+    ///     Crew-issued devices on the same station running the messenger. This is the phone book: without
     ///     it nobody could ever start a conversation, since addresses are not printed anywhere.
     /// </summary>
     private List<OsDirectoryEntry> BuildDirectory(EntityUid self)
@@ -143,16 +169,19 @@ public sealed class IS14OsMessengerSystem : EntitySystem
         var station = _station.GetOwningStation(self);
         var selfAddress = GetAddress(self);
 
+        if (station == null)
+            return result;
+
         var query = EntityQueryEnumerator<IS14OsMessengerComponent, DeviceNetworkComponent>();
-        while (query.MoveNext(out var uid, out _, out var network))
+        while (query.MoveNext(out var uid, out var messenger, out var network))
         {
             if (uid == self || network.Address == Content.Shared.DeviceNetwork.DeviceAddress.Invalid || Content.Shared.DeviceNetwork.DeviceLocalizationHelpers.GetAddressFromId(network) == selfAddress)
                 continue;
 
-            if (_station.GetOwningStation(uid) != station)
+            if (messenger.DirectoryStation != station || _station.GetOwningStation(uid) != station)
                 continue;
 
-            var name = GetOwnerName(uid);
+            var name = messenger.DirectoryName;
             if (string.IsNullOrEmpty(name))
                 continue;
 

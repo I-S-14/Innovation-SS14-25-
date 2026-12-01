@@ -16,7 +16,7 @@ public sealed class OsMessengerState : IS14OsAppState
 
     public List<OsChatSummary> Chats = new();
 
-    /// <summary>Everyone on the station running the messenger. Populated only on the directory tab.</summary>
+    /// <summary>Crew-issued devices on the station. Populated only on the directory tab.</summary>
     public List<OsDirectoryEntry>? Directory;
 
     public string? OpenChat;
