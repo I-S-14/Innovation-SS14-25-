@@ -4,7 +4,7 @@
   id: FloorGoldRich
   parent: FloorGold
   name: tiles-gold-rich
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/gold.png
+  sprite: /Textures/_IS14/Tiles/gold.png
   itemDrop: FloorTileItemGoldRich
 - type: entity
   id: FloorTileItemGoldRich
@@ -28,12 +28,12 @@
   id: FloorTileItemGoldRich
   parent: FloorTileItemGold
   result: FloorTileItemGoldRich
-  iconPath: /Textures/_IS14/CorvaxGoobTiles/Tiles/gold.png
+  iconPath: /Textures/_IS14/Tiles/gold.png
 - type: tile
   id: FloorSilverRich
   parent: FloorSilver
   name: tiles-silver-rich
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/silver.png
+  sprite: /Textures/_IS14/Tiles/silver.png
   itemDrop: FloorTileItemSilverRich
 - type: entity
   id: FloorTileItemSilverRich
@@ -57,4 +57,4 @@
   id: FloorTileItemSilverRich
   parent: FloorTileItemSilver
   result: FloorTileItemSilverRich
-  iconPath: /Textures/_IS14/CorvaxGoobTiles/Tiles/silver.png
+  iconPath: /Textures/_IS14/Tiles/silver.png

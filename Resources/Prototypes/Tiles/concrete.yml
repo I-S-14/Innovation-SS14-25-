@@ -8,7 +8,7 @@
   variants: 4
   parent: BaseStationTile
   name: tiles-concrete-tile
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/Planet/Concrete/concrete.png
+  sprite: /Textures/_IS14/Tiles/concrete.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemConcrete
@@ -25,7 +25,7 @@
   - 1.0
   parent: BaseStationTile
   name: tiles-concrete-slab
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/Planet/Concrete/concrete_mono.png
+  sprite: /Textures/_IS14/Tiles/concrete_mono.png
   variants: 4
   footstepSounds:
     collection: FootstepTile
@@ -42,7 +42,7 @@
   - 1.0
   parent: BaseStationTile
   name: tiles-concrete-smooth
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/Planet/Concrete/concrete_smooth.png
+  sprite: /Textures/_IS14/Tiles/concrete_smooth.png
   variants: 4
   footstepSounds:
     collection: FootstepTile

@@ -10,7 +10,7 @@
   variants: 4
   parent: BaseStationTile
   name: tiles-steel-floor
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/steel.png
+  sprite: /Textures/_IS14/Tiles/steel.png
   itemDrop: FloorTileItemSteel
 
 
@@ -40,7 +40,7 @@
   variants: 4
   parent: BaseStationTile
   name: tiles-steel-floor-mini
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/steel_mini.png
+  sprite: /Textures/_IS14/Tiles/steel_mini.png
   itemDrop: FloorTileItemSteelMini
 
 
@@ -70,7 +70,7 @@
   variants: 4
   parent: BaseStationTile
   name: tiles-steel-floor-pavement
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/steel_pavement.png
+  sprite: /Textures/_IS14/Tiles/steel_pavement.png
   itemDrop: FloorTileItemSteelPavement
 
 
@@ -100,7 +100,7 @@
   variants: 4
   parent: BaseStationTile
   name: tiles-steel-floor-mono
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/steel_mono.png
+  sprite: /Textures/_IS14/Tiles/steel_mono.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemSteelMono
@@ -132,7 +132,7 @@
   variants: 4
   parent: BaseStationTile
   name: tiles-steel-floor-pavement-vertical
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/steel_pavement_vertical.png
+  sprite: /Textures/_IS14/Tiles/steel_pavement_vertical.png
   itemDrop: FloorTileItemSteelPavementVertical
 
 
@@ -162,7 +162,7 @@
   variants: 4
   parent: BaseStationTile
   name: tiles-steel-floor-herringbone
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/steel_herringbone.png
+  sprite: /Textures/_IS14/Tiles/steel_herringbone.png
   itemDrop: FloorTileItemSteelHerringbone
 
 
@@ -218,7 +218,7 @@
   id: FloorTechMaint2
   parent: BaseStationTile
   name: tiles-techmaint2-floor
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/steel_maint.png
+  sprite: /Textures/_IS14/Tiles/steel_maint.png
   footstepSounds:
     collection: FootstepHull
   itemDrop: FloorTileItemSteelMaint
@@ -288,7 +288,7 @@
   variants: 4
   parent: BaseStationTile
   name: tiles-white-floor
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/white.png
+  sprite: /Textures/_IS14/Tiles/white.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemWhite
@@ -319,7 +319,7 @@
   variants: 4
   parent: BaseStationTile
   name: tiles-white-floor-mini
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/white_mini.png
+  sprite: /Textures/_IS14/Tiles/white_mini.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemWhiteMini
@@ -397,7 +397,7 @@
   variants: 4
   parent: BaseStationTile
   name: tiles-white-floor-pavement
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/white_pavement.png
+  sprite: /Textures/_IS14/Tiles/white_pavement.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemWhitePavement
@@ -426,7 +426,7 @@
   variants: 4
   parent: BaseStationTile
   name: tiles-white-floor-mono
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/white_mono.png
+  sprite: /Textures/_IS14/Tiles/white_mono.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemWhiteMono
@@ -454,7 +454,7 @@
   variants: 4
   parent: BaseStationTile
   name: tiles-white-floor-pavement-vertical
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/white_pavement_vertical.png
+  sprite: /Textures/_IS14/Tiles/white_pavement_vertical.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemWhitePavementVertical
@@ -481,7 +481,7 @@
   variants: 4
   parent: BaseStationTile
   name: tiles-white-floor-herringbone
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/white_herringbone.png
+  sprite: /Textures/_IS14/Tiles/white_herringbone.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemWhiteHerringbone
@@ -535,7 +535,7 @@
   variants: 4
   parent: BaseStationTile
   name: tiles-dark-floor
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/dark.png
+  sprite: /Textures/_IS14/Tiles/dark.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemDark
@@ -568,7 +568,7 @@
   variants: 4
   parent: BaseStationTile
   name: tiles-dark-floor-mini
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/dark_mini.png
+  sprite: /Textures/_IS14/Tiles/dark_mini.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemDarkMini
@@ -639,7 +639,7 @@
   variants: 4
   parent: BaseStationTile
   name: tiles-dark-floor-pavement
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/dark_pavement.png
+  sprite: /Textures/_IS14/Tiles/dark_pavement.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemDarkPavement
@@ -662,7 +662,7 @@
   variants: 4
   parent: BaseStationTile
   name: tiles-dark-floor-mono
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/dark_mono.png
+  sprite: /Textures/_IS14/Tiles/dark_mono.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemDarkMono
@@ -684,7 +684,7 @@
   variants: 4
   parent: BaseStationTile
   name: tiles-dark-floor-pavement-vertical
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/dark_pavement_vertical.png
+  sprite: /Textures/_IS14/Tiles/dark_pavement_vertical.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemDarkPavementVertical
@@ -705,7 +705,7 @@
   variants: 4
   parent: BaseStationTile
   name: tiles-dark-floor-herringbone
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/dark_herringbone.png
+  sprite: /Textures/_IS14/Tiles/dark_herringbone.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemDarkHerringbone
@@ -732,7 +732,7 @@
   id: FloorTechMaintDark
   parent: BaseStationTile
   name: tiles-techmaint-floor-dark
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/tech_maint_dark.png
+  sprite: /Textures/_IS14/Tiles/tech_maint_dark.png
   footstepSounds:
     collection: FootstepHull
   itemDrop: FloorTileItemTechmaintDark

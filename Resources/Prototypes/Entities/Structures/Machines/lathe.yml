@@ -617,7 +617,7 @@
       sound:
         path: /Audio/Ambience/Objects/emf_buzz.ogg
     - type: Sprite
-      sprite: _IS14/Obsolette/Structures/Machines/techfab.rsi
+      sprite: _IS14/Structures/Machines/Techfabs/shared.rsi
       layers:
         - state: icon
           map: ["enum.LatheVisualLayers.IsRunning"]

@@ -1,0 +1,150 @@
+- files:
+  - lino.png
+  - red_circuit.png
+  - green_circuit.png
+  license: CC-BY-SA-3.0
+  copyright: vgstation13 at roughly commit e4d3ea7f69d21c3667be12b114fa935c4640cb05,
+    asteroid_red and asteroid_tile taken from commit /vg/station at commit 02b9f6894af4419c9f7e699a22c402b086d8067e.
+  source: https://github.com/vgstation-coders/vgstation13
+- files:
+  - steel.png
+  - dark.png
+  - white.png
+  - kitchen.png
+  license: CC-BY-SA-3.0
+  copyright: TauCetiStation commit 4cd533cf0a4243050364023af9a4fcaca209dce7
+  source: https://github.com/TauCetiStation/TauCetiClassic/
+- files:
+  - blue_circuit.png
+  - gold.png
+  - silver.png
+  - wood.png
+  license: CC-BY-SA-3.0
+  copyright: tgstation commit 8abb19545828230d92ba18827feeb42a67a55d49, cropped_parallax
+    modified from parallax, wood.png resprited by Meowstushka and modified by Ko4erga
+    (discord)
+  source: https://github.com/tgstation/tgstation/
+- files:
+  - steel_mini.png
+  - steel_pavement.png
+  - white_mini.png
+  - white_pavement.png
+  - dark_mini.png
+  - dark_pavement.png
+  license: CC0-1.0
+  copyright: Created by github user @morb0
+  source: https://github.com/space-syndicate/space-station-14/pull/489
+- files:
+  - cafeteria.png
+  - checker_dark.png
+  license: CC-BY-SA-3.0
+  copyright: Created by github user @Flareguy, original, unedited base tiles modified
+    from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github
+    user @moonheart08
+  source: https://github.com/space-wizards/space-station-14/
+- files:
+  - kitchen.png
+  - steel.png
+  - steel_mini.png
+  - steel_pavement.png
+  - white.png
+  - white_mini.png
+  - white_pavement.png
+  - dark.png
+  - dark_mini.png
+  - dark_pavement.png
+  - cafeteria.png
+  - checker_dark.png
+  license: CC-BY-SA-3.0
+  copyright: Created by github user @Flareguy, original, unedited base tiles modified
+    from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github
+    user @moonheart08
+  source: https://github.com/space-wizards/space-station-14/
+- files:
+  - arcadeblue.png
+  - arcadered.png
+  license: CC-BY-SA-3.0
+  copyright: arcadered renamed from eightiesred, arcadeblue by Peptide90 modified
+    from arcadered.png, tgstation commit 8abb19545828230d92ba18827feeb42a67a55d49
+  source: https://github.com/tgstation/tgstation/
+- files:
+  - shuttleblue.png
+  - shuttleorange.png
+  - shuttlepurple.png
+  - shuttlered.png
+  - shuttlewhite.png
+  - shuttlegrey.png
+  - shuttleblack.png
+  license: CC-BY-SA-3.0
+  copyright: Taken from Paradise Station at https://github.com/ParadiseSS13/Paradise/blob/master/icons/turf/floors.dmi
+    and modified by Ko4erga (discord)
+  source: https://github.com/ParadiseSS13/Paradise
+- files:
+  - carpetclown.png
+  - carpetoffice.png
+  license: CC-BY-NC-SA-3.0
+  copyright: by WALPVRGIS for Goonstation, taken at commit 236551b95a5b24917c72f3069223026b2dc4e690
+    from floors.dmi
+  source: https://github.com/goonstation/goonstation
+- files:
+  - steel_maint.png
+  - grating_maint.png
+  - wood_tile.png
+  license: CC-BY-SA-3.0
+  copyright: by brainfood for space-station-14, wood tile resprited by Dezzzix and
+    modified by Ko4erga (discord).
+  source: https://github.com/space-wizards/space-station-14/pull/12193
+- files:
+  - wood_large.png
+  license: CC0-1.0
+  copyright: Created by ps3moira (github) for space-station-14.
+  source: https://github.com/space-wizards/space-station-14/
+- files:
+  - dark_marble.png
+  - white_marble.png
+  license: CC0-1.0
+  copyright: Created by SeaWyrm
+  source: https://github.com/space-wizards/space-station-14/pull/38007
+- files:
+  - wood_light.png
+  - wood_dark.png
+  - wood_black.png
+  - wood_red.png
+  - wood_large_light.png
+  - wood_large_dark.png
+  - wood_large_black.png
+  - wood_large_red.png
+  - wood_chess.png
+  - wood_chess_light.png
+  - wood_chess_dark.png
+  - wood_chess_black.png
+  - wood_chess_red.png
+  - wood_parquet.png
+  - wood_parquet_light.png
+  - wood_parquet_dark.png
+  - wood_parquet_black.png
+  - wood_parquet_red.png
+  license: CC-BY-SA-3.0
+  copyright: tgstation commit 8abb19545828230d92ba18827feeb42a67a55d49, Wood tiles
+    are new tg tiles, resprited by Meowstushka, modified by Ko4erga (discord)
+  source: https://github.com/tgstation/tgstation/
+- files:
+  - concrete.png
+  - concrete_mono.png
+  - concrete_smooth.png
+  license: CC-BY-NC-SA-3.0
+  copyright: Taken from goonstation, modified by EmoGarbage404 (github)
+  source: https://github.com/goonstation/goonstation/commit/1a76b08389014ec88f703fdb1ae916c2a6e57bd8
+- files:
+  - mowed_grass_double_edge_E.png
+  - mowed_grass_double_edge_N.png
+  - mowed_grass_double_edge_S.png
+  - mowed_grass_double_edge_W.png
+  - mowed_grass_single_edge_NE.png
+  - mowed_grass_single_edge_NW.png
+  - mowed_grass_single_edge_SE.png
+  - mowed_grass_single_edge_SW.png
+  license: CC-BY-SA-3.0
+  copyright: Edge silhouettes by TheShuEd; grass texture by Ko4erga (discord); adapted
+    for IS14
+  source: https://github.com/crystallpunk-14/crystall-punk-14/

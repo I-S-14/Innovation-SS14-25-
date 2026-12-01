@@ -11,7 +11,7 @@
   - 1.0
   parent: BaseStationTile
   name: tiles-white-marble
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/white_marble.png
+  sprite: /Textures/_IS14/Tiles/white_marble.png
   variants: 8
   footstepSounds:
     collection: FootstepTile
@@ -39,7 +39,7 @@
   - 1.0
   parent: FloorWhiteMarble
   name: tiles-dark-marble
-  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/dark_marble.png
+  sprite: /Textures/_IS14/Tiles/dark_marble.png
   variants: 8
   itemDrop: FloorTileItemDarkMarble
 
