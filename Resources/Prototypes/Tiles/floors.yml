@@ -289,7 +289,7 @@
   id: FloorKitchen
   parent: BaseStationTile
   name: tiles-kitchen-floor
-  sprite: /Textures/Tiles/Checker/checker-kitchen.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/kitchen.png
   footstepSounds:
     collection: FootstepTile
   itemDrop: FloorTileItemKitchen
