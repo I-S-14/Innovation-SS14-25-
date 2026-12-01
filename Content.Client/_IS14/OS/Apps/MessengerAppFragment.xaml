@@ -18,7 +18,7 @@
 
     <!-- Conversation view. -->
     <BoxContainer Name="ChatBox" Orientation="Vertical" HorizontalExpand="True" VerticalExpand="True" Visible="False">
-        <ScrollContainer Name="MessageScroll" HorizontalExpand="True" VerticalExpand="True">
+        <ScrollContainer Name="MessageScroll" HorizontalExpand="True" VerticalExpand="True" HScrollEnabled="False">
             <BoxContainer Name="MessageList" Orientation="Vertical" HorizontalExpand="True" />
         </ScrollContainer>
         <PanelContainer Name="AttachPanel" HorizontalExpand="True" Margin="0 3 0 0" Visible="False">
