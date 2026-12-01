@@ -56,11 +56,6 @@
   spawn: FloorTileItemUraniumMarble
 - type: stack
   parent: BaseTileStack
-  id: FloorTileLightAstroGrass
-  name: stack-light-astro-grass-floor
-  spawn: FloorTileItemLightAstroGrass
-- type: stack
-  parent: BaseTileStack
   id: FloorTileRockVault
   name: stack-rock-vault-tile
   spawn: FloorTileItemRockVault

@@ -566,12 +566,6 @@
 
 - type: latheRecipe
   parent: BaseFauxTileRecipe
-  id: FauxTileLightAstroGrass
-  result: FloorTileItemLightAstroGrass
-  iconPath: /Textures/Tiles/grasslight.png # CorvaxGoob
-
-- type: latheRecipe
-  parent: BaseFauxTileRecipe
   id: FauxTileAstroIce
   result: FloorTileItemAstroIce
   iconPath: /Textures/Tiles/Planet/Snow/ice.png # CorvaxGoob

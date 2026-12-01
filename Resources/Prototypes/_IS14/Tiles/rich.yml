@@ -1,0 +1,60 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: tile
+  id: FloorGoldRich
+  parent: FloorGold
+  name: tiles-gold-rich
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/gold.png
+  itemDrop: FloorTileItemGoldRich
+- type: entity
+  id: FloorTileItemGoldRich
+  parent: FloorTileItemGold
+  name: gold rich tile
+  components:
+  - type: Sprite
+    sprite: Objects/Tiles/tile.rsi
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorGoldRich
+  - type: Stack
+    stackType: FloorTileGoldRich
+- type: stack
+  id: FloorTileGoldRich
+  parent: BaseTileStack
+  name: stack-gold-rich-tile
+  spawn: FloorTileItemGoldRich
+- type: latheRecipe
+  id: FloorTileItemGoldRich
+  parent: FloorTileItemGold
+  result: FloorTileItemGoldRich
+  iconPath: /Textures/_IS14/CorvaxGoobTiles/Tiles/gold.png
+- type: tile
+  id: FloorSilverRich
+  parent: FloorSilver
+  name: tiles-silver-rich
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/silver.png
+  itemDrop: FloorTileItemSilverRich
+- type: entity
+  id: FloorTileItemSilverRich
+  parent: FloorTileItemSilver
+  name: silver rich tile
+  components:
+  - type: Sprite
+    sprite: Objects/Tiles/tile.rsi
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorSilverRich
+  - type: Stack
+    stackType: FloorTileSilverRich
+- type: stack
+  id: FloorTileSilverRich
+  parent: BaseTileStack
+  name: stack-silver-rich-tile
+  spawn: FloorTileItemSilverRich
+- type: latheRecipe
+  id: FloorTileItemSilverRich
+  parent: FloorTileItemSilver
+  result: FloorTileItemSilverRich
+  iconPath: /Textures/_IS14/CorvaxGoobTiles/Tiles/silver.png

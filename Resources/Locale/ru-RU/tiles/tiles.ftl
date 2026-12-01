@@ -147,7 +147,6 @@ tiles-uranium-marble = урановый мрамор
 
 tiles-dark-astro-grass = тёмная астро-трава
 
-tiles-light-astro-grass = лёгкая астро-трава
 
 tiles-astro-ironsand = астро-железный песок
 

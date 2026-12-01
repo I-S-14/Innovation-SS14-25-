@@ -1,8 +1,14 @@
 - type: tile
   id: FloorShuttleWhite
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  variants: 4
   parent: BaseStationTile
   name: tiles-white-shuttle-floor
-  sprite: /Textures/Tiles/Shuttle/shuttle-white.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/shuttlewhite.png
   itemDrop: FloorTileItemShuttleWhite
 
 
@@ -13,7 +19,7 @@
   id: FloorShuttleGrey
   parent: BaseStationTile
   name: tiles-grey-shuttle-floor
-  sprite: /Textures/Tiles/shuttlegrey.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/shuttlegrey.png
   variants: 4 # IS14: retain fork texture variants
   # Corvax-Goob-Resprites-start
   placementVariants:
@@ -31,7 +37,7 @@
   id: FloorShuttleBlack
   parent: BaseStationTile
   name: tiles-black-shuttle-floor
-  sprite: /Textures/Tiles/shuttleblack.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/shuttleblack.png
   variants: 4 # IS14: retain fork texture variants
   # Corvax-Goob-Resprites-start
   placementVariants:
@@ -48,9 +54,15 @@
 
 - type: tile
   id: FloorShuttleBlue
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  variants: 4
   parent: BaseStationTile
   name: tiles-blue-shuttle-floor
-  sprite: /Textures/Tiles/Shuttle/shuttle-blue.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/shuttleblue.png
   itemDrop: FloorTileItemShuttleBlue
 
 
@@ -59,9 +71,15 @@
 
 - type: tile
   id: FloorShuttleOrange
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  variants: 4
   parent: BaseStationTile
   name: tiles-orange-shuttle-floor
-  sprite: /Textures/Tiles/Shuttle/shuttle-orange.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/shuttleorange.png
   itemDrop: FloorTileItemShuttleOrange
 
 
@@ -70,7 +88,7 @@
   id: FloorShuttlePurple
   parent: BaseStationTile
   name: tiles-purple-shuttle-floor
-  sprite: /Textures/Tiles/shuttlepurple.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/shuttlepurple.png
   variants: 4 # IS14: retain fork texture variants
   # Corvax-Goob-Resprites-start
   placementVariants:
@@ -86,7 +104,7 @@
   id: FloorShuttleRed
   parent: BaseStationTile
   name: tiles-red-shuttle-floor
-  sprite: /Textures/Tiles/shuttlered.png
+  sprite: /Textures/_IS14/CorvaxGoobTiles/Tiles/shuttlered.png
   variants: 4 # IS14: retain fork texture variants
   # Corvax-Goob-Resprites-start
   placementVariants:

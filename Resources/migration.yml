@@ -1373,7 +1373,6 @@ Turnstile: EnergyGate
 MetalDoor: SilverDoor
 MiningWindow: ReinforcedWindow
 MiningWindowDiagonal: ReinforcedWindowDiagonal
-FloorTileItemLightAstroGrass: FloorTileItemAstroGrass
 FloorTileItemGrayConcrete: FloorTileItemConcrete
 FloorTileItemGrayConcreteMono: FloorTileItemConcreteMono
 FloorTileItemGrayConcreteSmooth: FloorTileItemConcreteSmooth
@@ -1575,3 +1574,6 @@ BorgModuleMining: null
 BorgModuleRCD: null
 BorgModuleTool: null
 BorgModuleTopicals: null
+
+# IS14: replace the removed duplicate light astro-grass item.
+FloorTileItemLightAstroGrass: FloorTileItemMowedAstroGrass
