@@ -29,7 +29,7 @@
 - type: startingGear
   id: SalvageSpecialistGear
   equipment:
-    id: SalvagePDA
+    id: IS14_PdaExpeditionist
 ## Goob comment out - jumpsuit: ClothingUniformJumpsuitSalvageSpecialist
     ears: ClothingHeadsetCargo
   storage: # DeltaV: Add mining voucher

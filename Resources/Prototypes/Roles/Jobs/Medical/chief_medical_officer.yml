@@ -65,7 +65,7 @@
 - type: startingGear
   id: CMOGear
   equipment:
-    id: CMOPDA
+    id: IS14_PdaCMO
     ears: ClothingHeadsetAltMedical # Goobstation
 #   eyes: ClothingEyesGlassesMed # Goobstation # CorvaxGoob-loadouts: replaced on a ChiefMedicalOfficerGlasses loadout
     belt: ClothingBeltMedicalFilled

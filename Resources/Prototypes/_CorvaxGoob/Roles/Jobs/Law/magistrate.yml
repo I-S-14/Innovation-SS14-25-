@@ -38,7 +38,7 @@
   equipment:
     shoes: ClothingShoesBootsLaceup
     neck: ClothingNeckLawyerbadge
-    id: MagistratePDA
+    id: IS14_PdaStaffJudge
     eyes: ClothingEyesGlassesCommand
     gloves: ClothingHandsGlovesColorWhite
     ears: ClothingHeadsetMagistrate

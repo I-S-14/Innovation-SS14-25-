@@ -1,5 +1,6 @@
 - type: job
   id: WardenHelper
+  setPreference: false # IS14: only the IS14 roster is selectable.
   name: job-name-wardenHelper
   description: job-description-wardenHelper
   playTimeTracker: JobWardenHelper

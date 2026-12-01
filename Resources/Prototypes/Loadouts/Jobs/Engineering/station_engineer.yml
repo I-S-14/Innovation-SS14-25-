@@ -135,7 +135,7 @@
 - type: loadout
   id: StationEngineerPDA
   equipment:
-    id: EngineerPDA
+    id: IS14_PdaEngineer
 
 # IS14 Edit - Senior loadout закомментирован
 #- type: loadout

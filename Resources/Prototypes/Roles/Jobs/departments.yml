@@ -193,21 +193,8 @@
   name: department-Service
   description: department-Service-description
   color: "#9FED58"
-  roles:
-  - Bartender
-  - Botanist
-  - Chaplain
-  - Chef
-  - Clown
-  - HeadOfPersonnel
-  - Janitor
-  - Lawyer
-  - Librarian
-  - Mime
-  - Musician
-  - Reporter
-  - ServiceWorker
-  - TramDriver
+  editorHidden: true # IS14: compatibility department.
+  roles: []
 
 - type: department
   id: TaskForce

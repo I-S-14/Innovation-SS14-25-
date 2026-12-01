@@ -2,6 +2,7 @@
 
 - type: job
   id: Detective
+  setPreference: false # IS14: only the IS14 roster is selectable.
   name: job-name-detective
   description: job-description-detective
   playTimeTracker: JobDetective

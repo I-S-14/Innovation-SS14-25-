@@ -47,7 +47,7 @@
     gloves: ClothingHandsGlovesCombat
     neck: ExecutiveIDCard # Goobstation - Executive Access!
     outerClothing: ClothingOuterHardsuitERTSecurity
-    id: ERTSecurityPDA
+    id: IS14_PdaIntelOfficer
     ears: ClothingHeadsetAltCentCom
     belt: ClothingBeltMilitaryWebbingFilledERT # Goobstation
     pocket1: WeaponPulsePistol # Goobstation Death to Crew aligned Ballistics

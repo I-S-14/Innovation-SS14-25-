@@ -77,7 +77,7 @@
 - type: loadout
   id: CargoTechnicianPDA
   equipment:
-    id: CargoPDA
+    id: IS14_PdaCargoTechnician
 
 - type: loadout
   id: SeniorCourierPDA
@@ -85,4 +85,4 @@
   - !type:GroupLoadoutEffect
     proto: SeniorCargo
   equipment:
-    id: SeniorCourierPDA
+    id: IS14_PdaCourier

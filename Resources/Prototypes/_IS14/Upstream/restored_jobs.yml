@@ -35,7 +35,7 @@
     gloves: ClothingHandsGlovesCombat
     outerClothing: ClothingOuterHardsuitCBURN
     shoes: ClothingShoesBootsMagEmergencyResponseTeam
-    id: CBURNPDA
+    id: IS14_PdaIntelOfficer
     pocket1: InfectionScannerCburn
     pocket2: WeaponPulsePistol
     belt: ClothingBeltSecurityFilled
@@ -93,7 +93,7 @@
     gloves: ClothingHandsGlovesDeathsquadUnremovable
     outerClothing: ClothingOuterHardsuitDeathsquad
     shoes: ClothingShoesBootsMagDeathsquad
-    id: DeathsquadPDA
+    id: IS14_PdaIntelOfficer
     pocket1: PhoronSabre
     pocket2: WeaponRevolverMateba
     belt: ClothingBeltDeathsquadWebbingFilled
@@ -136,7 +136,7 @@
 - type: startingGear
   id: PassengerGear
   equipment:
-    id: PassengerPDA
+    id: IS14_PdaAssistant
     ears: ClothingHeadsetGrey
 - type: chameleonOutfit
   id: PassengerChameleonOutfit
@@ -176,7 +176,7 @@
   id: BartenderGear
   equipment:
     shoes: ClothingShoesColorBlack
-    id: BartenderPDA
+    id: IS14_PdaBartender
     ears: ClothingHeadsetService
 - type: chameleonOutfit
   id: BartenderChameleonOutfit
@@ -214,7 +214,7 @@
   id: BotanistGear
   equipment:
     shoes: ClothingShoesColorBrown
-    id: BotanistPDA
+    id: IS14_PdaBotanist
     ears: ClothingHeadsetService
     belt: ClothingBeltPlantFilled
 - type: chameleonOutfit
@@ -256,7 +256,7 @@
   id: ChaplainGear
   equipment:
     shoes: ClothingShoesColorBlack
-    id: ChaplainPDA
+    id: IS14_PdaChaplain
     ears: ClothingHeadsetService
   storage:
     back:
@@ -314,7 +314,7 @@
   id: ChefGear
   equipment:
     shoes: ClothingShoesChef
-    id: ChefPDA
+    id: IS14_PdaChef
     ears: ClothingHeadsetService
     belt: ClothingBeltChefFilled
 - type: chameleonOutfit
@@ -364,7 +364,7 @@
     mask: ClothingMaskClown
     pocket1: BikeHorn
     pocket2: ClownRecorder
-    id: ClownPDA
+    id: IS14_PdaClown
     ears: ClothingHeadsetService
   inhand:
   - FoolboxFilled
@@ -404,7 +404,7 @@
   id: JanitorGear
   equipment:
     shoes: ClothingShoesGaloshes
-    id: JanitorPDA
+    id: IS14_PdaJanitor
     ears: ClothingHeadsetService
     belt: ClothingBeltJanitorFilled
     pocket1: KeyRingJanitor
@@ -432,6 +432,7 @@
 # Source: ad9cfe0c41:Resources/Prototypes/Roles/Jobs/Civilian/lawyer.yml
 - type: job
   id: Lawyer
+  setPreference: false # IS14: only the IS14 roster is selectable.
   name: job-name-lawyer
   description: job-description-lawyer
   playTimeTracker: JobLawyer
@@ -498,7 +499,7 @@
   id: LibrarianGear
   equipment:
     shoes: ClothingShoesBootsLaceup
-    id: LibrarianPDA
+    id: IS14_PdaLibrarian
     ears: ClothingHeadsetService
     pocket1: d20Dice
     pocket2: HandLabeler
@@ -540,7 +541,7 @@
 - type: startingGear
   id: MimeGear
   equipment:
-    id: MimePDA
+    id: IS14_PdaMime
     pocket1: CrayonMime
     ears: ClothingHeadsetService
   storage:
@@ -589,7 +590,7 @@
   id: MusicianGear
   equipment:
     shoes: ClothingShoesBootsLaceup
-    id: MusicianPDA
+    id: IS14_PdaMusician
     ears: ClothingHeadsetService
 - type: chameleonOutfit
   id: MusicianChameleonOutfit
@@ -629,7 +630,7 @@
   id: ServiceWorkerGear
   equipment:
     shoes: ClothingShoesColorBlack
-    id: ServiceWorkerPDA
+    id: IS14_PdaServiceWorker
     ears: ClothingHeadsetService
 - type: chameleonOutfit
   id: ServiceWorkerChameleonOutfit

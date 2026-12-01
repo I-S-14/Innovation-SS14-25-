@@ -22,7 +22,7 @@
   id: PsychologistGear
   equipment:
     shoes: ClothingShoesLeather
-    id: PsychologistPDA
+    id: IS14_PdaPsychologist
     ears: ClothingHeadsetMedical
   storage:
     back:

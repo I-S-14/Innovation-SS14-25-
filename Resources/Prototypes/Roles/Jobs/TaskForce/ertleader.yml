@@ -45,7 +45,7 @@
     neck: ExecutiveIDCard # Goobstation - Executive Access!
     gloves: ClothingHandsGlovesCombat
     outerClothing: ClothingOuterHardsuitERTLeader
-    id: ERTLeaderPDA
+    id: IS14_PdaIntelOfficer
     ears: ClothingHeadsetAltCentCom
     belt: ClothingBeltMilitaryWebbingFilledERT # Goobstation
     pocket1: WeaponPulsePistol # Literally described as "Favored sidearm of NT ERT operatives". Is never used anywhere else.

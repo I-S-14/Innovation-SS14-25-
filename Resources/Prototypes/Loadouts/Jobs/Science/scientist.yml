@@ -166,7 +166,7 @@
 - type: loadout
   id: ScientistPDA
   equipment:
-    id: SciencePDA
+    id: IS14_PdaScientist
 
 # IS14 Edit - Senior loadout закомментирован
 #- type: loadout

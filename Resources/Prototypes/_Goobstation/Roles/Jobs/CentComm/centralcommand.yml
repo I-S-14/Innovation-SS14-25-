@@ -36,7 +36,7 @@
     back: ClothingBackpackSatchelLeatherFilledNavyOfficer
     outerClothing: ClothingOuterArmourInvisible
     neck: ExecutiveIDCard
-    id: NavyOfficerPDA
+    id: IS14_PdaOfficerMOCO
     ears: ClothingHeadsetAltCentCom
     belt: ClothingBeltSheathFilledNavyOfficer
 
@@ -78,7 +78,7 @@
     back: ClothingBackpackSatchelLeatherFilledNavyOfficer
     outerClothing: ClothingOuterArmourInvisible
     neck: ExecutiveIDCard
-    id: NavyCaptainPDA
+    id: IS14_PdaOfficerMOCO
     ears: ClothingHeadsetAltCentCom
     belt: ClothingBeltSheathFilledNavyOfficer
     pocket1: NukeOverride
@@ -122,7 +122,7 @@
     back: ClothingBackpackChameleonFilledUndercover
     outerClothing: ClothingOuterArmourInvisibleChameleon
     neck: ClothingNeckChameleon
-    id: ChameleonPDA
+    id: IS14_PdaIntelOfficer
     ears: ClothingHeadsetChameleon
     pocket1: WeaponPistolCentcommAgent
 
@@ -165,7 +165,7 @@
     back: ClothingBackpackSatchelLeatherFilledSpecOps
     outerClothing: ClothingOuterArmourInvisible
     neck: ExecutiveIDCard
-    id: SpecialOperationsOfficerPDA
+    id: IS14_PdaOfficerMOCO
     ears: ClothingHeadsetAltCentCom
     belt: ClothingBeltHolsterFilledCentComm
     suitstorage: WeaponRifleAnnie
@@ -208,7 +208,7 @@
     back: ClothingBackpackSatchelLeatherFilledNavyOfficer
     outerClothing: ClothingOuterArmourInvisible
     neck: ExecutiveIDCard
-    id: DiplomatPDA
+    id: IS14_PdaOfficerMOCO
     ears: ClothingHeadsetAltCentCom
 
 # Inspector
@@ -248,7 +248,7 @@
     back: ClothingBackpackSatchelLeatherFilledInspector
     outerClothing: ClothingOuterArmourInvisible
     neck: ExecutiveIDCard
-    id: InspectorPDA
+    id: IS14_PdaOfficerMOCO
     ears: ClothingHeadsetAltCentCom
     belt: BoxFolderCentComClipboard
 

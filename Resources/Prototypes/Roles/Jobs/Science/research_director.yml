@@ -53,7 +53,7 @@
 - type: startingGear
   id: ResearchDirectorGear
   equipment:
-    id: RnDPDA
+    id: IS14_PdaRD
     ears: ClothingHeadsetAltScience # Goobstation
   storage:
     back:

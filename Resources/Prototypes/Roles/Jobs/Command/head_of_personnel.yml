@@ -80,7 +80,7 @@
   id: HoPGear
   equipment:
 #   shoes: ClothingShoesColorBrown # IS14-edit: moved to the IS14HopShoes loadout group
-    id: HoPPDA
+    id: IS14_PdaHOP
     #gloves: ClothingHandsGlovesHop
     ears: ClothingHeadsetAltCommand
     belt: BoxFolderClipboardThreePapers

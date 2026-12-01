@@ -36,7 +36,7 @@
 - type: startingGear
   id: ParamedicGear
   equipment:
-    id: ParamedicPDA
+    id: IS14_PdaParamedic
     ears: ClothingHeadsetMedical
 
 - type: chameleonOutfit

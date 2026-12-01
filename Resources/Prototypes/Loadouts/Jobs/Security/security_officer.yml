@@ -164,7 +164,7 @@
 - type: loadout
   id: SecurityPDA
   equipment:
-    id: SecurityPDA
+    id: IS14_PdaSecurityOfficer
 
 # IS14 Edit - Senior loadout закомментирован
 #- type: loadout
