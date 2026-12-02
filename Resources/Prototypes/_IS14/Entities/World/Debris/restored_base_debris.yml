@@ -1,0 +1,9 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/BaseDebris: 5327c414c5:Resources/Prototypes/Entities/World/Debris/base_debris.yml
+
+- type: entity
+  id: BaseDebris
+  abstract: 'true'
+  components:
+  - type: OwnedDebris
+  - type: LocalityLoader

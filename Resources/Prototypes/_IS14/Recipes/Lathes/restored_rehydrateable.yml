@@ -1,0 +1,9 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# latheRecipe/BaseCubeRecipe: bd217732d1:Resources/Prototypes/Recipes/Lathes/rehydrateable.yml
+
+- type: latheRecipe
+  abstract: 'true'
+  id: BaseCubeRecipe
+  completetime: '30'
+  materials:
+    Biomass: '16'

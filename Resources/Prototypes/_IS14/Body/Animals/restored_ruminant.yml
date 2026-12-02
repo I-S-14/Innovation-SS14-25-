@@ -1,0 +1,9 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/BaseMobRuminant: bd217732d1:Resources/Prototypes/Body/Animals/ruminant.yml
+
+- type: entity
+  id: BaseMobRuminant
+  abstract: 'true'
+  components:
+  - type: Body
+    prototype: AnimalRuminant

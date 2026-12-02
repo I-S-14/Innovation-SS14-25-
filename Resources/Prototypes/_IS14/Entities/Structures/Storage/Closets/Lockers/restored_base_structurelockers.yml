@@ -1,0 +1,33 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/LockerBaseSecure: 5327c414c5:Resources/Prototypes/Entities/Structures/Storage/Closets/Lockers/base_structurelockers.yml
+
+- type: entity
+  id: LockerBaseSecure
+  parent: IS14LockerBaseCommon # IS14-change: keep Goob's 150/300 without inheriting weak-locker destruction.
+  abstract: 'true'
+  components:
+  - type: Damageable
+    damageContainer: StructuralInorganic
+    damageModifierSet: StructuralMetallic
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: '300'
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+    - trigger: !type:DamageTrigger
+        damage: '150'
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+          params:
+            volume: '-6'
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SheetSteel1:
+            min: '1'
+            max: '2'

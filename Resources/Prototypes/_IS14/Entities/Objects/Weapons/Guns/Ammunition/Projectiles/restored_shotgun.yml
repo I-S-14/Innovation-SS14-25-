@@ -1,0 +1,16 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/PelletShotgun: 5327c414c5:Resources/Prototypes/Entities/Objects/Weapons/Guns/Ammunition/Projectiles/shotgun.yml
+
+- type: entity
+  parent: BaseBullet
+  id: PelletShotgun
+  categories: [HideSpawnMenu]
+  name: pellet (.50)
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: '10'
+        Structural: '15'
+      woundSeverityMultipliers:
+        Piercing: 1.5 # IS14: retain the original Goob/IS14 wound severity.

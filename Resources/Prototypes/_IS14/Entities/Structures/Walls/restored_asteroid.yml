@@ -1,0 +1,44 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/WallRockAndesite: 5327c414c5:Resources/Prototypes/Entities/Structures/Walls/asteroid.yml
+# entity/WallRockBasalt: 5327c414c5:Resources/Prototypes/Entities/Structures/Walls/asteroid.yml
+
+- type: entity
+  id: WallRockAndesite
+  name: andesite
+  parent: WallRock
+  components:
+  - type: Icon
+    sprite: Structures/Walls/rock.rsi
+    state: rock_andesite
+  - type: Sprite
+    sprite: Structures/Walls/rock.rsi
+    layers:
+    - state: rock_andesite
+  - type: IconSmooth
+    key: stone
+    states:
+    - !type:EdgeSpriteSmoothing
+      base: rock_andesite_
+      mask:
+      - stone
+      index: '1'
+- type: entity
+  id: WallRockBasalt
+  name: basalt
+  parent: WallRock
+  components:
+  - type: Icon
+    sprite: Structures/Walls/rock.rsi
+    state: rock_wall
+  - type: Sprite
+    sprite: Structures/Walls/rock.rsi
+    layers:
+    - state: rock_wall
+  - type: IconSmooth
+    key: stone
+    states:
+    - !type:EdgeSpriteSmoothing
+      base: rock_wall_
+      mask:
+      - stone
+      index: '1'
