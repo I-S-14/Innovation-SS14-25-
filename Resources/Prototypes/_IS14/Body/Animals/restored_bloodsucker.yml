@@ -1,0 +1,9 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/BaseMobBloodsucker: bd217732d1:Resources/Prototypes/Body/Animals/bloodsucker.yml
+
+- type: entity
+  id: BaseMobBloodsucker
+  abstract: 'true'
+  components:
+  - type: Body
+    prototype: Bloodsucker

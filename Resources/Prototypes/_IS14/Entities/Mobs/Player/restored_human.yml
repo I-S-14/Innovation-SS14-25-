@@ -1,0 +1,8 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/MobHuman: 5327c414c5:Resources/Prototypes/Entities/Mobs/Player/human.yml
+
+- type: entity
+  save: 'false'
+  name: Urist McHands
+  parent: BaseMobHuman
+  id: MobHuman

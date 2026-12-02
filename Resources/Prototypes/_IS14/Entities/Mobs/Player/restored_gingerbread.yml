@@ -1,0 +1,16 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/MobGingerbread: 5327c414c5:Resources/Prototypes/Entities/Mobs/Player/gingerbread.yml
+
+- type: entity
+  save: 'false'
+  name: Urist McCookie
+  parent: BaseMobGingerbread
+  id: MobGingerbread
+  components:
+  - type: Respirator
+    damage:
+      types:
+        Asphyxiation: '0.5'
+    damageRecovery:
+      types:
+        Asphyxiation: '-1.0'

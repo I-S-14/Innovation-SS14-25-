@@ -1,0 +1,8 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/MobDwarf: 5327c414c5:Resources/Prototypes/Entities/Mobs/Player/dwarf.yml
+
+- type: entity
+  save: 'false'
+  name: Urist McHands The Dwarf
+  parent: BaseMobDwarf
+  id: MobDwarf

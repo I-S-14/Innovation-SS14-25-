@@ -1,0 +1,16 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/MobArachnid: 5327c414c5:Resources/Prototypes/Entities/Mobs/Player/arachnid.yml
+
+- type: entity
+  save: 'false'
+  name: Urist McWeb
+  parent: BaseMobArachnid
+  id: MobArachnid
+  components:
+  - type: Respirator
+    damage:
+      types:
+        Asphyxiation: '1.5'
+    damageRecovery:
+      types:
+        Asphyxiation: '-0.5'

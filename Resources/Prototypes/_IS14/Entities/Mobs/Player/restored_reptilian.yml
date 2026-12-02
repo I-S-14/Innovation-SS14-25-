@@ -1,0 +1,9 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/MobReptilian: 5327c414c5:Resources/Prototypes/Entities/Mobs/Player/reptilian.yml
+
+- type: entity
+  save: 'false'
+  name: Urist McScales
+  suffix: Urisst' Mzhand
+  parent: BaseMobReptilian
+  id: MobReptilian

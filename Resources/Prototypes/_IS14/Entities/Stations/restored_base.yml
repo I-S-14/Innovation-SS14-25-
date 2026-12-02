@@ -1,0 +1,8 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/BaseStationGateway: 5327c414c5:Resources/Prototypes/Entities/Stations/base.yml
+
+- type: entity
+  id: BaseStationGateway
+  abstract: 'true'
+  components:
+  - type: GatewayGenerator
