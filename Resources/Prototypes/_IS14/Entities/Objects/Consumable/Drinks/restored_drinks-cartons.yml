@@ -1,0 +1,14 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/DrinkCartonSmallBaseFull: 5327c414c5:Resources/Prototypes/Entities/Objects/Consumable/Drinks/drinks-cartons.yml
+
+- type: entity
+  abstract: 'true'
+  parent: DrinkCartonBaseFull
+  id: DrinkCartonSmallBaseFull
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: '50'
+  - type: Item
+    size: Small

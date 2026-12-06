@@ -1,0 +1,8 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/MobMoth: 5327c414c5:Resources/Prototypes/Entities/Mobs/Player/moth.yml
+
+- type: entity
+  save: 'false'
+  name: Urist McFluff
+  parent: BaseMobMoth
+  id: MobMoth

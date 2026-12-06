@@ -1,0 +1,5 @@
+PASS: 8324 unique asset records; all sizes checked against filesystem.
+PASS: 700 candidate assets; member-file sizes match candidate totals.
+PASS: known literal, special-character, directory-loaded and dynamic references classified correctly.
+PASS: independent ripgrep search found no direct references in 707 candidate paths; final 700 are a subset.
+No textures were modified or deleted.

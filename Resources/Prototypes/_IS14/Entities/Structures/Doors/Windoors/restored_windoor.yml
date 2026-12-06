@@ -1,0 +1,8 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/WindoorSecurePlasma: 5327c414c5:Resources/Prototypes/Entities/Structures/Doors/Windoors/windoor.yml
+
+- type: entity
+  id: WindoorSecurePlasma
+  parent: BaseSecurePlasmaWindoor
+  name: secure plasma windoor
+  description: It's a sturdy purple window *and* a sliding door. Spectacular!

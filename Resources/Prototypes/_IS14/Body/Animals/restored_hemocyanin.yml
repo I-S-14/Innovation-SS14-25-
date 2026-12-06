@@ -1,0 +1,9 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/BaseMobHemocyanin: bd217732d1:Resources/Prototypes/Body/Animals/hemocyanin.yml
+
+- type: entity
+  id: BaseMobHemocyanin
+  abstract: 'true'
+  components:
+  - type: Body
+    prototype: AnimalHemocyanin

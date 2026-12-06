@@ -1,0 +1,15 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/EdibleBase: 5327c414c5:Resources/Prototypes/Entities/Objects/Consumable/Food/food_base.yml
+
+- type: entity
+  abstract: 'true'
+  parent: BaseItem
+  id: EdibleBase
+  components:
+  - type: FlavorProfile
+    flavors:
+    - food
+  - type: Edible
+  - type: Sprite
+  - type: StaticPrice
+    price: '0'

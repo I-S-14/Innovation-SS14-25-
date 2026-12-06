@@ -1,0 +1,7 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/MobSlimePerson: 5327c414c5:Resources/Prototypes/Entities/Mobs/Player/slime.yml
+
+- type: entity
+  save: 'false'
+  parent: BaseMobSlimePerson
+  id: MobSlimePerson

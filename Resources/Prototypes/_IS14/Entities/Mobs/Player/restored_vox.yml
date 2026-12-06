@@ -1,0 +1,8 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/MobVox: 5327c414c5:Resources/Prototypes/Entities/Mobs/Player/vox.yml
+
+- type: entity
+  save: 'false'
+  name: Uristititi McVox
+  parent: BaseMobVox
+  id: MobVox
