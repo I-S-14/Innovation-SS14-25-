@@ -38,6 +38,18 @@
   - GenpopLeave
   - Robotics #Goob
   - Journalism #Goob
+  #IS14-change start: specialized station access.
+  - Paramedic
+  - Morgue
+  - MorgueSecure
+  - Surgery
+  - Virology
+  - Psychology
+  - EVA
+  - Vault
+  - AIUpload
+  - Mining
+  #IS14-change end
 
 - type: accessGroup
   id: General

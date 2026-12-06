@@ -21,6 +21,9 @@
   - Maintenance
   - Engineering
   - External
+  #IS14-change start: specialized station access.
+  - EVA
+  #IS14-change end
   extendedAccess:
   - Atmospherics
   special: # Goobstation

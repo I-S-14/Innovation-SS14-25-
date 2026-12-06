@@ -1,0 +1,38 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: accessLevel
+  id: Morgue
+  name: is14-access-morgue
+
+- type: accessLevel
+  id: MorgueSecure
+  name: is14-access-morguesecure
+
+- type: accessLevel
+  id: Surgery
+  name: is14-access-surgery
+
+- type: accessLevel
+  id: Virology
+  name: is14-access-virology
+
+- type: accessLevel
+  id: Psychology
+  name: is14-access-psychology
+
+- type: accessLevel
+  id: EVA
+  name: is14-access-eva
+
+- type: accessLevel
+  id: Vault
+  name: is14-access-vault
+
+- type: accessLevel
+  id: AIUpload
+  name: is14-access-aiupload
+
+- type: accessLevel
+  id: Mining
+  name: is14-access-mining
+

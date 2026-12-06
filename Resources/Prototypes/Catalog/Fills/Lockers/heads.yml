@@ -446,7 +446,9 @@
   parent: LockerFreezerBase
   components:
   - type: AccessReader
-    access: [ [ "Command" ] ]
+    #IS14-change start: dedicated area access.
+    access: [["Vault"]]
+    #IS14-change end
   - type: EntityTableContainerFill
     containers:
       entity_storage: !type:NestedSelector

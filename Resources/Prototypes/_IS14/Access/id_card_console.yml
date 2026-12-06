@@ -1,0 +1,104 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+# UI groups are separate from job accessGroup prototypes. New entries appear on consoles automatically.
+
+- type: idCardAccessGroup
+  id: IS14Medical
+  name: is14-id-group-medical
+  order: 0
+  access:
+  - Medical
+  - Chemistry
+  - Paramedic
+  - Morgue
+  - MorgueSecure
+  - Surgery
+  - Virology
+  - Psychology
+
+- type: idCardAccessGroup
+  id: IS14Engineering
+  name: is14-id-group-engineering
+  order: 1
+  access:
+  - Engineering
+  - Atmospherics
+
+- type: idCardAccessGroup
+  id: IS14Security
+  name: is14-id-group-security
+  order: 2
+  access:
+  - Security
+  - Brig
+  - Armory
+  - Detective
+  - GenpopEnter
+  - GenpopLeave
+
+- type: idCardAccessGroup
+  id: IS14Science
+  name: is14-id-group-science
+  order: 3
+  access:
+  - Research
+  - Robotics
+  - AIUpload
+
+- type: idCardAccessGroup
+  id: IS14Cargo
+  name: is14-id-group-cargo
+  order: 4
+  access:
+  - Cargo
+  - Salvage
+  - Mining
+
+- type: idCardAccessGroup
+  id: IS14Service
+  name: is14-id-group-service
+  order: 5
+  access:
+  - Service
+  - Bar
+  - Kitchen
+  - Hydroponics
+  - Janitor
+  - Chapel
+  - Theatre
+  - Lawyer
+  - Journalism
+
+- type: idCardAccessGroup
+  id: IS14General
+  name: is14-id-group-general
+  order: 6
+  access:
+  - Maintenance
+  - External
+  - Cryogenics
+  - EVA
+
+- type: idCardAccessGroup
+  id: IS14Command
+  name: is14-id-group-command
+  order: 7
+  access:
+  - Command
+  - Captain
+  - HeadOfPersonnel
+  - ChiefMedicalOfficer
+  - ChiefEngineer
+  - HeadOfSecurity
+  - ResearchDirector
+  - Quartermaster
+  - Vault
+
+- type: idCardAccessGroup
+  id: IS14CentralCommand
+  name: is14-id-group-centralcommand
+  order: 8
+  access:
+  - CentralCommand
+  - NanotrasenRepresentative
+  - BlueshieldOfficer

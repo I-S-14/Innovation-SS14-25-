@@ -47,6 +47,10 @@
   - Cryogenics
   - GenpopEnter
   - GenpopLeave
+  #IS14-change start: specialized station access.
+  - Morgue
+  - EVA
+  #IS14-change end
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]

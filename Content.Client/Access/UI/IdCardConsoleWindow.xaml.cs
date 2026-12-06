@@ -2,6 +2,7 @@
 
 using System.Linq;
 using Content.Shared.Access;
+using Content.Client._IS14.Controls;
 using Content.Shared.Access.Systems;
 using Content.Shared.CCVar;
 using Content.Shared.Roles;
@@ -15,6 +16,7 @@ using static Content.Shared.Access.Components.IdCardConsoleComponent;
 
 namespace Content.Client.Access.UI
 {
+    //IS14-change start: stage card edits locally and apply as one guarded write.
     [GenerateTypedNameReferences]
     public sealed partial class IdCardConsoleWindow : DefaultWindow
     {
@@ -45,39 +47,9 @@ namespace Content.Client.Access.UI
             _owner = owner;
 
             FullNameLineEdit.OnTextEntered += _ => SubmitData();
-            FullNameLineEdit.IsValid = s => s.Length <= _cfgManager.GetCVar(CCVars.MaxNameLength);
-            FullNameLineEdit.OnTextChanged += _ =>
-            {
-                FullNameSaveButton.Disabled = FullNameSaveButton.Text == _lastFullName;
-            };
-            FullNameSaveButton.OnPressed += _ => SubmitData();
-
+            FullNameLineEdit.IsValid = text => text.Length <= _cfgManager.GetCVar(CCVars.MaxNameLength);
             JobTitleLineEdit.OnTextEntered += _ => SubmitData();
-            JobTitleLineEdit.IsValid = s => s.Length <= _cfgManager.GetCVar(CCVars.MaxIdJobLength);
-            JobTitleLineEdit.OnTextChanged += _ =>
-            {
-                JobTitleSaveButton.Disabled = JobTitleLineEdit.Text == _lastJobTitle;
-            };
-            JobTitleSaveButton.OnPressed += _ => SubmitData();
-            // Goobstation Start
-            SearchLineEdit.OnTextChanged += args =>
-            {
-                var query = args.Text.Trim();
-                var containerChild = AccessLevelControlContainer.GetChild(0);
-                containerChild.RemoveAllChildren();
-
-                if (string.IsNullOrEmpty(query))
-                {
-                    foreach (var button in _accessButtons.ButtonsList.Values)
-                        containerChild.AddChild(button);
-                    return;
-                }
-
-                foreach (var (id, button) in _accessButtons.ButtonsList)
-                    if (id.Id.Contains(query, StringComparison.CurrentCultureIgnoreCase))
-                        containerChild.AddChild(button);
-            };
-            // Goobstation End
+            JobTitleLineEdit.IsValid = text => text.Length <= _cfgManager.GetCVar(CCVars.MaxIdJobLength);
 
             var jobs = _prototypeManager.EnumeratePrototypes<JobPrototype>().ToList();
             jobs.Sort((x, y) => string.Compare(x.LocalizedName, y.LocalizedName, StringComparison.CurrentCulture));
@@ -90,32 +62,38 @@ namespace Content.Client.Access.UI
                 }
 
                 _jobPrototypeIds.Add(job.ID);
-                JobPresetOptionButton.AddItem(Loc.GetString(job.Name), _jobPrototypeIds.Count - 1);
             }
+
+            InitializeJobIconChoices();
 
             SelectAllButton.OnPressed += _ =>
             {
                 SetAllAccess(true);
-                SubmitData();
+                MarkAccessDraft();
             };
 
             DeselectAllButton.OnPressed += _ =>
             {
                 SetAllAccess(false);
-                SubmitData();
+                MarkAccessDraft();
             };
 
-            JobPresetOptionButton.OnItemSelected += SelectJobPreset;
+            JobPresetDropDown.OnItemSelected += SelectJobPreset;
             _accessButtons.Populate(accessLevels, prototypeManager);
-            AccessLevelControlContainer.AddChild(_accessButtons);
+
+            InitializeAccessEditor();
 
             foreach (var (id, button) in _accessButtons.ButtonsList)
             {
-                button.OnPressed += _ => SubmitData();
+                //IS14-change start
+                button.OnPressed += _ => MarkAccessDraft();
+                //IS14-change end
             }
         }
 
-        /// <param name="enabled">If true, every individual access button will be pressed. If false, each will be depressed.</param>
+        /// <param name="enabled">
+        /// If true, select every editable access; otherwise deselect them.
+        /// </param>
         private void SetAllAccess(bool enabled)
         {
             foreach (var button in _accessButtons.ButtonsList.Values)
@@ -125,15 +103,18 @@ namespace Content.Client.Access.UI
             }
         }
 
-        private void SelectJobPreset(OptionButton.ItemSelectedEventArgs args)
+        private void SelectJobPreset(string id)
         {
-            if (!_prototypeManager.TryIndex(_jobPrototypeIds[args.Id], out JobPrototype? job))
+            if (!_prototypeManager.TryIndex(id, out JobPrototype? job))
             {
                 return;
             }
 
+            _jobPresetDirty = id != _lastJobProto;
             JobTitleLineEdit.Text = Loc.GetString(job.Name);
-            args.Button.SelectId(args.Id);
+            JobPresetDropDown.SelectedId = id;
+            SetJobIconChoice(job.Icon.Id);
+            _iconDirty = JobIconDropDown.SelectedId != _lastState?.TargetIdJobIcon.Id;
 
             SetAllAccess(false);
 
@@ -162,7 +143,9 @@ namespace Content.Client.Access.UI
                 }
             }
 
-            SubmitData();
+            //IS14-change start
+            MarkAccessDraft();
+            //IS14-change end
         }
 
         public void UpdateState(IdCardConsoleBoundUserInterfaceState state)
@@ -182,8 +165,11 @@ namespace Content.Client.Access.UI
             var interfaceEnabled =
                 state.IsPrivilegedIdPresent && state.IsPrivilegedIdAuthorized && state.IsTargetIdPresent;
 
-            var fullNameDirty = _lastFullName != null && FullNameLineEdit.Text != state.TargetIdFullName;
-            var jobTitleDirty = _lastJobTitle != null && JobTitleLineEdit.Text != state.TargetIdJobTitle;
+            //IS14-change start
+            var resetDraft = BeginAccessState(state, interfaceEnabled);
+            var fullNameDirty = !resetDraft && FullNameLineEdit.Text != (_lastFullName ?? string.Empty);
+            var jobTitleDirty = !resetDraft && JobTitleLineEdit.Text != (_lastJobTitle ?? string.Empty);
+            //IS14-change end
 
             FullNameLabel.Modulate = interfaceEnabled ? Color.White : Color.Gray;
             FullNameLineEdit.Editable = interfaceEnabled;
@@ -192,8 +178,6 @@ namespace Content.Client.Access.UI
                 FullNameLineEdit.Text = state.TargetIdFullName ?? string.Empty;
             }
 
-            FullNameSaveButton.Disabled = !interfaceEnabled || !fullNameDirty;
-
             JobTitleLabel.Modulate = interfaceEnabled ? Color.White : Color.Gray;
             JobTitleLineEdit.Editable = interfaceEnabled;
             if (!jobTitleDirty)
@@ -201,43 +185,50 @@ namespace Content.Client.Access.UI
                 JobTitleLineEdit.Text = state.TargetIdJobTitle ?? string.Empty;
             }
 
-            JobTitleSaveButton.Disabled = !interfaceEnabled || !jobTitleDirty;
+            JobPresetDropDown.Disabled = !interfaceEnabled;
 
-            JobPresetOptionButton.Disabled = !interfaceEnabled;
+            //IS14-change start
+            UpdateAccessDraft(state, interfaceEnabled);
+            //IS14-change end
 
-            _accessButtons.UpdateState(state.TargetIdAccessList?.ToList() ??
-                                       new List<ProtoId<AccessLevelPrototype>>(),
-                                       state.AllowedModifyAccessList?.ToList() ??
-                                       new List<ProtoId<AccessLevelPrototype>>());
-
-            var jobIndex = _jobPrototypeIds.IndexOf(state.TargetIdJobPrototype);
-            // If the job index is < 0 that means they don't have a job registered in the station records
-            // or the IdCardComponent's JobPrototype field.
-            // For example, a new ID from a box would have no job index.
-            if (jobIndex < 0)
+            if (resetDraft || !_jobPresetDirty)
             {
-                jobIndex = _jobPrototypeIds.IndexOf(_defaultJob);
+                JobPresetDropDown.SelectedId = _jobPrototypeIds.Contains(state.TargetIdJobPrototype.Id)
+                    ? state.TargetIdJobPrototype.Id : _defaultJob.Id;
             }
-
-            JobPresetOptionButton.SelectId(jobIndex);
 
             _lastFullName = state.TargetIdFullName;
             _lastJobTitle = state.TargetIdJobTitle;
             _lastJobProto = state.TargetIdJobPrototype;
+            UpdateJobIconChoice(state, resetDraft);
+            RefreshAccessActions();
         }
 
         private void SubmitData()
         {
             // Don't send this if it isn't dirty.
-            var jobProtoDirty = _lastJobProto != null &&
-                                _jobPrototypeIds[JobPresetOptionButton.SelectedId] != _lastJobProto;
+            var jobProtoDirty = _jobPresetDirty && JobPresetDropDown.SelectedId != null;
 
+            //IS14-change start
+            if (_lastState == null || !_editorEnabled || _pendingWrite != Guid.Empty)
+                return;
+            _pendingWrite = Guid.NewGuid();
+            RefreshAccessActions();
+            //IS14-change end
             _owner.SubmitData(
                 FullNameLineEdit.Text,
                 JobTitleLineEdit.Text,
                 // Iterate over the buttons dictionary, filter by `Pressed`, only get key from the key/value pair
                 _accessButtons.ButtonsList.Where(x => x.Value.Pressed).Select(x => x.Key).ToList(),
-                jobProtoDirty ? _jobPrototypeIds[JobPresetOptionButton.SelectedId] : null);
+                jobProtoDirty
+                    ? new ProtoId<JobPrototype>(JobPresetDropDown.SelectedId!)
+                    : (ProtoId<JobPrototype>?)null,
+                //IS14-change start
+                _lastState.Target, _pendingWrite,
+                _draftExpectedAccess ?? _lastState.TargetIdAccessList?.ToList() ?? new(),
+                _iconDirty || _jobPresetDirty ? JobIconDropDown.SelectedId : null);
+                //IS14-change end
         }
     }
 }
+//IS14-change end

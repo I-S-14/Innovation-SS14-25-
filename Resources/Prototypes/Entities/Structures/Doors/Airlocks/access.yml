@@ -260,11 +260,15 @@
 - type: entity
   parent: AirlockMining
   id: AirlockMiningLocked
-  suffix: Mining, Locked Salvage
+  #IS14-change start
+  suffix: Mining, Locked
+  #IS14-change end
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsSalvage ]
+      #IS14-change start: use dedicated access.
+      board: [ IS14DoorElectronicsMining ]
+      #IS14-change end
 
 - type: entity
   parent: AirlockMedical
@@ -278,11 +282,15 @@
 - type: entity
   parent: AirlockVirology
   id: AirlockVirologyLocked
-  suffix: Virology, Locked Medical
+  #IS14-change start
+  suffix: Virology, Locked
+  #IS14-change end
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsMedical ]
+      #IS14-change start: use dedicated access.
+      board: [ IS14DoorElectronicsVirology ]
+      #IS14-change end
 
 - type: entity
   parent: AirlockChemistry
@@ -296,11 +304,15 @@
 - type: entity
   parent: AirlockMedical
   id: AirlockMedicalMorgueLocked
-  suffix: Medical-Morgue, Locked Medical-Detective-Chapel # group suffix, to not forget to put morgue door instead of normal med door
+  #IS14-change start
+  suffix: Morgue, Locked
+  #IS14-change end
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsMorgue ]
+      #IS14-change start: use dedicated access.
+      board: [ IS14DoorElectronicsMorgue ]
+      #IS14-change end
 
 - type: entity
   parent: AirlockScience
@@ -451,20 +463,28 @@
 - type: entity
   parent: AirlockSecurity
   id: AirlockVaultLocked
-  suffix: Security-Vault, Locked Security-Command # sec group
+  #IS14-change start
+  suffix: Vault, Locked
+  #IS14-change end
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsVault ]
+      #IS14-change start: use dedicated access.
+      board: [ IS14DoorElectronicsVault ]
+      #IS14-change end
 
 - type: entity
   parent: AirlockCommand
   id: AirlockEVALocked
-  suffix: EVA, Locked External-Command
+  #IS14-change start
+  suffix: EVA, Locked
+  #IS14-change end
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsEVA ]
+      #IS14-change start: use dedicated access.
+      board: [ IS14DoorElectronicsEVA ]
+      #IS14-change end
 
 # Glass Airlocks
 - type: entity
@@ -681,11 +701,15 @@
 - type: entity
   parent: AirlockMiningGlass
   id: AirlockMiningGlassLocked
-  suffix: Mining, Locked Salvage
+  #IS14-change start
+  suffix: Mining, Locked
+  #IS14-change end
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsSalvage ]
+      #IS14-change start: use dedicated access.
+      board: [ IS14DoorElectronicsMining ]
+      #IS14-change end
 
 - type: entity
   parent: AirlockChemistryGlass
@@ -708,11 +732,15 @@
 - type: entity
   parent: AirlockMedicalGlass
   id: AirlockMedicalMorgueGlassLocked
-  suffix: Medical-Morgue, Locked Medical-Detective-Chapel # med group
+  #IS14-change start
+  suffix: Morgue, Locked
+  #IS14-change end
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsMorgue ]
+      #IS14-change start: use dedicated access.
+      board: [ IS14DoorElectronicsMorgue ]
+      #IS14-change end
 
 - type: entity
   parent: AirlockMedicalGlass
@@ -726,11 +754,15 @@
 - type: entity
   parent: AirlockVirologyGlass
   id: AirlockVirologyGlassLocked
-  suffix: Virology, Locked Medical
+  #IS14-change start
+  suffix: Virology, Locked
+  #IS14-change end
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsMedical ]
+      #IS14-change start: use dedicated access.
+      board: [ IS14DoorElectronicsVirology ]
+      #IS14-change end
 
 - type: entity
   parent: AirlockScienceGlass
@@ -879,11 +911,15 @@
 - type: entity
   parent: AirlockCommandGlassLocked
   id: AirlockEVAGlassLocked
-  suffix: EVA, Locked External-Command
+  #IS14-change start
+  suffix: EVA, Locked
+  #IS14-change end
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsEVA ]
+      #IS14-change start: use dedicated access.
+      board: [ IS14DoorElectronicsEVA ]
+      #IS14-change end
 
 - type: entity
   parent: AirlockSyndicateGlass

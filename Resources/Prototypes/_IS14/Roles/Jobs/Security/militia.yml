@@ -29,6 +29,10 @@
   - Service
   - External
   - Cryogenics
+  - EVA
+  - Morgue
+  - MorgueSecure
+  - Vault
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]
@@ -67,6 +71,7 @@
   - Service
   - External
   - Cryogenics
+  - EVA
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]
@@ -107,6 +112,7 @@
   - Service
   - External
   - Cryogenics
+  - EVA
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]
@@ -177,6 +183,9 @@
   - Service
   - External
   - Cryogenics
+  - Morgue
+  - EVA
+  - MorgueSecure
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]
@@ -218,6 +227,10 @@
   - Service
   - External
   - Cryogenics
+  - Morgue
+  - EVA
+  - MorgueSecure
+  - Surgery
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]
@@ -259,6 +272,7 @@
   - Service
   - External
   - Cryogenics
+  - EVA
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]
@@ -300,6 +314,7 @@
   - Service
   - External
   - Cryogenics
+  - EVA
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]

@@ -18,4 +18,7 @@
   - ChiefEngineer
   - Engineering
   - Atmospherics
+  #IS14-change start: specialized station access.
+  - EVA
+  #IS14-change end
   - Maintenance # Goob change; Because maintenance doors often don't have firelocks in them

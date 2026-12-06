@@ -43,6 +43,10 @@
   - Cryogenics
   - External # Goobstation
   - Robotics # CorvaxGoob
+  #IS14-change start: specialized station access.
+  - EVA
+  - AIUpload
+  #IS14-change end
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]

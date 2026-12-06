@@ -1,0 +1,12 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<is14:IS14IconButton
+    xmlns="https://spacestation14.io"
+    xmlns:is14="clr-namespace:Content.Client._IS14.Controls"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <BoxContainer HorizontalExpand="True" SeparationOverride="6" MouseFilter="Ignore">
+    <TextureRect Name="ButtonIcon" SetSize="16 16" Stretch="KeepAspectCentered"
+                 VerticalAlignment="Center" MouseFilter="Ignore" Visible="False"
+                 ModulateSelfOverride="{x:Static is14:IS14Palette.Text}" />
+    <Control Name="CaptionHost" HorizontalExpand="True" VerticalAlignment="Center" MouseFilter="Ignore" />
+  </BoxContainer>
+</is14:IS14IconButton>

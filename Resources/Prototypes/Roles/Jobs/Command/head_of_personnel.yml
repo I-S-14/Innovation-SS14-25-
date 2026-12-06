@@ -69,6 +69,18 @@
   - Medical
   - Journalism # Goob
   - Robotics # Goob
+  #IS14-change start: specialized station access.
+  - Paramedic
+  - Morgue
+  - EVA
+  - MorgueSecure
+  - Surgery
+  - Virology
+  - Psychology
+  - Vault
+  - AIUpload
+  - Mining
+  #IS14-change end
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]

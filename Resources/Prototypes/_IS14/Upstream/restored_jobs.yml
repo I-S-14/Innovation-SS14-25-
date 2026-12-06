@@ -244,6 +244,7 @@
   access:
   - Chapel
   - Maintenance
+  - Morgue
   special:
   - !type:AddComponentSpecial
     components:

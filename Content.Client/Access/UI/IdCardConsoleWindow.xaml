@@ -1,59 +1,210 @@
 <!--
 SPDX-License-Identifier: AGPL-3.0-or-later
+IS14-change start: department navigation, employee sidebar and a fixed commit bar.
 -->
-
 <DefaultWindow xmlns="https://spacestation14.io"
-            MinSize="650 290">
-    <BoxContainer Orientation="Vertical">
-        <!-- Privileged and target IDs, crew manifest button. -->
-        <GridContainer Columns="2">
-            <GridContainer Columns="3" HorizontalExpand="True">
-                <Label Text="{Loc 'id-card-console-window-privileged-id'}" />
-                <Button Name="PrivilegedIdButton" Access="Public"/>
-                <Label Name="PrivilegedIdLabel" />
-
-                <Label Text="{Loc 'id-card-console-window-target-id'}" />
-                <Button Name="TargetIdButton" Access="Public"/>
-                <Label Name="TargetIdLabel" />
-            </GridContainer>
-            <BoxContainer Orientation="Vertical">
-                <Button Name="CrewManifestButton" Access="Public" Text="{Loc 'crew-manifest-button-label'}" />
+               xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+               xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+               xmlns:is14="clr-namespace:Content.Client._IS14.Controls"
+               MinSize="960 600" SetSize="1060 720">
+  <PanelContainer Name="ConsoleBackdrop" HorizontalExpand="True" VerticalExpand="True">
+    <PanelContainer.PanelOverride>
+      <gfx:StyleBoxFlat BackgroundColor="{x:Static is14:IS14Palette.Backdrop}"
+                        BorderColor="{x:Static is14:IS14Palette.Border}" BorderThickness="1" />
+    </PanelContainer.PanelOverride>
+    <BoxContainer Orientation="Vertical" Margin="10" SeparationOverride="8"
+                  HorizontalExpand="True" VerticalExpand="True">
+      <BoxContainer SeparationOverride="8">
+        <Label Text="{Loc 'is14-id-console-heading'}" StyleClasses="LabelHeading" HorizontalExpand="True" />
+        <is14:IS14IconButton Name="CrewManifestButton"
+                            IconPath="/Textures/Interface/VerbIcons/group.svg.192dpi.png" Access="Public"
+                            Text="{Loc 'crew-manifest-button-label'}" />
+      </BoxContainer>
+      <BoxContainer SeparationOverride="8">
+        <PanelContainer Name="AuthorizationPanel" HorizontalExpand="True">
+          <PanelContainer.PanelOverride>
+            <gfx:StyleBoxFlat BackgroundColor="{x:Static is14:IS14Palette.Panel}"
+                              BorderColor="{x:Static is14:IS14Palette.Border}" BorderThickness="1"
+                              ContentMarginLeftOverride="9" ContentMarginRightOverride="9"
+                              ContentMarginTopOverride="9" ContentMarginBottomOverride="9" />
+          </PanelContainer.PanelOverride>
+          <BoxContainer Orientation="Vertical" SeparationOverride="4">
+            <BoxContainer SeparationOverride="8">
+              <Label Text="{Loc 'is14-id-authorization'}" StyleClasses="LabelKeyText" HorizontalExpand="True" />
+              <Label Name="AuthorizationStatus" StyleClasses="LabelSubText" />
             </BoxContainer>
-        </GridContainer>
-        <Control MinSize="0 8" />
-        <!-- Full name and job title editing. -->
-        <GridContainer Columns="3" HSeparationOverride="4">
-            <Label Name="FullNameLabel" Text="{Loc 'id-card-console-window-full-name-label'}" />
-            <LineEdit Name="FullNameLineEdit" HorizontalExpand="True" />
-            <Button Name="FullNameSaveButton" Text="{Loc 'id-card-console-window-save-button'}" Disabled="True" />
-
-            <Label Name="JobTitleLabel" Text="{Loc 'id-card-console-window-job-title-label'}" />
-            <LineEdit Name="JobTitleLineEdit" HorizontalExpand="True" />
-            <Button Name="JobTitleSaveButton" Text="{Loc 'id-card-console-window-save-button'}" Disabled="True" />
-        </GridContainer>
-        <Control MinSize="0 8" />
-        <!-- Job preset selection, grant/revoke all access buttons. -->
-        <BoxContainer Margin="0 8 0 4">
-            <BoxContainer>
-                <Label Text="{Loc 'id-card-console-window-job-selection-label'}" />
-                <OptionButton Name="JobPresetOptionButton" />
+            <BoxContainer SeparationOverride="8">
+              <Label Name="PrivilegedIdLabel" HorizontalExpand="True" ClipText="True"
+                     VerticalAlignment="Center" />
+              <is14:IS14IconButton Name="PrivilegedIdButton"
+                                  IconPath="/Textures/Interface/VerbIcons/insert.svg.192dpi.png" Access="Public"
+                                  MinWidth="86" />
             </BoxContainer>
-            <Control HorizontalExpand="True"/>
-            <BoxContainer>
-                <Button Name="SelectAllButton" Text="{Loc 'id-card-console-window-select-all-button'}" />
-                <Button Name="DeselectAllButton" Text="{Loc 'id-card-console-window-deselect-all-button'}" />
+          </BoxContainer>
+        </PanelContainer>
+        <PanelContainer Name="TargetPanel" HorizontalExpand="True">
+          <PanelContainer.PanelOverride>
+            <gfx:StyleBoxFlat BackgroundColor="{x:Static is14:IS14Palette.Panel}"
+                              BorderColor="{x:Static is14:IS14Palette.Border}" BorderThickness="1"
+                              ContentMarginLeftOverride="9" ContentMarginRightOverride="9"
+                              ContentMarginTopOverride="9" ContentMarginBottomOverride="9" />
+          </PanelContainer.PanelOverride>
+          <BoxContainer Orientation="Vertical" SeparationOverride="4">
+            <Label Text="{Loc 'is14-id-target'}" StyleClasses="LabelKeyText" />
+            <BoxContainer SeparationOverride="8">
+              <Label Name="TargetIdLabel" HorizontalExpand="True" ClipText="True" VerticalAlignment="Center" />
+              <is14:IS14IconButton Name="TargetIdButton"
+                                  IconPath="/Textures/Interface/VerbIcons/insert.svg.192dpi.png" Access="Public"
+                                  MinWidth="86" />
             </BoxContainer>
+          </BoxContainer>
+        </PanelContainer>
+      </BoxContainer>
+      <BoxContainer HorizontalExpand="True" VerticalExpand="True" SeparationOverride="8">
+        <PanelContainer Name="EmployeePanel" MinWidth="283" MaxWidth="283">
+          <PanelContainer.PanelOverride>
+            <gfx:StyleBoxFlat BackgroundColor="{x:Static is14:IS14Palette.Panel}"
+                              BorderColor="{x:Static is14:IS14Palette.Border}" BorderThickness="1"
+                              ContentMarginLeftOverride="9" ContentMarginRightOverride="9"
+                              ContentMarginTopOverride="9" ContentMarginBottomOverride="9" />
+          </PanelContainer.PanelOverride>
+          <ScrollContainer Name="EmployeeScroll" HScrollEnabled="False" ReserveScrollbarSpace="True"
+                           VerticalExpand="True" HorizontalExpand="True">
+            <BoxContainer Orientation="Vertical" SeparationOverride="6" HorizontalExpand="True" Margin="0 0 5 0">
+              <Label Text="{Loc 'is14-id-employee'}" StyleClasses="LabelHeading" />
+              <Label Name="FullNameLabel" Text="{Loc 'id-card-console-window-full-name-label'}" />
+              <LineEdit Name="FullNameLineEdit" HorizontalExpand="True">
+                <LineEdit.StyleBoxOverride>
+                  <gfx:StyleBoxFlat BackgroundColor="{x:Static is14:IS14Palette.Backdrop}"
+                                    BorderColor="{x:Static is14:IS14Palette.BorderBright}" BorderThickness="1"
+                                    ContentMarginLeftOverride="6" ContentMarginRightOverride="6"
+                                    ContentMarginTopOverride="6" ContentMarginBottomOverride="6" />
+                </LineEdit.StyleBoxOverride>
+              </LineEdit>
+              <Label Name="JobTitleLabel" Text="{Loc 'id-card-console-window-job-title-label'}" />
+              <LineEdit Name="JobTitleLineEdit" HorizontalExpand="True">
+                <LineEdit.StyleBoxOverride>
+                  <gfx:StyleBoxFlat BackgroundColor="{x:Static is14:IS14Palette.Backdrop}"
+                                    BorderColor="{x:Static is14:IS14Palette.BorderBright}" BorderThickness="1"
+                                    ContentMarginLeftOverride="6" ContentMarginRightOverride="6"
+                                    ContentMarginTopOverride="6" ContentMarginBottomOverride="6" />
+                </LineEdit.StyleBoxOverride>
+              </LineEdit>
+              <Control MinHeight="6" />
+              <Label Text="{Loc 'is14-id-job-template'}" StyleClasses="LabelKeyText" />
+              <is14:DropDown Name="JobPresetDropDown" ClipCaption="True" HorizontalExpand="True" />
+              <Label Text="{Loc 'is14-id-job-template-hint'}" StyleClasses="LabelSubText" />
+              <Label Text="{Loc 'is14-id-job-icon'}" StyleClasses="LabelKeyText" />
+              <is14:DropDown Name="JobIconDropDown" ClipCaption="True" HorizontalExpand="True" />
+              <Control MinHeight="10" />
+              <BoxContainer>
+                <Label Text="{Loc 'is14-id-presets-heading'}" StyleClasses="LabelHeading" HorizontalExpand="True" />
+                <Label Name="PresetCountLabel" StyleClasses="LabelSubText" />
+              </BoxContainer>
+              <is14:DropDown Name="PresetDropDown" ClipCaption="True" HorizontalExpand="True"
+                             Placeholder="{Loc 'is14-id-no-presets'}" />
+              <BoxContainer SeparationOverride="4">
+                <is14:IS14IconButton Name="PresetAddButton"
+                                    IconPath="/Textures/Interface/VerbIcons/plus.svg.192dpi.png"
+                                    Text="{Loc 'is14-id-preset-add'}" HorizontalExpand="True" ClipText="True" />
+                <is14:IS14IconButton Name="PresetReplaceButton"
+                                    IconPath="/Textures/Interface/VerbIcons/refresh.svg.192dpi.png"
+                                    Text="{Loc 'is14-id-preset-replace'}" HorizontalExpand="True" ClipText="True" />
+              </BoxContainer>
+              <LineEdit Name="PresetNameEdit" HorizontalExpand="True"
+                        PlaceHolder="{Loc 'is14-id-preset-name'}">
+                <LineEdit.StyleBoxOverride>
+                  <gfx:StyleBoxFlat BackgroundColor="{x:Static is14:IS14Palette.Backdrop}"
+                                    BorderColor="{x:Static is14:IS14Palette.BorderBright}" BorderThickness="1"
+                                    ContentMarginLeftOverride="6" ContentMarginRightOverride="6"
+                                    ContentMarginTopOverride="6" ContentMarginBottomOverride="6" />
+                </LineEdit.StyleBoxOverride>
+              </LineEdit>
+              <BoxContainer SeparationOverride="4">
+                <is14:IS14IconButton Name="PresetSaveButton"
+                                    IconPath="/Textures/Interface/Nano/lined_paper.svg.96dpi.png"
+                                    Text="{Loc 'is14-id-save-preset'}" HorizontalExpand="True" ClipText="True" />
+                <is14:IS14IconButton Name="PresetDeleteButton"
+                                    IconPath="/Textures/Interface/VerbIcons/delete.svg.192dpi.png"
+                                    Text="{Loc 'is14-id-preset-delete'}" HorizontalExpand="True" ClipText="True"
+                                    Accent="{x:Static is14:IS14Palette.Bad}" />
+              </BoxContainer>
+              <Label Text="{Loc 'is14-id-presets-scope'}" StyleClasses="LabelSubText" />
+            </BoxContainer>
+          </ScrollContainer>
+        </PanelContainer>
+        <PanelContainer Name="AccessPanel" HorizontalExpand="True" VerticalExpand="True">
+          <PanelContainer.PanelOverride>
+            <gfx:StyleBoxFlat BackgroundColor="{x:Static is14:IS14Palette.Panel}"
+                              BorderColor="{x:Static is14:IS14Palette.Border}" BorderThickness="1"
+                              ContentMarginLeftOverride="9" ContentMarginRightOverride="9"
+                              ContentMarginTopOverride="9" ContentMarginBottomOverride="9" />
+          </PanelContainer.PanelOverride>
+          <BoxContainer Orientation="Vertical" SeparationOverride="8" HorizontalExpand="True" VerticalExpand="True">
+            <BoxContainer HorizontalExpand="True" VerticalExpand="True" SeparationOverride="10">
+              <BoxContainer Orientation="Vertical" MinWidth="220" MaxWidth="220" SeparationOverride="6">
+                <Label Text="{Loc 'is14-id-departments'}" StyleClasses="LabelKeyText" />
+                <ScrollContainer HScrollEnabled="False" ReserveScrollbarSpace="True"
+                                 VerticalExpand="True" HorizontalExpand="True">
+                  <BoxContainer Name="GroupNavigation" Orientation="Vertical" SeparationOverride="2"
+                                HorizontalExpand="True" />
+                </ScrollContainer>
+                <is14:IS14IconButton Name="SelectAllButton"
+                                    IconPath="/Textures/Interface/VerbIcons/unlock.svg.192dpi.png"
+                                    Text="{Loc 'is14-id-all-grant'}" />
+                <is14:IS14IconButton Name="DeselectAllButton"
+                                    IconPath="/Textures/Interface/VerbIcons/lock.svg.192dpi.png"
+                                    Accent="{x:Static is14:IS14Palette.Bad}"
+                                    Text="{Loc 'is14-id-all-revoke'}" />
+              </BoxContainer>
+              <BoxContainer Orientation="Vertical" HorizontalExpand="True" VerticalExpand="True"
+                            SeparationOverride="6">
+                <Label Name="GroupTitleLabel" StyleClasses="LabelHeading" ClipText="True" />
+                <Label Name="GroupSummaryLabel" StyleClasses="LabelSubText" />
+                <BoxContainer SeparationOverride="4">
+                  <is14:IS14IconButton Name="GrantVisibleButton"
+                                      IconPath="/Textures/Interface/VerbIcons/unlock.svg.192dpi.png"
+                                      Text="{Loc 'is14-id-shown-grant'}" HorizontalExpand="True" ClipText="True" />
+                  <is14:IS14IconButton Name="RevokeVisibleButton"
+                                      IconPath="/Textures/Interface/VerbIcons/lock.svg.192dpi.png"
+                                      Text="{Loc 'is14-id-shown-revoke'}" HorizontalExpand="True" ClipText="True"
+                                      Accent="{x:Static is14:IS14Palette.Bad}" />
+                </BoxContainer>
+                <ScrollContainer Name="AccessScroll" HScrollEnabled="False" ReserveScrollbarSpace="True"
+                                 VerticalExpand="True" HorizontalExpand="True">
+                  <BoxContainer Name="AccessLevelControlContainer" Orientation="Vertical"
+                                SeparationOverride="4" HorizontalExpand="True">
+                    <Label Name="EmptyAccessLabel" Text="{Loc 'is14-id-no-results'}"
+                           StyleClasses="LabelSubText" Visible="False" />
+                  </BoxContainer>
+                </ScrollContainer>
+              </BoxContainer>
+            </BoxContainer>
+          </BoxContainer>
+        </PanelContainer>
+      </BoxContainer>
+      <PanelContainer Name="CommitPanel">
+        <PanelContainer.PanelOverride>
+          <gfx:StyleBoxFlat BackgroundColor="{x:Static is14:IS14Palette.Panel}"
+                            BorderColor="{x:Static is14:IS14Palette.Border}" BorderThickness="1"
+                            ContentMarginLeftOverride="9" ContentMarginRightOverride="9"
+                            ContentMarginTopOverride="9" ContentMarginBottomOverride="9" />
+        </PanelContainer.PanelOverride>
+        <BoxContainer SeparationOverride="8">
+          <BoxContainer Orientation="Vertical" HorizontalExpand="True" VerticalAlignment="Center">
+            <Label Name="DraftStatusLabel" ClipText="True" />
+            <Label Name="ChangesLabel" FontColorOverride="{x:Static is14:IS14Palette.Muted}" ClipText="True" StyleClasses="LabelSubText" />
+          </BoxContainer>
+          <is14:IS14IconButton Name="ResetAccessButton"
+                              IconPath="/Textures/Interface/Nano/circular_arrow.svg.96dpi.png"
+                              Text="{Loc 'is14-id-reset'}" MinWidth="90" />
+          <is14:IS14IconButton Name="ApplyAccessButton"
+                              IconPath="/Textures/Interface/Nano/Monotone/monotone_checkbox_checked.svg.96dpi.png"
+                              Accent="{x:Static is14:IS14Palette.Good}"
+                              Text="{Loc 'is14-id-apply'}" MinWidth="180" />
         </BoxContainer>
-        <!-- Goobstation Start -->
-        <GridContainer Columns="3">
-            <Label Text="{Loc 'id-card-console-window-job-search-label'}" />
-            <TextureRect SetSize="16 16"
-                         Stretch="KeepAspectCentered"
-                         TexturePath="/Textures/Interface/VerbIcons/examine.svg.192dpi.png">
-            </TextureRect>
-            <LineEdit Name="SearchLineEdit" HorizontalExpand="True" />
-        </GridContainer>
-        <Control Name="AccessLevelControlContainer" />
-        <!-- Goobstation End -->
+      </PanelContainer>
     </BoxContainer>
+  </PanelContainer>
 </DefaultWindow>
+<!-- IS14-change end -->

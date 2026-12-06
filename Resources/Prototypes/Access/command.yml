@@ -24,6 +24,17 @@
   - HeadOfSecurity
   - Quartermaster
   - ResearchDirector
+  #IS14-change start: specialized station access.
+  - Morgue
+  - MorgueSecure
+  - Surgery
+  - Virology
+  - Psychology
+  - EVA
+  - Vault
+  - AIUpload
+  - Mining
+  #IS14-change end
 
 - type: accessLevel
   id: EmergencyShuttleRepealAll

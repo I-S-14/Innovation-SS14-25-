@@ -162,7 +162,7 @@
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsMedical ]
+      board: [ IS14DoorElectronicsVirology ]
 
 - type: entity
   parent: IS14AirlockChemistry
@@ -180,7 +180,7 @@
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsMorgue ]
+      board: [ IS14DoorElectronicsMorgue ]
 
 - type: entity
   parent: IS14AirlockScience
@@ -335,7 +335,7 @@
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsVault ]
+      board: [ IS14DoorElectronicsVault ]
 
 - type: entity
   parent: IS14AirlockCommand
@@ -344,7 +344,7 @@
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsExternal ]
+      board: [ IS14DoorElectronicsEVA ]
 
 # Glass Airlocks
 - type: entity
@@ -473,7 +473,7 @@
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsMorgue ]
+      board: [ IS14DoorElectronicsMorgue ]
 
 - type: entity
   parent: IS14AirlockMedicalGlass
@@ -491,7 +491,7 @@
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsMedical ]
+      board: [ IS14DoorElectronicsVirology ]
 
 - type: entity
   parent: IS14AirlockScienceGlass
@@ -644,7 +644,7 @@
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsExternal ]
+      board: [ IS14DoorElectronicsEVA ]
 
 # Maintenance Hatches
 - type: entity

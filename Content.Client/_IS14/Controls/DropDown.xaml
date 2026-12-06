@@ -1,0 +1,40 @@
+<!-- Licensed under IS14's EULA, see EULA.txt for more information. -->
+<is14:DropDown
+    xmlns="https://spacestation14.io"
+    xmlns:is14="clr-namespace:Content.Client._IS14.Controls"
+    xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client">
+  <is14:DropDown.StyleBoxOverride>
+    <gfx:StyleBoxFlat BorderThickness="1"
+                      ContentMarginLeftOverride="6" ContentMarginRightOverride="6"
+                      ContentMarginTopOverride="4" ContentMarginBottomOverride="4" />
+  </is14:DropDown.StyleBoxOverride>
+  <BoxContainer HorizontalExpand="True" MouseFilter="Ignore">
+    <PanelContainer Name="SwatchPanel" MinSize="14 14" VerticalAlignment="Center"
+                    Margin="0 0 6 0" MouseFilter="Ignore" Visible="False">
+      <PanelContainer.PanelOverride>
+        <gfx:StyleBoxFlat BorderThickness="1" />
+      </PanelContainer.PanelOverride>
+    </PanelContainer>
+    <TextureRect Name="ItemIcon" SetSize="14 14" Stretch="KeepAspectCentered"
+                 VerticalAlignment="Center" Margin="0 0 6 0" MouseFilter="Ignore" Visible="False" />
+    <Label Name="CaptionLabel" Align="Left" HorizontalExpand="True"
+           VerticalAlignment="Center" MouseFilter="Ignore" />
+    <TextureRect Name="Triangle" TexturePath="/Textures/Interface/Nano/inverted_triangle.svg.png"
+                 SetSize="10 10" Stretch="KeepAspectCentered" VerticalAlignment="Center"
+                 Margin="6 0 0 0" MouseFilter="Ignore" />
+  </BoxContainer>
+  <!-- Detached after loading and attached to the modal root only while open. -->
+  <Popup Name="ListPopup" Visible="False">
+    <PanelContainer Name="PopupPanel">
+      <PanelContainer.PanelOverride>
+        <gfx:StyleBoxFlat BorderThickness="1"
+                          ContentMarginLeftOverride="2" ContentMarginRightOverride="2"
+                          ContentMarginTopOverride="2" ContentMarginBottomOverride="2" />
+      </PanelContainer.PanelOverride>
+      <!-- ReturnMeasure preserves the full caption width while the height stays bounded. -->
+      <ScrollContainer ReturnMeasure="True" MaxHeight="220" HScrollEnabled="False">
+        <BoxContainer Name="PopupList" Orientation="Vertical" HorizontalExpand="True" />
+      </ScrollContainer>
+    </PanelContainer>
+  </Popup>
+</is14:DropDown>
