@@ -64,7 +64,7 @@ namespace Content.Client.Access.UI
                 _jobPrototypeIds.Add(job.ID);
             }
 
-            InitializeJobIconChoices();
+            InitializeJobPresetChoices();
 
             SelectAllButton.OnPressed += _ =>
             {
@@ -110,11 +110,9 @@ namespace Content.Client.Access.UI
                 return;
             }
 
-            _jobPresetDirty = id != _lastJobProto;
+            _jobPresetDirty = id != _lastJobProto || job.Icon.Id != _lastState?.TargetIdJobIcon.Id;
             JobTitleLineEdit.Text = Loc.GetString(job.Name);
             JobPresetDropDown.SelectedId = id;
-            SetJobIconChoice(job.Icon.Id);
-            _iconDirty = JobIconDropDown.SelectedId != _lastState?.TargetIdJobIcon.Id;
 
             SetAllAccess(false);
 
@@ -200,7 +198,6 @@ namespace Content.Client.Access.UI
             _lastFullName = state.TargetIdFullName;
             _lastJobTitle = state.TargetIdJobTitle;
             _lastJobProto = state.TargetIdJobPrototype;
-            UpdateJobIconChoice(state, resetDraft);
             RefreshAccessActions();
         }
 
@@ -226,7 +223,7 @@ namespace Content.Client.Access.UI
                 //IS14-change start
                 _lastState.Target, _pendingWrite,
                 _draftExpectedAccess ?? _lastState.TargetIdAccessList?.ToList() ?? new(),
-                _iconDirty || _jobPresetDirty ? JobIconDropDown.SelectedId : null);
+                null);
                 //IS14-change end
         }
     }

@@ -41,7 +41,10 @@
   - Morgue
   - MorgueSecure
   - Vault
+  - Pilot
+  - Brigmedic
   - EVA
+  - Court
   #IS14-change end
 
 - type: accessGroup

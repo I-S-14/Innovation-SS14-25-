@@ -12,6 +12,18 @@ namespace Content.Client._IS14.Controls;
 public partial class IS14TextButton : Button
 {
     private Color _accent = IS14Palette.Accent;
+    private bool _tintBackground;
+
+    /// <summary>Use the action's accent for its idle background as well as its interaction states.</summary>
+    public bool TintBackground
+    {
+        get => _tintBackground;
+        set
+        {
+            _tintBackground = value;
+            DrawModeChanged();
+        }
+    }
 
     public Color Accent
     {
@@ -41,9 +53,16 @@ public partial class IS14TextButton : Button
         var accent = _accent == default ? IS14Palette.Accent : _accent;
         var (background, border) = DrawMode switch
         {
-            DrawModeEnum.Pressed => (accent.WithAlpha(0.22f), accent),
-            DrawModeEnum.Hover => (IS14Palette.PanelRaised, accent.WithAlpha(0.7f)),
-            _ => (IS14Palette.PanelRaised, IS14Palette.Border),
+            DrawModeEnum.Pressed => (_tintBackground
+                ? Color.InterpolateBetween(IS14Palette.PanelRaised, accent, 0.6f)
+                : accent.WithAlpha(0.22f), accent),
+            DrawModeEnum.Hover => (_tintBackground
+                ? Color.InterpolateBetween(IS14Palette.PanelRaised, accent, 0.5f)
+                : IS14Palette.PanelRaised, accent.WithAlpha(0.7f)),
+            DrawModeEnum.Disabled => (IS14Palette.PanelRaised, IS14Palette.Border),
+            _ => (_tintBackground
+                ? Color.InterpolateBetween(IS14Palette.PanelRaised, accent, 0.38f)
+                : IS14Palette.PanelRaised, _tintBackground ? accent.WithAlpha(0.55f) : IS14Palette.Border),
         };
         if (StyleBoxOverride is not StyleBoxFlat style)
             return;

@@ -36,6 +36,7 @@
   - Morgue
   - EVA
   - MorgueSecure
+  - Court
   #IS14-change end
   special:
   - !type:AddImplantSpecial

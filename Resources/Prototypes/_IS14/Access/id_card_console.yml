@@ -23,6 +23,8 @@
   access:
   - Engineering
   - Atmospherics
+  - Telecommunications
+  - TechnicalStorage
 
 - type: idCardAccessGroup
   id: IS14Security
@@ -35,6 +37,9 @@
   - Detective
   - GenpopEnter
   - GenpopLeave
+  - Pilot
+  - Brigmedic
+  - Court
 
 - type: idCardAccessGroup
   id: IS14Science
@@ -42,8 +47,11 @@
   order: 3
   access:
   - Research
+  - Xenobiology
+  - Xenoarchaeology
   - Robotics
   - AIUpload
+  - AISatellite
 
 - type: idCardAccessGroup
   id: IS14Cargo

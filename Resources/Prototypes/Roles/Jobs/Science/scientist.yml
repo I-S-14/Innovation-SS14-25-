@@ -19,6 +19,10 @@
   access:
   - Research
   - Maintenance
+  #IS14-change start: specialized science access.
+  - Xenobiology
+  - Xenoarchaeology
+  #IS14-change end
 
 - type: startingGear
   id: ScientistGear

@@ -60,6 +60,9 @@
   - EVA
   - MorgueSecure
   - Vault
+  - Pilot
+  - Brigmedic
+  - Court
   #IS14-change end
   special:
   - !type:AddImplantSpecial

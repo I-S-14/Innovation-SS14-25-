@@ -17,7 +17,12 @@ namespace Content.IntegrationTests.Tests._IS14;
 
 public sealed class StationAccessTest : GameTest
 {
-    private const string NewAccess = "Morgue,MorgueSecure,Surgery,Virology,Psychology,EVA,Vault,AIUpload,Mining";
+    private const string InfrastructureAccess = "Court,AISatellite,Telecommunications,TechnicalStorage";
+    private const string EngineeringAccess = "Telecommunications,TechnicalStorage";
+    private const string SecurityAccess = "Pilot,Brigmedic";
+    private const string ScienceAccess = "Xenobiology,Xenoarchaeology";
+    private const string NewAccess = "Morgue,MorgueSecure,Surgery,Virology,Psychology,EVA,Vault,AIUpload,Mining,"
+        + ScienceAccess + "," + SecurityAccess + "," + InfrastructureAccess;
 
     [TestCase("Captain", NewAccess, "")]
     [TestCase("HeadOfPersonnel", NewAccess, "")]
@@ -30,20 +35,43 @@ public sealed class StationAccessTest : GameTest
     [TestCase("Chemist", "Morgue", "MorgueSecure,Surgery,Virology,Psychology,Vault,AIUpload,Mining")]
     [TestCase("MedicalIntern", "Morgue", "MorgueSecure,Surgery,Virology,Psychology,Vault,AIUpload,Mining")]
     [TestCase("Paramedic", "Morgue,EVA", "MorgueSecure,Surgery,Virology,Psychology,Vault,AIUpload,Mining")]
-    [TestCase("JobMedOfficer", "Morgue,MorgueSecure,Surgery,EVA", "Virology,Psychology,Vault,AIUpload,Mining")]
-    [TestCase("JobInvestigator", "Morgue,MorgueSecure,EVA", "Surgery,Virology,Psychology,Vault,AIUpload,Mining")]
-    [TestCase("Detective", "Morgue,MorgueSecure,EVA", "Surgery,Virology,Psychology,Vault,AIUpload,Mining")]
-    [TestCase("JobHosMilitia", "Morgue,MorgueSecure,Vault,EVA", "AIUpload,Mining,Virology,Psychology")]
-    [TestCase("HeadOfSecurity", "Morgue,MorgueSecure,Vault,EVA", "AIUpload,Mining,Virology,Psychology")]
+    [TestCase("JobMedOfficer", "Morgue,MorgueSecure,Surgery,EVA,Brigmedic",
+        "Pilot,Virology,Psychology,Vault,AIUpload,Mining")]
+    [TestCase("JobInvestigator", "Morgue,MorgueSecure,EVA,Court", "Surgery,Virology,Psychology,Vault,AIUpload,Mining")]
+    [TestCase("Detective", "Morgue,MorgueSecure,EVA,Court", "Surgery,Virology,Psychology,Vault,AIUpload,Mining")]
+    [TestCase("JobHosMilitia", "Morgue,MorgueSecure,Vault,EVA," + SecurityAccess + ",Court",
+        "AIUpload,Mining,Virology,Psychology")]
+    [TestCase("HeadOfSecurity", "Morgue,MorgueSecure,Vault,EVA," + SecurityAccess + ",Court",
+        "AIUpload,Mining,Virology,Psychology")]
     [TestCase("Quartermaster", "Mining,Vault,EVA", "AIUpload,Virology,Surgery,Psychology")]
     [TestCase("SalvageSpecialist", "Mining,EVA", "Vault,AIUpload,Virology,Surgery,Psychology")]
     [TestCase("SeniorExpeditioner", "Mining,EVA", "Vault,AIUpload,Virology,Surgery,Psychology")]
     [TestCase("ShaftMiner", "Mining,EVA", "Vault,AIUpload,Virology,Surgery,Psychology")]
-    [TestCase("ChiefEngineer", "AIUpload,EVA", "Vault,Mining,Virology,Surgery,Psychology")]
-    [TestCase("ResearchDirector", "AIUpload,EVA", "Vault,Mining,Virology,Surgery,Psychology")]
-    [TestCase("StationEngineer", "EVA", "Vault,AIUpload,Virology,Surgery,Psychology")]
+    [TestCase("ChiefEngineer", "AIUpload,EVA,AISatellite," + EngineeringAccess,
+        "Court,Vault,Mining,Virology,Surgery,Psychology")]
+    [TestCase("ResearchDirector", "AIUpload,EVA,AISatellite," + ScienceAccess,
+        "Court,Vault,Mining,Virology,Surgery,Psychology," + EngineeringAccess)]
+    [TestCase("Scientist", ScienceAccess, "Robotics,AIUpload,Vault,Mining")]
+    [TestCase("SeniorResearcher", ScienceAccess, "Robotics,AIUpload,Vault,Mining")]
+    [TestCase("ResearchAssistant", ScienceAccess, "Robotics,AIUpload,Vault,Mining")]
+    [TestCase("Roboticist", "Research,Robotics,TechnicalStorage",
+        ScienceAccess + ",Court,AISatellite,Telecommunications")]
+    [TestCase("StationEngineer", "EVA," + EngineeringAccess,
+        "Court,AISatellite,Vault,AIUpload,Virology,Surgery,Psychology")]
+    [TestCase("SeniorEngineer", "EVA," + EngineeringAccess, "Court,AISatellite,Vault,AIUpload")]
+    [TestCase("TechnicalAssistant", "EVA," + EngineeringAccess, "Court,AISatellite,Vault,AIUpload")]
+    [TestCase("AtmosphericTechnician", "EVA," + EngineeringAccess, "Court,AISatellite,Vault,AIUpload")]
+    [TestCase("IS_JobLawyer", "Court", "AISatellite," + EngineeringAccess)]
+    [TestCase("Lawyer", "Court", "AISatellite," + EngineeringAccess)]
+    [TestCase("Magistrate", "Court", "AISatellite," + EngineeringAccess)]
+    [TestCase("JobMupRepresentative", "Court", "AISatellite," + EngineeringAccess)]
+    [TestCase("Warden", "Court", "AISatellite," + EngineeringAccess)]
+    [TestCase("WardenHelper", "Court", "AISatellite," + EngineeringAccess)]
     [TestCase("Chaplain", "Morgue", "MorgueSecure,Surgery,Virology,Psychology,Vault,AIUpload,Mining")]
     [TestCase("ChurchServant", "Morgue", "MorgueSecure,Surgery,Virology,Psychology,Vault,AIUpload,Mining")]
+    [TestCase("IS_JobPilot", "Pilot,EVA", "Brigmedic,Vault,AIUpload")]
+    [TestCase("Pilot", "Pilot,EVA", "Brigmedic,Vault,AIUpload")]
+    [TestCase("JobMilitia", "Security,Brig", SecurityAccess + "," + InfrastructureAccess)]
     [TestCase("Passenger", "Maintenance", NewAccess)]
     public async Task JobsGrantTheirScopeWithoutGrantingOtherSpecialities(string jobId, string granted, string denied)
     {
@@ -101,6 +129,22 @@ public sealed class StationAccessTest : GameTest
                 ["IS14AirlockPsychologyGlassLocked"] = "Psychology",
                 ["IS14AirlockAIUploadLocked"] = "AIUpload",
                 ["IS14AirlockAIUploadGlassLocked"] = "AIUpload",
+                ["IS14AirlockXenobiologyLocked"] = "Xenobiology",
+                ["IS14AirlockXenobiologyGlassLocked"] = "Xenobiology",
+                ["IS14AirlockXenoarchaeologyLocked"] = "Xenoarchaeology",
+                ["IS14AirlockXenoarchaeologyGlassLocked"] = "Xenoarchaeology",
+                ["IS14AirlockPilotLocked"] = "Pilot",
+                ["IS14AirlockPilotGlassLocked"] = "Pilot",
+                ["IS14AirlockBrigmedicLocked"] = "Brigmedic",
+                ["IS14AirlockBrigmedicGlassLocked"] = "Brigmedic",
+                ["IS14AirlockCourtLocked"] = "Court",
+                ["IS14AirlockCourtGlassLocked"] = "Court",
+                ["IS14AirlockAISatelliteLocked"] = "AISatellite",
+                ["IS14AirlockAISatelliteGlassLocked"] = "AISatellite",
+                ["IS14AirlockTelecommunicationsLocked"] = "Telecommunications",
+                ["IS14AirlockTelecommunicationsGlassLocked"] = "Telecommunications",
+                ["IS14AirlockTechnicalStorageLocked"] = "TechnicalStorage",
+                ["IS14AirlockTechnicalStorageGlassLocked"] = "TechnicalStorage",
                 ["StationAiUploadComputer"] = "AIUpload",
                 ["CrateEVASecure"] = "EVA",
                 ["LockerFreezerVaultFilled"] = "Vault",

@@ -33,6 +33,9 @@
   - Morgue
   - MorgueSecure
   - Vault
+  - Pilot
+  - Brigmedic
+  - Court
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]
@@ -186,6 +189,7 @@
   - Morgue
   - EVA
   - MorgueSecure
+  - Court
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]
@@ -231,6 +235,7 @@
   - EVA
   - MorgueSecure
   - Surgery
+  - Brigmedic
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]
@@ -315,6 +320,7 @@
   - External
   - Cryogenics
   - EVA
+  - Pilot
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]
@@ -373,6 +379,7 @@
   - Lawyer
   - Brig
   - Maintenance
+  - Court
 
 - type: startingGear
   id: IS14GearLawyer
@@ -399,6 +406,7 @@
   - Service
   - Brig
   - Maintenance
+  - Court
 
 - type: startingGear
   id: IS14GearMupRepresentative

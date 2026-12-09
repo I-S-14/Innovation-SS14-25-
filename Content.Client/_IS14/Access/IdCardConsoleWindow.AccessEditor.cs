@@ -146,7 +146,6 @@ public sealed partial class IdCardConsoleWindow
             return;
         _accessDirty = false;
         _jobPresetDirty = false;
-        _iconDirty = false;
         _draftExpectedAccess = null;
         _writeRejected = false;
         FullNameLineEdit.Text = _lastState.TargetIdFullName ?? string.Empty;
@@ -187,7 +186,6 @@ public sealed partial class IdCardConsoleWindow
         {
             _accessDirty = false;
             _jobPresetDirty = false;
-            _iconDirty = false;
             _pendingWrite = Guid.Empty;
             _draftExpectedAccess = null;
         }
@@ -204,6 +202,9 @@ public sealed partial class IdCardConsoleWindow
         TargetIdButton.IconPath = state.IsTargetIdPresent
             ? "/Textures/Interface/VerbIcons/eject.svg.192dpi.png"
             : "/Textures/Interface/VerbIcons/insert.svg.192dpi.png";
+
+        PrivilegedIdButton.Accent = state.IsPrivilegedIdPresent ? IS14Palette.Warn : IS14Palette.Good;
+        TargetIdButton.Accent = state.IsTargetIdPresent ? IS14Palette.Warn : IS14Palette.Good;
 
         var selected = _accessDirty
             ? _accessButtons.ButtonsList.Where(x => x.Value.Pressed).Select(x => x.Key).ToList()
@@ -241,10 +242,10 @@ public sealed partial class IdCardConsoleWindow
         var removed = _accessButtons.ButtonsList.Count(x => !x.Value.Pressed && original.Contains(x.Key));
         var dirty = added + removed > 0 || FullNameLineEdit.Text != (_lastFullName ?? string.Empty)
             || JobTitleLineEdit.Text != (_lastJobTitle ?? string.Empty)
-            || _jobPresetDirty || _iconDirty;
+            || _jobPresetDirty;
         ApplyAccessButton.Disabled = !enabled || !dirty;
         ResetAccessButton.Disabled = !enabled || !dirty;
-        JobPresetDropDown.Disabled = JobIconDropDown.Disabled = !enabled;
+        JobPresetDropDown.Disabled = !enabled;
         FullNameLineEdit.Editable = JobTitleLineEdit.Editable = enabled;
         SelectAllButton.Disabled = DeselectAllButton.Disabled = !enabled;
         PresetNameEdit.Editable = enabled;
@@ -256,7 +257,7 @@ public sealed partial class IdCardConsoleWindow
         PresetSaveButton.Disabled = !enabled || presetName.Length == 0
             || (!overwrite && _lastState?.Presets.Count >= MaxAccessPresets);
         PresetSaveButton.Text = Loc.GetString(overwrite ? "is14-id-overwrite-preset" : "is14-id-save-preset");
-        PresetSaveButton.Accent = overwrite ? IS14Palette.Warn : IS14Palette.Accent;
+        PresetSaveButton.Accent = overwrite ? IS14Palette.Warn : IS14Palette.Good;
         PresetCountLabel.Text = $"{_lastState?.Presets.Count ?? 0}/{MaxAccessPresets}";
         PresetCountLabel.ToolTip = Loc.GetString("is14-id-preset-help");
 

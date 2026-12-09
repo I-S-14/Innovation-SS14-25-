@@ -2,7 +2,7 @@
 <is14:IS14GroupToggleButton
     xmlns="https://spacestation14.io"
     xmlns:is14="clr-namespace:Content.Client._IS14.Controls"
-    MinSize="32 30" MaxWidth="32">
+    MinSize="32 30" MaxWidth="32" TintBackground="True">
   <TextureRect Name="Mark" SetSize="16 16" Stretch="KeepAspectCentered"
                HorizontalAlignment="Center" VerticalAlignment="Center" MouseFilter="Ignore" />
 </is14:IS14GroupToggleButton>

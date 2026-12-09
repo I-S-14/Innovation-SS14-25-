@@ -72,3 +72,66 @@
   - type: AccessReader
     access: [["Mining"]]
 
+- type: entity
+  parent: DoorElectronicsResearch
+  id: IS14DoorElectronicsXenobiology
+  suffix: Xenobiology, Locked
+  components:
+  - type: AccessReader
+    access: [["Xenobiology"]]
+
+- type: entity
+  parent: DoorElectronicsResearch
+  id: IS14DoorElectronicsXenoarchaeology
+  suffix: Xenoarchaeology, Locked
+  components:
+  - type: AccessReader
+    access: [["Xenoarchaeology"]]
+
+- type: entity
+  parent: DoorElectronicsSecurity
+  id: IS14DoorElectronicsPilot
+  suffix: Pilot, Locked
+  components:
+  - type: AccessReader
+    access: [["Pilot"]]
+
+- type: entity
+  parent: DoorElectronicsSecurity
+  id: IS14DoorElectronicsBrigmedic
+  suffix: Brigmedic, Locked
+  components:
+  - type: AccessReader
+    access: [["Brigmedic"]]
+
+- type: entity
+  parent: DoorElectronicsSecurity
+  id: IS14DoorElectronicsCourt
+  suffix: Court, Locked
+  components:
+  - type: AccessReader
+    access: [["Court"]]
+
+- type: entity
+  parent: DoorElectronicsResearch
+  id: IS14DoorElectronicsAISatellite
+  suffix: AISatellite, Locked
+  components:
+  - type: AccessReader
+    access: [["AISatellite"]]
+
+- type: entity
+  parent: DoorElectronicsEngineering
+  id: IS14DoorElectronicsTelecommunications
+  suffix: Telecommunications, Locked
+  components:
+  - type: AccessReader
+    access: [["Telecommunications"]]
+
+- type: entity
+  parent: DoorElectronicsEngineering
+  id: IS14DoorElectronicsTechnicalStorage
+  suffix: TechnicalStorage, Locked
+  components:
+  - type: AccessReader
+    access: [["TechnicalStorage"]]

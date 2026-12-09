@@ -51,6 +51,9 @@
   #IS14-change start: specialized station access.
   - EVA
   - AIUpload
+  - AISatellite
+  - Telecommunications
+  - TechnicalStorage
   #IS14-change end
   special:
   - !type:AddImplantSpecial

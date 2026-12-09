@@ -452,6 +452,7 @@
   - Lawyer
   - Brig
   - Maintenance
+  - Court
   special:
   - !type:AddComponentSpecial
     components:

@@ -90,3 +90,146 @@
     containers:
       board: [ IS14DoorElectronicsMining ]
 
+- type: entity
+  parent: IS14AirlockScienceLocked
+  id: IS14AirlockXenobiologyLocked
+  suffix: Xenobiology, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsXenobiology ]
+
+- type: entity
+  parent: IS14AirlockScienceGlassLocked
+  id: IS14AirlockXenobiologyGlassLocked
+  suffix: Xenobiology, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsXenobiology ]
+
+- type: entity
+  parent: IS14AirlockScienceLocked
+  id: IS14AirlockXenoarchaeologyLocked
+  suffix: Xenoarchaeology, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsXenoarchaeology ]
+
+- type: entity
+  parent: IS14AirlockScienceGlassLocked
+  id: IS14AirlockXenoarchaeologyGlassLocked
+  suffix: Xenoarchaeology, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsXenoarchaeology ]
+
+- type: entity
+  parent: IS14AirlockSecurityLocked
+  id: IS14AirlockPilotLocked
+  suffix: Pilot, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsPilot ]
+
+- type: entity
+  parent: IS14AirlockSecurityGlassLocked
+  id: IS14AirlockPilotGlassLocked
+  suffix: Pilot, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsPilot ]
+
+- type: entity
+  parent: IS14AirlockSecurityLocked
+  id: IS14AirlockBrigmedicLocked
+  suffix: Brigmedic, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsBrigmedic ]
+
+- type: entity
+  parent: IS14AirlockSecurityGlassLocked
+  id: IS14AirlockBrigmedicGlassLocked
+  suffix: Brigmedic, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsBrigmedic ]
+
+- type: entity
+  parent: IS14AirlockSecurityLocked
+  id: IS14AirlockCourtLocked
+  suffix: Court, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsCourt ]
+
+- type: entity
+  parent: IS14AirlockSecurityGlassLocked
+  id: IS14AirlockCourtGlassLocked
+  suffix: Court, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsCourt ]
+
+- type: entity
+  parent: IS14AirlockScienceLocked
+  id: IS14AirlockAISatelliteLocked
+  suffix: AISatellite, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsAISatellite ]
+
+- type: entity
+  parent: IS14AirlockScienceGlassLocked
+  id: IS14AirlockAISatelliteGlassLocked
+  suffix: AISatellite, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsAISatellite ]
+
+- type: entity
+  parent: IS14AirlockEngineeringLocked
+  id: IS14AirlockTelecommunicationsLocked
+  suffix: Telecommunications, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsTelecommunications ]
+
+- type: entity
+  parent: IS14AirlockEngineeringGlassLocked
+  id: IS14AirlockTelecommunicationsGlassLocked
+  suffix: Telecommunications, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsTelecommunications ]
+
+- type: entity
+  parent: IS14AirlockEngineeringLocked
+  id: IS14AirlockTechnicalStorageLocked
+  suffix: TechnicalStorage, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsTechnicalStorage ]
+
+- type: entity
+  parent: IS14AirlockEngineeringGlassLocked
+  id: IS14AirlockTechnicalStorageGlassLocked
+  suffix: TechnicalStorage, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsTechnicalStorage ]

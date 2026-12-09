@@ -33,7 +33,7 @@ public sealed class IdCardConsoleAccessTest : GameTest
 {
     [TestCase("ru-RU")]
     [TestCase("en-US")]
-    public async Task DepartmentTogglesAndIconSelectionKeepTheDraft(string culture)
+    public async Task DepartmentTogglesAndJobTemplatesKeepTheDraft(string culture)
     {
         IdCardConsoleWindow window = default!;
         IdCardConsoleBoundUserInterface owner = default!;
@@ -113,16 +113,10 @@ public sealed class IdCardConsoleAccessTest : GameTest
                 Assert.That(jobItems.All(item => item.Icon != null), Is.True);
             });
             await Click(jobItems[0]);
-            await Click(window.FindControl<IS14TextButton>("ResetAccessButton"));
-            await Click(window.FindControl<DropDown>("JobIconDropDown"));
-            var iconItem = GetControls<IconTile>(modalRoot).First(item => !item.Selected);
-            await Pair.Client.WaitAssertion(() => Assert.That(iconItem.Icon, Is.Not.Null));
-            await Click(iconItem);
             await Pair.Client.WaitAssertion(() =>
             {
-                Assert.That(window.FindControl<LineEdit>("JobTitleLineEdit").Text, Is.EqualTo("Doctor"));
-                Assert.That(chemistry.Pressed, Is.False);
-                Assert.That(paramedic.Pressed, Is.True);
+                Assert.That(window.FindControl<LineEdit>("JobTitleLineEdit").Text, Is.EqualTo(jobItems[0].Caption));
+                Assert.That(paramedic.Pressed, Is.True, "A job template must preserve protected access.");
                 Assert.That(window.FindControl<IS14TextButton>("ApplyAccessButton").Disabled, Is.False);
             });
             await Click(window.FindControl<IS14TextButton>("ResetAccessButton"));
@@ -139,7 +133,22 @@ public sealed class IdCardConsoleAccessTest : GameTest
                 Assert.That(apply.GlobalPosition.Y, Is.GreaterThanOrEqualTo(scroll.GlobalPosition.Y + scroll.Size.Y));
                 Assert.That(apply.GlobalPosition.X + apply.Size.X,
                     Is.LessThanOrEqualTo(window.GlobalPosition.X + window.Size.X));
-                Assert.That(window.FindControl<ScrollContainer>("EmployeeScroll").ReserveScrollbarSpace, Is.True);
+                Assert.That(window.FindControl<ScrollContainer>("PresetsScroll").ReserveScrollbarSpace, Is.True);
+                var column = window.FindControl<BoxContainer>("EmployeeColumn");
+                var commit = window.FindControl<PanelContainer>("CommitPanel");
+                var employee = window.FindControl<PanelContainer>("EmployeePanel");
+                var employeeFields = window.FindControl<BoxContainer>("EmployeeFields");
+                Assert.That(employeeFields.Size.Y, Is.GreaterThanOrEqualTo(employeeFields.DesiredSize.Y));
+                var manifest = window.FindControl<IS14IconButton>("CrewManifestButton");
+                Assert.That(manifest.GlobalPosition.Y + manifest.Size.Y,
+                    Is.LessThanOrEqualTo(employee.GlobalPosition.Y + employee.Size.Y));
+                var presets = window.FindControl<PanelContainer>("PresetsPanel");
+                Assert.That(column.GlobalPosition.Y + column.Size.Y,
+                    Is.EqualTo(commit.GlobalPosition.Y + commit.Size.Y).Within(1));
+                Assert.That(commit.GlobalPosition.X, Is.GreaterThanOrEqualTo(column.GlobalPosition.X + column.Size.X));
+                Assert.That(presets.GlobalPosition.Y,
+                    Is.GreaterThanOrEqualTo(employee.GlobalPosition.Y + employee.Size.Y));
+                Assert.That(GetControls<DropDown>(window).Any(control => control.Name == "JobIconDropDown"), Is.False);
                 window.UpdateState(new IdCardConsoleBoundUserInterfaceState(true, true, true,
                     "Patient", "Doctor", new() { "Medical" }, new() { "Medical" }, "Passenger", "Auth", "Target"));
                 Assert.That(medicalToggle.State, Is.EqualTo(IS14GroupToggleButton.SelectionState.All),

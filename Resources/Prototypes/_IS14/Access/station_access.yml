@@ -36,3 +36,34 @@
   id: Mining
   name: is14-access-mining
 
+- type: accessLevel
+  id: Xenobiology
+  name: is14-access-xenobiology
+
+- type: accessLevel
+  id: Xenoarchaeology
+  name: is14-access-xenoarchaeology
+
+- type: accessLevel
+  id: Pilot
+  name: is14-access-pilot
+
+- type: accessLevel
+  id: Brigmedic
+  name: is14-access-brigmedic
+
+- type: accessLevel
+  id: Court
+  name: is14-access-court
+
+- type: accessLevel
+  id: AISatellite
+  name: is14-access-ai-satellite
+
+- type: accessLevel
+  id: Telecommunications
+  name: is14-access-telecommunications
+
+- type: accessLevel
+  id: TechnicalStorage
+  name: is14-access-technical-storage
