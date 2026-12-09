@@ -1,0 +1,9 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/BaseMobAnimal: bd217732d1:Resources/Prototypes/Body/Animals/animal.yml
+
+- type: entity
+  id: BaseMobAnimal
+  abstract: 'true'
+  components:
+  - type: Body
+    prototype: Animal

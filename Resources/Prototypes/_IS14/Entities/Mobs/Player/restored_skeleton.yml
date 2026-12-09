@@ -1,0 +1,13 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/MobSkeletonPerson: 5327c414c5:Resources/Prototypes/Entities/Mobs/Player/skeleton.yml
+
+- type: entity
+  save: 'false'
+  parent: BaseMobSkeletonPerson
+  id: MobSkeletonPerson
+  components:
+  - type: InteractionPopup
+    successChance: '1'
+    interactSuccessString: hugging-success-generic
+    interactSuccessSound: /Audio/Effects/thudswoosh.ogg
+    messagePerceivedByOthers: hugging-success-generic-others

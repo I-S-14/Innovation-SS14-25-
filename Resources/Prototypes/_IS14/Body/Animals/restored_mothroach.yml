@@ -1,0 +1,10 @@
+# IS14: restore required definitions lost during upstream resource reorganization.
+# entity/BaseMobMothroach: bd217732d1:Resources/Prototypes/Body/Animals/mothroach.yml
+
+- type: entity
+  parent: [MobNightVision]
+  id: BaseMobMothroach
+  abstract: 'true'
+  components:
+  - type: Body
+    prototype: Mothroach

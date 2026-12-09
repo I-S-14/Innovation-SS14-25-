@@ -1,0 +1,26 @@
+﻿kind,pattern,matching_assets,sources
+directory,Interface/Actions/*,36,Content.Client/_IS14/OS/Shell/IS14OsStyle.cs:19
+directory,Interface/AdminNotes/*,6,Content.Client/Administration/UI/Notes/AdminNotesLine.xaml.cs:22
+directory,Interface/Default/*,70,Content.Client/_IS14/OS/Shell/IS14OsStyle.cs:20
+directory,Interface/Emotes/*,30,Content.Client/_IS14/OS/Shell/IS14OsStyle.cs:18
+directory,Interface/Nano/*,88,Content.Client/_IS14/OS/Apps/CameraAppUi.cs:72 | Content.Client/_IS14/OS/Shell/IS14OsStyle.cs:17
+directory,Interface/VerbIcons/*,127,Content.Client/_IS14/OS/Shell/IS14OsStyle.cs:16
+directory,_CorvaxGoob/Structures/Power/Generation/FissionGenerator/indicator_lamps/*,6,Content.Client/_CorvaxGoob/Power/UI/TurbineWindow.xaml.cs:248
+directory,_CorvaxGoob/Structures/Power/Generation/FissionGenerator/reactor_part_inserted/*,9,Content.Client/_CorvaxGoob/Power/UI/NuclearReactorWindow.xaml.cs:254
+directory,_Goobstation/Interface/Paint/*,22,Content.Goobstation.Client/Paint/PaintWindow.xaml.cs:26
+directory,_IS14/Interface/OS/Apps/*,9,Content.Client/_IS14/OS/Shell/IS14OsStyle.cs:21
+interpolation,Interface/Changelog/*,12,Content.Client/Changelog/ChangelogEntry.xaml.cs:64
+interpolation,Interface/VerbIcons/*,127,Content.Shared/DeviceLinking/Systems/TwoWayLeverSystem.cs:64 | Content.Shared/DeviceLinking/Systems/TwoWayLeverSystem.cs:86
+interpolation,Structures/Power/Generation/PA/*.rsi,8,Content.Client/ParticleAccelerator/UI/ParticleAcceleratorControlMenu.xaml.cs:280
+interpolation,_Shitmed/Interface/Targeting/Status/*.rsi,11,Content.Client/HealthAnalyzer/UI/HealthAnalyzerWindow.xaml.cs:699 | Content.Client/_Shitmed/UserInterface/Systems/PartStatus/Widgets/PartStatusControl.xaml.cs:52
+ui_theme,Interface/Ashen/*,45,Resources/Prototypes/themes.yml
+ui_theme,Interface/Clockwork/*,40,Resources/Prototypes/themes.yml
+ui_theme,Interface/Default/*,70,Resources/Prototypes/themes.yml
+ui_theme,Interface/Minimalist/*,30,Resources/Prototypes/themes.yml
+ui_theme,Interface/Plasmafire/*,42,Resources/Prototypes/themes.yml
+ui_theme,Interface/Retro/*,42,Resources/Prototypes/themes.yml
+ui_theme,Interface/Slimecore/*,39,Resources/Prototypes/themes.yml
+ui_theme,Interface/TrasenKnox/*,41,Resources/Prototypes/themes.yml
+ui_theme,_Goobstation/Interface/CosmicCult/*,42,Resources/Prototypes/_Goobstation/themes.yml
+ui_theme,_White/Interface/Operative/*,50,Resources/Prototypes/_White/themes.yml
+ui_theme,_White/Interface/Xenomorph/*,49,Resources/Prototypes/_White/themes.yml

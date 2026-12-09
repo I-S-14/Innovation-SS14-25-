@@ -1,0 +1,63 @@
+{
+  "created_utc": "2026-12-02T10:01:48.125690+00:00",
+  "git_head": "bb149f7c71fe41d392878e4a2b15c42adf457fd0",
+  "source_files_scanned": 32874,
+  "source_bytes_scanned": 401793319,
+  "skipped_sources": 0,
+  "texture_files": 56468,
+  "texture_bytes": 273410559,
+  "texture_extensions": {
+    ".png": 49424,
+    ".json": 6271,
+    ".yml": 360,
+    ".webp": 143,
+    ".txt": 9,
+    ".svg": 184,
+    ".swsl": 74,
+    ".md": 1,
+    "(none)": 1,
+    ".ico": 1
+  },
+  "totals": {
+    "rsi": {
+      "count": 6257,
+      "bytes": 93172879,
+      "statuses": {
+        "possible_dynamic": {
+          "count": 13,
+          "bytes": 70782
+        },
+        "referenced_literal": {
+          "count": 5751,
+          "bytes": 85943982
+        },
+        "unreferenced": {
+          "count": 493,
+          "bytes": 7158115
+        }
+      }
+    },
+    "image": {
+      "count": 2067,
+      "bytes": 180020586,
+      "statuses": {
+        "possible_dynamic": {
+          "count": 656,
+          "bytes": 689392
+        },
+        "referenced_literal": {
+          "count": 1183,
+          "bytes": 176643097
+        },
+        "referenced_resolved": {
+          "count": 21,
+          "bytes": 64695
+        },
+        "unreferenced": {
+          "count": 207,
+          "bytes": 2623402
+        }
+      }
+    }
+  }
+}

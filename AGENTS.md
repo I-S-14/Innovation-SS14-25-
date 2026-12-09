@@ -147,6 +147,18 @@ Open PRs against `master` in this repository. Push changes to a feature branch, 
 The `close-master-pr.yml` workflow checks the source branch (`github.head_ref`), not the PR target:
 it closes PRs originating from `master`, `main`, or `develop`.
 
+### UTF-8 and Russian text
+
+Preserve UTF-8 when writing files, PR titles, descriptions, and comments containing Russian text.
+Do not pipe non-ASCII PowerShell here-strings into Python or other native programs using the default pipe encoding:
+Windows PowerShell can replace Cyrillic characters with literal `?` before the program receives them.
+Prefer writing Unicode content to a UTF-8 file with `apply_patch`, then reading that file explicitly as UTF-8.
+For GitHub CLI, use `--body-file`; for API requests, serialize JSON and encode the request body as UTF-8.
+Setting `[Console]::OutputEncoding` alone does not configure PowerShell's `$OutputEncoding` for native-process input.
+If a text pipe is necessary, explicitly configure `$OutputEncoding` as UTF-8 before piping.
+After publishing or editing a PR, read its title and body back through the API and compare them with the intended text.
+Do not treat a successful HTTP response as proof that Unicode was preserved.
+
 ## CI Workflows
 
 Key automated checks (`.github/workflows/`):
