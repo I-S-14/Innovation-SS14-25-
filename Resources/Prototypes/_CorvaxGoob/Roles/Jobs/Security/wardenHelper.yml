@@ -27,6 +27,11 @@
   - External
   - Detective
   - Cryogenics
+  #IS14-change start: specialized station access.
+  - Morgue
+  - EVA
+  - Court
+  #IS14-change end
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]

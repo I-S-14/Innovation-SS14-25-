@@ -15,6 +15,9 @@
   - Maintenance
   - Service # the tram has command + service access
   - External # to pick up people trapped in the tramway's space
+  #IS14-change start: specialized station access.
+  - EVA
+  #IS14-change end
 
 - type: startingGear
   id: TramDriverGear

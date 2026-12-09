@@ -1,0 +1,9 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<access:IdCardAccessGroupRow
+    xmlns="https://spacestation14.io"
+    xmlns:access="clr-namespace:Content.Client._IS14.Access"
+    xmlns:is14="clr-namespace:Content.Client._IS14.Controls"
+    HorizontalExpand="True" SeparationOverride="4">
+  <is14:IS14GroupToggleButton Name="Toggle" Access="Public" />
+  <is14:IconTile Name="Choice" Access="Public" Compact="True" ClipCaption="True" HorizontalExpand="True" />
+</access:IdCardAccessGroupRow>

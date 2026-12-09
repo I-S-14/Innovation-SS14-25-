@@ -30,6 +30,10 @@
   - Service
   - External
   - Cryogenics
+  #IS14-change start: specialized station access.
+  - EVA
+  - Pilot
+  #IS14-change end
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]

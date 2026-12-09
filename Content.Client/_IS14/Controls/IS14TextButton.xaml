@@ -1,0 +1,13 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<is14:IS14TextButton
+    xmlns="https://spacestation14.io"
+    xmlns:is14="clr-namespace:Content.Client._IS14.Controls"
+    xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    MinHeight="30" TextColor="{x:Static is14:IS14Palette.Text}">
+  <is14:IS14TextButton.StyleBoxOverride>
+    <gfx:StyleBoxFlat BorderThickness="1"
+                      ContentMarginLeftOverride="6" ContentMarginRightOverride="6"
+                      ContentMarginTopOverride="6" ContentMarginBottomOverride="6" />
+  </is14:IS14TextButton.StyleBoxOverride>
+</is14:IS14TextButton>

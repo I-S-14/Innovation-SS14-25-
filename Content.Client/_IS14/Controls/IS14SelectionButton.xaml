@@ -1,0 +1,16 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<is14:IS14SelectionButton
+    xmlns="https://spacestation14.io"
+    xmlns:is14="clr-namespace:Content.Client._IS14.Controls"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    ToggleMode="True" Accent="{x:Static is14:IS14Palette.Good}"
+    MinHeight="36" HorizontalExpand="True" TextAlign="Left" ClipText="True">
+  <BoxContainer HorizontalExpand="True" MouseFilter="Ignore">
+    <TextureRect Name="CheckIcon" SetSize="16 16" Stretch="KeepAspectCentered"
+                 VerticalAlignment="Center" Margin="0 0 8 0" MouseFilter="Ignore" />
+    <Control Name="CaptionHost" HorizontalExpand="True" VerticalAlignment="Center" MouseFilter="Ignore" />
+  </BoxContainer>
+  <!-- Overlay the status on the right; clipped text contributes no width to the button's measurement. -->
+  <Label Name="Annotation" ClipText="True" Align="Right" VerticalAlignment="Center"
+         StyleClasses="LabelSubText" MouseFilter="Ignore" />
+</is14:IS14SelectionButton>

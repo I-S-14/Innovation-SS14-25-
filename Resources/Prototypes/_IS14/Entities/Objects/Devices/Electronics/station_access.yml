@@ -1,0 +1,137 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  parent: DoorElectronicsMorgue
+  id: IS14DoorElectronicsMorgue
+  suffix: Morgue, Locked
+  components:
+  - type: AccessReader
+    access: [["Morgue"]]
+
+- type: entity
+  parent: DoorElectronicsMorgue
+  id: IS14DoorElectronicsMorgueSecure
+  suffix: MorgueSecure, Locked
+  components:
+  - type: AccessReader
+    access: [["MorgueSecure"]]
+
+- type: entity
+  parent: DoorElectronicsMedical
+  id: IS14DoorElectronicsSurgery
+  suffix: Surgery, Locked
+  components:
+  - type: AccessReader
+    access: [["Surgery"]]
+
+- type: entity
+  parent: DoorElectronicsMedical
+  id: IS14DoorElectronicsVirology
+  suffix: Virology, Locked
+  components:
+  - type: AccessReader
+    access: [["Virology"]]
+
+- type: entity
+  parent: DoorElectronicsMedical
+  id: IS14DoorElectronicsPsychology
+  suffix: Psychology, Locked
+  components:
+  - type: AccessReader
+    access: [["Psychology"]]
+
+- type: entity
+  parent: DoorElectronicsEVA
+  id: IS14DoorElectronicsEVA
+  suffix: EVA, Locked
+  components:
+  - type: AccessReader
+    access: [["EVA"]]
+
+- type: entity
+  parent: DoorElectronicsVault
+  id: IS14DoorElectronicsVault
+  suffix: Vault, Locked
+  components:
+  - type: AccessReader
+    access: [["Vault"]]
+
+- type: entity
+  parent: DoorElectronicsResearchDirector
+  id: IS14DoorElectronicsAIUpload
+  suffix: AIUpload, Locked
+  components:
+  - type: AccessReader
+    access: [["AIUpload"]]
+
+- type: entity
+  parent: DoorElectronicsSalvage
+  id: IS14DoorElectronicsMining
+  suffix: Mining, Locked
+  components:
+  - type: AccessReader
+    access: [["Mining"]]
+
+- type: entity
+  parent: DoorElectronicsResearch
+  id: IS14DoorElectronicsXenobiology
+  suffix: Xenobiology, Locked
+  components:
+  - type: AccessReader
+    access: [["Xenobiology"]]
+
+- type: entity
+  parent: DoorElectronicsResearch
+  id: IS14DoorElectronicsXenoarchaeology
+  suffix: Xenoarchaeology, Locked
+  components:
+  - type: AccessReader
+    access: [["Xenoarchaeology"]]
+
+- type: entity
+  parent: DoorElectronicsSecurity
+  id: IS14DoorElectronicsPilot
+  suffix: Pilot, Locked
+  components:
+  - type: AccessReader
+    access: [["Pilot"]]
+
+- type: entity
+  parent: DoorElectronicsSecurity
+  id: IS14DoorElectronicsBrigmedic
+  suffix: Brigmedic, Locked
+  components:
+  - type: AccessReader
+    access: [["Brigmedic"]]
+
+- type: entity
+  parent: DoorElectronicsSecurity
+  id: IS14DoorElectronicsCourt
+  suffix: Court, Locked
+  components:
+  - type: AccessReader
+    access: [["Court"]]
+
+- type: entity
+  parent: DoorElectronicsResearch
+  id: IS14DoorElectronicsAISatellite
+  suffix: AISatellite, Locked
+  components:
+  - type: AccessReader
+    access: [["AISatellite"]]
+
+- type: entity
+  parent: DoorElectronicsEngineering
+  id: IS14DoorElectronicsTelecommunications
+  suffix: Telecommunications, Locked
+  components:
+  - type: AccessReader
+    access: [["Telecommunications"]]
+
+- type: entity
+  parent: DoorElectronicsEngineering
+  id: IS14DoorElectronicsTechnicalStorage
+  suffix: TechnicalStorage, Locked
+  components:
+  - type: AccessReader
+    access: [["TechnicalStorage"]]

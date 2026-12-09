@@ -244,6 +244,7 @@
   access:
   - Chapel
   - Maintenance
+  - Morgue
   special:
   - !type:AddComponentSpecial
     components:
@@ -451,6 +452,7 @@
   - Lawyer
   - Brig
   - Maintenance
+  - Court
   special:
   - !type:AddComponentSpecial
     components:

@@ -17,4 +17,9 @@
   tags:
   - Quartermaster
   - Salvage
+  #IS14-change start: specialized station access.
+  - Mining
+  - EVA
+  - Vault
+  #IS14-change end
   - Cargo

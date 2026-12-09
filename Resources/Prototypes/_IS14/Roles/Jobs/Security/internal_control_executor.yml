@@ -21,6 +21,8 @@
   - External
   - Cryogenics
   - Detective
+  - Morgue
+  - EVA
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]

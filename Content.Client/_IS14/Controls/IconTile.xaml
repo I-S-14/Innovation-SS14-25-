@@ -1,0 +1,31 @@
+<!-- Licensed under IS14's EULA, see EULA.txt for more information. -->
+<is14:IconTile
+    xmlns="https://spacestation14.io"
+    xmlns:is14="clr-namespace:Content.Client._IS14.Controls"
+    xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+    CompactIconMargin="0 0 6 0" StackedIconMargin="0 0 0 3">
+  <is14:IconTile.StyleBoxOverride>
+    <gfx:StyleBoxFlat BorderThickness="1"
+                      ContentMarginLeftOverride="5" ContentMarginRightOverride="5"
+                      ContentMarginTopOverride="4" ContentMarginBottomOverride="4" />
+  </is14:IconTile.StyleBoxOverride>
+  <BoxContainer Name="ItemLayout" Orientation="Vertical" HorizontalAlignment="Center" MouseFilter="Ignore">
+    <TextureRect Name="ItemIcon" SetSize="20 20" Stretch="KeepAspectCentered"
+                 HorizontalAlignment="Center" MouseFilter="Ignore" Visible="False" />
+    <PanelContainer Name="SwatchPanel" MinSize="20 20" VerticalAlignment="Center"
+                    HorizontalAlignment="Center" MouseFilter="Ignore" Visible="False">
+      <PanelContainer.PanelOverride>
+        <gfx:StyleBoxFlat BorderThickness="1" />
+      </PanelContainer.PanelOverride>
+    </PanelContainer>
+    <Label Name="CaptionLabel" Align="Center" MouseFilter="Ignore" />
+    <Label Name="DetailLabel" VerticalAlignment="Center" Margin="6 0 0 0" MouseFilter="Ignore"
+           Visible="False" StyleClasses="LabelSubText" />
+  </BoxContainer>
+  <PanelContainer Name="BadgeDot" MinSize="6 6" HorizontalAlignment="Right" VerticalAlignment="Top"
+                  Margin="0 2 2 0" MouseFilter="Ignore" Visible="False">
+    <PanelContainer.PanelOverride>
+      <gfx:StyleBoxFlat />
+    </PanelContainer.PanelOverride>
+  </PanelContainer>
+</is14:IconTile>

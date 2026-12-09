@@ -1449,7 +1449,9 @@
   - type: Computer
     board: StationAiUploadCircuitboard
   - type: AccessReader
-    access: [ [ "ResearchDirector" ] ]
+    #IS14-change start: separate law upload from the RD office.
+    access: [["AIUpload"]]
+    #IS14-change end
   - type: Lock
     unlockOnClick: false
   - type: SiliconLawUpdater
