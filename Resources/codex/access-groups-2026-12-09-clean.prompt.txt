@@ -1,8 +1,0 @@
-Tool mode: built-in imagegen
-Input: C:/Users/russi/Desktop/access-groups-2026-12-09.png
-
-Edit this infographic with only these targeted changes:
-Remove all four small amber badges containing "НОВОЕ" next to "Телекоммуникации", "Технический склад", "Суд", and "Спутник ИИ".
-Change those four access names and their bullet points from amber bold to the same ordinary white color and normal font weight as all other access entries in their cards. Keep their wording and positions.
-Remove the bottom-left legend entirely: the amber "НОВОЕ" badge and the text "— последнее добавление". Restore the dark blueprint background there; the thin footer line may extend naturally into the freed area.
-Preserve everything else exactly: all 9 group cards, ALL 55 access names, every group title, every numeric count, icons, department colors, layout, background, Innovation Station wordmark, main title, subtitle and date 09.12.2026. Keep the correct spelling "Старший инженер" in the blue Command card. Do not remove any access, add any text, change labels or redesign the poster. Opaque background.
