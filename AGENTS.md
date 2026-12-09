@@ -143,7 +143,9 @@ PR template (`.github/PULL_REQUEST_TEMPLATE.md`) requires:
 
 Breaking changes (renamed namespaces, changed public APIs, renamed prototypes) must be listed explicitly with migration instructions.
 
-PRs to `master` are automatically closed — target `staging` or `stable` branches.
+Open PRs against `master` in this repository. Push changes to a feature branch, then target `master` in the PR.
+The `close-master-pr.yml` workflow checks the source branch (`github.head_ref`), not the PR target:
+it closes PRs originating from `master`, `main`, or `develop`.
 
 ## CI Workflows
 
