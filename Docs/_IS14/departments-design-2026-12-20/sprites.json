@@ -1,0 +1,276 @@
+{
+  "description": "Игровые референсы в исходных цветах. texture — путь относительно Resources/Textures; используется первый кадр состояния RSI. Одежда и предметы не перерисовываются и не перекрашиваются.",
+  "build_command": "python Tools/_IS14/Art/build_department_design_doc.py",
+  "departments": [
+    {
+      "name": "Медицинский цех",
+      "clothing": [
+        {
+          "label": "Форма главврача",
+          "texture": "_IS14/Clothing/Uniforms/Command/ChiefMedicalOfficer/cmo.rsi/icon.png"
+        },
+        {
+          "label": "Медицинский халат",
+          "texture": "_IS14/Clothing/OuterClothing/Command/ChiefMedicalOfficer/cmo_robe.rsi/icon.png"
+        }
+      ],
+      "items": [
+        {
+          "label": "Гарнитура",
+          "texture": "_IS14/Clothing/Ears/Headsets/medical.rsi/icon.png"
+        },
+        {
+          "label": "Аптечка",
+          "texture": "Objects/Specific/Medical/firstaidkits.rsi/firstaid.png"
+        },
+        {
+          "label": "Анализатор здоровья",
+          "texture": "Objects/Specific/Medical/healthanalyzer.rsi/icon.png"
+        }
+      ]
+    },
+    {
+      "name": "Инженерный цех",
+      "clothing": [
+        {
+          "label": "Рабочая форма СИ",
+          "texture": "_IS14/Clothing/Uniforms/Command/ChiefEngineer/ce_work.rsi/icon.png"
+        },
+        {
+          "label": "Форма СИ",
+          "texture": "_IS14/Clothing/Uniforms/Command/ChiefEngineer/ce.rsi/icon.png"
+        }
+      ],
+      "items": [
+        {
+          "label": "Гарнитура",
+          "texture": "_IS14/Clothing/Ears/Headsets/engineering.rsi/icon.png"
+        },
+        {
+          "label": "Ящик инструментов",
+          "texture": "Objects/Tools/Toolboxes/toolbox_yellow.rsi/icon.png"
+        },
+        {
+          "label": "Гаечный ключ",
+          "texture": "Objects/Tools/wrench.rsi/icon.png"
+        }
+      ]
+    },
+    {
+      "name": "Милиция",
+      "clothing": [
+        {
+          "label": "Форма милиции",
+          "texture": "_IS14/Clothing/Uniforms/Militia/Militia/militia_jumpsuit.rsi/icon.png"
+        },
+        {
+          "label": "Летняя форма",
+          "texture": "_IS14/Clothing/Uniforms/Militia/Militia/militia_summer.rsi/icon.png"
+        }
+      ],
+      "items": [
+        {
+          "label": "Гарнитура",
+          "texture": "_IS14/Clothing/Ears/Headsets/militia.rsi/icon.png"
+        },
+        {
+          "label": "Рация милиции",
+          "texture": "_IS14/Objects/Devices/militia_radio.rsi/icon.png"
+        },
+        {
+          "label": "Очки-сканер",
+          "texture": "_IS14/Clothing/Eyes/Militia/militia_eye_scanner.rsi/icon.png"
+        }
+      ]
+    },
+    {
+      "name": "Научный",
+      "clothing": [
+        {
+          "label": "Белая форма НР",
+          "texture": "_IS14/Clothing/Uniforms/Command/ResearchDirector/rd_white.rsi/icon.png"
+        },
+        {
+          "label": "Форма НР",
+          "texture": "_IS14/Clothing/Uniforms/Command/ResearchDirector/rd.rsi/icon.png"
+        }
+      ],
+      "items": [
+        {
+          "label": "Гарнитура",
+          "texture": "_IS14/Clothing/Ears/Headsets/science.rsi/icon.png"
+        },
+        {
+          "label": "Сканер аномалий",
+          "texture": "Objects/Specific/Research/anomalyscanner.rsi/icon.png"
+        },
+        {
+          "label": "КПК учёного",
+          "texture": "_IS14/Objects/Devices/pda/Research/scientist.rsi/base.png"
+        }
+      ]
+    },
+    {
+      "name": "Экспедиционно-снабженческий отдел",
+      "clothing": [
+        {
+          "label": "Форма экспедитора",
+          "texture": "_IS14/Clothing/Uniforms/Cargo/Expeditioner/expeditioner.rsi/icon.png"
+        },
+        {
+          "label": "Форма грузчика",
+          "texture": "_IS14/Clothing/Uniforms/Cargo/CargoTechnician/cargo_tech.rsi/icon.png"
+        }
+      ],
+      "items": [
+        {
+          "label": "Гарнитура",
+          "texture": "_IS14/Clothing/Ears/Headsets/supply.rsi/icon.png"
+        },
+        {
+          "label": "КПК снабжения",
+          "texture": "_IS14/Objects/Devices/pda/Cargo/cargo.rsi/base.png"
+        },
+        {
+          "label": "Кирка",
+          "texture": "Objects/Weapons/Melee/pickaxe.rsi/pickaxe.png"
+        }
+      ]
+    },
+    {
+      "name": "Сервисное отделение",
+      "clothing": [
+        {
+          "label": "Форма уборщика",
+          "texture": "Clothing/Uniforms/Jumpsuits/Service/janitor.rsi/icon.png"
+        },
+        {
+          "label": "Форма бармена",
+          "texture": "Clothing/Uniforms/Jumpsuits/Service/bartender.rsi/icon.png"
+        }
+      ],
+      "items": [
+        {
+          "label": "Гарнитура",
+          "texture": "_IS14/Clothing/Ears/Headsets/service.rsi/icon.png"
+        },
+        {
+          "label": "Швабра",
+          "texture": "Objects/Specific/Janitorial/mop.rsi/mop.png"
+        },
+        {
+          "label": "Ведро",
+          "texture": "Objects/Tools/bucket.rsi/icon.png"
+        }
+      ]
+    },
+    {
+      "name": "Общестанционные",
+      "clothing": [
+        {
+          "label": "Рабочий комбинезон",
+          "texture": "Clothing/Uniforms/Jumpsuits/Service/overalls.rsi/icon.png"
+        },
+        {
+          "label": "Сумка",
+          "texture": "Clothing/Back/Satchels/satchel.rsi/icon.png"
+        }
+      ],
+      "items": [
+        {
+          "label": "Гарнитура",
+          "texture": "_IS14/Clothing/Ears/Headsets/worker.rsi/icon.png"
+        },
+        {
+          "label": "КПК работника",
+          "texture": "_IS14/Objects/Devices/pda/Service/service_worker.rsi/base.png"
+        },
+        {
+          "label": "Планшет",
+          "texture": "Objects/Misc/plastic_clipboard.rsi/clipboard.png"
+        }
+      ]
+    },
+    {
+      "name": "Командный центр",
+      "clothing": [
+        {
+          "label": "Форма капитана",
+          "texture": "_IS14/Clothing/Uniforms/Command/Captain/captain_formal.rsi/icon.png"
+        },
+        {
+          "label": "Форма секретаря",
+          "texture": "_IS14/Clothing/Uniforms/Command/CommandSecretary/command_secretary.rsi/icon.png"
+        }
+      ],
+      "items": [
+        {
+          "label": "Гарнитура",
+          "texture": "_IS14/Clothing/Ears/Headsets/command.rsi/icon.png"
+        },
+        {
+          "label": "КПК секретаря",
+          "texture": "_IS14/Objects/Devices/pda/Command/secretary.rsi/base.png"
+        },
+        {
+          "label": "Печать капитана",
+          "texture": "_IS14/Objects/Misc/Stamps/stamps.rsi/captain.png"
+        }
+      ]
+    },
+    {
+      "name": "МОКО",
+      "clothing": [
+        {
+          "label": "Костюм инспектора",
+          "texture": "_Goobstation/Clothing/Uniforms/Jumpsuit/Centcom/nanotrasen_representative.rsi/icon.png"
+        },
+        {
+          "label": "Гарнитура МОКО",
+          "texture": "_IS14/Clothing/Ears/Headsets/moko.rsi/icon.png"
+        }
+      ],
+      "items": [
+        {
+          "label": "КПК МОКО",
+          "texture": "_IS14/Objects/Devices/pda/MOCO/moco.rsi/base.png"
+        },
+        {
+          "label": "ID-карта МОКО",
+          "texture": "_IS14/Objects/Devices/id_cards/moco.rsi/moco_officer.png"
+        },
+        {
+          "label": "Печать МОКО",
+          "texture": "_IS14/Objects/Misc/Stamps/stamps.rsi/moko.png"
+        }
+      ]
+    },
+    {
+      "name": "МЮиП",
+      "clothing": [
+        {
+          "label": "Форма МЮиП",
+          "texture": "_IS14/Clothing/Uniforms/Minust/MupRepresentative/mup_representative.rsi/icon.png"
+        },
+        {
+          "label": "Форма юриста",
+          "texture": "_IS14/Clothing/Uniforms/Minust/Lawyer/lawyer.rsi/icon.png"
+        }
+      ],
+      "items": [
+        {
+          "label": "Гарнитура",
+          "texture": "_IS14/Clothing/Ears/Headsets/legal.rsi/icon.png"
+        },
+        {
+          "label": "КПК юриста",
+          "texture": "_IS14/Objects/Devices/pda/Justice/lawyer.rsi/base.png"
+        },
+        {
+          "label": "Печать МЮиП",
+          "texture": "_IS14/Objects/Misc/Stamps/stamps.rsi/mup_representative.png"
+        }
+      ]
+    }
+  ]
+}
