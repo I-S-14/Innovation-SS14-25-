@@ -35,7 +35,7 @@ public sealed class IdCardConsoleAccessTest : GameTest
 {
     [TestCase("ru-RU")]
     [TestCase("en-US")]
-    public async Task DepartmentSelectorsUseThePrototypePalette(string culture)
+    public async Task DepartmentSelectorsAreNeutralAndHeadingUsesThePrototypePalette(string culture)
     {
         await Pair.Client.WaitAssertion(() =>
         {
@@ -55,11 +55,15 @@ public sealed class IdCardConsoleAccessTest : GameTest
                 {
                     var choice = choices.Single(button => button.Name == $"Department_{group.ID}");
                     Assert.That(((StyleBoxFlat) choice.StyleBoxOverride!).BackgroundColor,
-                        Is.EqualTo(group.BackgroundColor), group.ID);
+                        Is.EqualTo(choice.Selected ? IS14Palette.Panel : IS14Palette.PanelRaised), group.ID);
                     Assert.That(GetControls<Label>(choice).Single().FontColorOverride,
-                        Is.EqualTo(group.TextColor), group.ID);
+                        Is.EqualTo(IS14Palette.Text), group.ID);
                     Assert.That(Loc.GetString(group.Name), Does.Not.StartWith("is14-id-"), group.ID);
                 }
+                var selected = groups.OrderBy(group => group.Order).ThenBy(group => group.ID).First();
+                var title = window.FindControl<PanelContainer>("GroupTitlePanel");
+                Assert.That(((StyleBoxFlat) title.PanelOverride!).BackgroundColor,
+                    Is.EqualTo(selected.BackgroundColor));
             }
             finally
             {
@@ -125,6 +129,9 @@ public sealed class IdCardConsoleAccessTest : GameTest
             await Pair.Client.WaitAssertion(() =>
             {
                 Assert.That(engineering.Visible, Is.True);
+                var heading = window.FindControl<PanelContainer>("GroupTitlePanel");
+                Assert.That(((StyleBoxFlat) heading.PanelOverride!).BackgroundColor,
+                    Is.EqualTo(Color.FromHex("#383838")));
                 Assert.That(chemistry.Visible, Is.False);
                 Assert.That(chemistry.Pressed, Is.False);
                 Assert.That(paramedic.Pressed, Is.True, "Protected access must survive a bulk revoke.");

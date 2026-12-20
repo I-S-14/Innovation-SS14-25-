@@ -2,6 +2,8 @@
 <access:IdCardAccessDepartmentButton
     xmlns="https://spacestation14.io"
     xmlns:access="clr-namespace:Content.Client._IS14.Access"
+    xmlns:is14="clr-namespace:Content.Client._IS14.Controls"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
     HorizontalExpand="True" MinHeight="30">
   <access:IdCardAccessDepartmentButton.StyleBoxOverride>
@@ -10,6 +12,7 @@
   </access:IdCardAccessDepartmentButton.StyleBoxOverride>
   <BoxContainer HorizontalExpand="True" SeparationOverride="6" MouseFilter="Ignore">
     <RichTextLabel Name="CaptionLabel" HorizontalExpand="True" VerticalAlignment="Center" MouseFilter="Ignore" />
-    <Label Name="DetailLabel" VerticalAlignment="Center" MouseFilter="Ignore" StyleClasses="LabelSubText" />
+    <Label Name="DetailLabel" VerticalAlignment="Center" MouseFilter="Ignore" StyleClasses="LabelSubText"
+      FontColorOverride="{x:Static is14:IS14Palette.Text}" />
   </BoxContainer>
 </access:IdCardAccessDepartmentButton>

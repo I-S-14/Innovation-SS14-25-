@@ -5,15 +5,14 @@ using Robust.Client.Graphics;
 using Robust.Client.UserInterface.Controls;
 using Robust.Client.UserInterface.XAML;
 using Robust.Shared.Utility;
+using Content.Client._IS14.Controls;
 
 namespace Content.Client._IS14.Access;
 
-/// <summary>A department selector with wrapping text and its prototype-defined colours.</summary>
+/// <summary>A neutral department selector with wrapping text.</summary>
 [GenerateTypedNameReferences]
 public sealed partial class IdCardAccessDepartmentButton : ContainerButton
 {
-    private Color _background;
-    private Color _text = Color.White;
     private bool _selected;
 
     public string? Detail
@@ -39,12 +38,9 @@ public sealed partial class IdCardAccessDepartmentButton : ContainerButton
         RobustXamlLoader.Load(this);
     }
 
-    public void Configure(string caption, Color background, Color text)
+    public void Configure(string caption)
     {
-        _background = background;
-        _text = text;
-        CaptionLabel.SetMessage(FormattedMessage.FromUnformatted(caption), text);
-        DetailLabel.FontColorOverride = text;
+        CaptionLabel.SetMessage(FormattedMessage.FromUnformatted(caption), IS14Palette.Text);
         DrawModeChanged();
     }
 
@@ -54,7 +50,8 @@ public sealed partial class IdCardAccessDepartmentButton : ContainerButton
         if (StyleBoxOverride is not StyleBoxFlat style)
             return;
         var highlight = Selected || DrawMode is DrawModeEnum.Hover or DrawModeEnum.Pressed;
-        style.BackgroundColor = _background;
-        style.BorderColor = highlight ? _text : _text.WithAlpha(0.35f);
+        style.BackgroundColor = Selected || DrawMode == DrawModeEnum.Pressed
+            ? IS14Palette.Panel : IS14Palette.PanelRaised;
+        style.BorderColor = highlight ? IS14Palette.BorderBright : IS14Palette.Border;
     }
 }

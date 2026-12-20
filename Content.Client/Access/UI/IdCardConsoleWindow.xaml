@@ -161,7 +161,13 @@ IS14-change start: separate employee/preset panels and an access-only commit bar
                 </BoxContainer>
                 <BoxContainer Orientation="Vertical" HorizontalExpand="True" VerticalExpand="True"
                   SeparationOverride="6">
-                  <RichTextLabel Name="GroupTitleLabel" StyleClasses="LabelHeading" HorizontalExpand="True" />
+                  <PanelContainer Name="GroupTitlePanel" HorizontalExpand="True">
+                    <PanelContainer.PanelOverride>
+                      <gfx:StyleBoxFlat ContentMarginLeftOverride="8" ContentMarginRightOverride="8"
+                        ContentMarginTopOverride="6" ContentMarginBottomOverride="6" />
+                    </PanelContainer.PanelOverride>
+                    <RichTextLabel Name="GroupTitleLabel" StyleClasses="LabelHeading" HorizontalExpand="True" />
+                  </PanelContainer>
                   <Label Name="GroupSummaryLabel" StyleClasses="LabelSubText" />
                   <BoxContainer SeparationOverride="4">
                     <is14:IS14IconButton Name="GrantVisibleButton"

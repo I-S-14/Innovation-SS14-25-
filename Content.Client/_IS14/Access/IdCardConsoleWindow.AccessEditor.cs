@@ -7,6 +7,7 @@ using Content.Shared._IS14.Access;
 using Content.Shared.Access;
 using Content.Shared.Access.Components;
 using Robust.Client.UserInterface.Controls;
+using Robust.Client.Graphics;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
 using static Content.Shared.Access.Components.IdCardConsoleComponent;
@@ -15,7 +16,7 @@ namespace Content.Client.Access.UI;
 
 public sealed partial class IdCardConsoleWindow
 {
-    private sealed record AccessSection(string Id, string Name, Color Accent,
+    private sealed record AccessSection(string Id, string Name, Color Background, Color Accent,
         List<ProtoId<AccessLevelPrototype>> Access);
 
     private readonly List<AccessSection> _accessGroups = new();
@@ -95,14 +96,14 @@ public sealed partial class IdCardConsoleWindow
     private void AddAccessGroup(string id, string name, Color background, Color accent,
         List<ProtoId<AccessLevelPrototype>> access)
     {
-        var group = new AccessSection(id, name, accent, access);
+        var group = new AccessSection(id, name, background, accent, access);
         _accessGroups.Add(group);
         var row = new IdCardAccessGroupRow();
         var toggle = row.Toggle;
         toggle.Name = $"GroupToggle_{id}";
         var choice = row.Choice;
         choice.Name = $"Department_{id}";
-        choice.Configure(name, background, accent);
+        choice.Configure(name);
         choice.OnPressed += _ =>
         {
             _selectedGroup = id;
@@ -316,6 +317,7 @@ public sealed partial class IdCardConsoleWindow
             }
         }
         var section = _accessGroups.FirstOrDefault(x => x.Id == _selectedGroup);
+        ((StyleBoxFlat) GroupTitlePanel.PanelOverride!).BackgroundColor = section?.Background ?? IS14Palette.Panel;
         GroupTitleLabel.SetMessage(FormattedMessage.FromUnformatted(section?.Name ?? string.Empty),
             section?.Accent ?? IS14Palette.Accent);
         GroupSummaryLabel.Text = Loc.GetString("is14-id-visible-summary", ("count", _visibleAccess.Count),
