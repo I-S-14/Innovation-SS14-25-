@@ -200,8 +200,10 @@ public sealed class IdCardConsoleAccessTest : GameTest
                     "Patient", "Doctor", new() { "Medical" }, new() { "Medical" }, "Passenger", "Auth", "Target");
                 window.UpdateState(state);
                 var buttons = GetButtons(window).ToList();
-                var medicalName = prototypes.Index<AccessLevelPrototype>("Medical").GetAccessLevelName();
-                var chemistryName = prototypes.Index<AccessLevelPrototype>("Chemistry").GetAccessLevelName();
+                var medicalName = prototypes.Index(new ProtoId<AccessLevelPrototype>("Medical"))
+                    .GetAccessLevelName();
+                var chemistryName = prototypes.Index(new ProtoId<AccessLevelPrototype>("Chemistry"))
+                    .GetAccessLevelName();
                 var medical = buttons.Single(x => x.Text == medicalName);
                 var chemistry = buttons.Single(x => x.Text == chemistryName);
                 Assert.That(medical.Pressed, Is.True);
@@ -252,8 +254,8 @@ public sealed class IdCardConsoleAccessTest : GameTest
             access.TrySetTags(privileged, new ProtoId<AccessLevelPrototype>[] { "Medical" });
             access.TrySetTags(target, new ProtoId<AccessLevelPrototype>[] { "Medical" });
             var prototypes = Pair.Server.ResolveDependency<IPrototypeManager>();
-            var passenger = prototypes.Index<JobPrototype>("Passenger");
-            var doctor = prototypes.Index<JobPrototype>("MedicalDoctor");
+            var passenger = prototypes.Index(new ProtoId<JobPrototype>("Passenger"));
+            var doctor = prototypes.Index(new ProtoId<JobPrototype>("MedicalDoctor"));
             var card = SComp<IdCardComponent>(target);
             card.JobPrototype = passenger.ID;
             Pair.Server.System<SharedIdCardSystem>().TryChangeJobIcon(target, prototypes.Index(passenger.Icon));
