@@ -8,7 +8,7 @@ is14-access-psychology = Психология
 is14-access-eva = ВДК
 is14-access-vault = Хранилище
 is14-access-aiupload = ИИ
-is14-access-mining = Шахтёрский
+is14-access-mining = Шахтёр
 
 is14-access-xenobiology = Ксенобиология
 is14-access-xenoarchaeology = Ксеноархеология
@@ -20,6 +20,6 @@ is14-access-court = Суд
 is14-access-ai-satellite = Спутник ИИ
 is14-access-telecommunications = Телекоммуникации
 is14-access-technical-storage = Технический склад
-is14-access-cargo-armory = Оружейная экспедиционного отдела
+is14-access-cargo-armory = Оружейная экспедиторов
 is14-access-internal-control = Исполнитель внутреннего контроля
 is14-access-justice-representative = Представитель МЮиП
