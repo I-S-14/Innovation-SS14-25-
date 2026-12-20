@@ -25,6 +25,7 @@ is14-id-group-service = Service
 is14-id-group-general = General
 is14-id-group-command = Command
 is14-id-group-centralcommand = Central Command
+is14-id-group-justice = Ministry of Justice and Rights
 
 is14-id-authorization = Authorization
 is14-id-authorized = Access verified

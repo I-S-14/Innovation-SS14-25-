@@ -233,3 +233,57 @@
   - type: ContainerFill
     containers:
       board: [ IS14DoorElectronicsTechnicalStorage ]
+
+- type: entity
+  parent: IS14AirlockCargoLocked
+  id: IS14AirlockCargoArmoryLocked
+  suffix: CargoArmory, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsCargoArmory ]
+
+- type: entity
+  parent: IS14AirlockCargoGlassLocked
+  id: IS14AirlockCargoArmoryGlassLocked
+  suffix: CargoArmory, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsCargoArmory ]
+
+- type: entity
+  parent: IS14AirlockLawyerLocked
+  id: IS14AirlockInternalControlLocked
+  suffix: InternalControl, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsInternalControl ]
+
+- type: entity
+  parent: IS14AirlockLawyerGlassLocked
+  id: IS14AirlockInternalControlGlassLocked
+  suffix: InternalControl, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsInternalControl ]
+
+- type: entity
+  parent: IS14AirlockLawyerLocked
+  id: IS14AirlockJusticeRepresentativeLocked
+  suffix: JusticeRepresentative, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsJusticeRepresentative ]
+
+- type: entity
+  parent: IS14AirlockLawyerGlassLocked
+  id: IS14AirlockJusticeRepresentativeGlassLocked
+  suffix: JusticeRepresentative, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ IS14DoorElectronicsJusticeRepresentative ]

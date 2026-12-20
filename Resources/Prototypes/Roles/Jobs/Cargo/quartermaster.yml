@@ -38,6 +38,9 @@
   # - Cargo SOP Hidden by CorvaxGoob
   - Command
   access:
+  #IS14-change start: specialised station permissions.
+  - CargoArmory
+  #IS14-change end
   - Cargo
   - Salvage
   - Quartermaster

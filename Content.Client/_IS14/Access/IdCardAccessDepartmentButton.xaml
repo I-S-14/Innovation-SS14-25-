@@ -1,0 +1,15 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<access:IdCardAccessDepartmentButton
+    xmlns="https://spacestation14.io"
+    xmlns:access="clr-namespace:Content.Client._IS14.Access"
+    xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+    HorizontalExpand="True" MinHeight="30">
+  <access:IdCardAccessDepartmentButton.StyleBoxOverride>
+    <gfx:StyleBoxFlat BorderThickness="1" ContentMarginLeftOverride="6" ContentMarginRightOverride="6"
+      ContentMarginTopOverride="6" ContentMarginBottomOverride="6" />
+  </access:IdCardAccessDepartmentButton.StyleBoxOverride>
+  <BoxContainer HorizontalExpand="True" SeparationOverride="6" MouseFilter="Ignore">
+    <RichTextLabel Name="CaptionLabel" HorizontalExpand="True" VerticalAlignment="Center" MouseFilter="Ignore" />
+    <Label Name="DetailLabel" VerticalAlignment="Center" MouseFilter="Ignore" StyleClasses="LabelSubText" />
+  </BoxContainer>
+</access:IdCardAccessDepartmentButton>

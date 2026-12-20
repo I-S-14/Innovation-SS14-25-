@@ -4,6 +4,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using Content.IntegrationTests.Fixtures;
+using Content.Shared._IS14.Access;
 using Content.Shared.Access;
 using Content.Shared.Access.Components;
 using Content.Shared.Access.Systems;
@@ -21,8 +22,9 @@ public sealed class StationAccessTest : GameTest
     private const string EngineeringAccess = "Telecommunications,TechnicalStorage";
     private const string SecurityAccess = "Pilot,Brigmedic";
     private const string ScienceAccess = "Xenobiology,Xenoarchaeology";
+    private const string OrganisationAccess = "CargoArmory,InternalControl,JusticeRepresentative";
     private const string NewAccess = "Morgue,MorgueSecure,Surgery,Virology,Psychology,EVA,Vault,AIUpload,Mining,"
-        + ScienceAccess + "," + SecurityAccess + "," + InfrastructureAccess;
+        + ScienceAccess + "," + SecurityAccess + ",Court,Telecommunications,TechnicalStorage," + OrganisationAccess;
 
     [TestCase("Captain", NewAccess, "")]
     [TestCase("HeadOfPersonnel", NewAccess, "")]
@@ -43,9 +45,9 @@ public sealed class StationAccessTest : GameTest
         "AIUpload,Mining,Virology,Psychology")]
     [TestCase("HeadOfSecurity", "Morgue,MorgueSecure,Vault,EVA," + SecurityAccess + ",Court",
         "AIUpload,Mining,Virology,Psychology")]
-    [TestCase("Quartermaster", "Mining,Vault,EVA", "AIUpload,Virology,Surgery,Psychology")]
+    [TestCase("Quartermaster", "Mining,Vault,EVA,CargoArmory", "AIUpload,Virology,Surgery,Psychology")]
     [TestCase("SalvageSpecialist", "Mining,EVA", "Vault,AIUpload,Virology,Surgery,Psychology")]
-    [TestCase("SeniorExpeditioner", "Mining,EVA", "Vault,AIUpload,Virology,Surgery,Psychology")]
+    [TestCase("SeniorExpeditioner", "Mining,EVA,CargoArmory", "Vault,AIUpload,Virology,Surgery,Psychology")]
     [TestCase("ShaftMiner", "Mining,EVA", "Vault,AIUpload,Virology,Surgery,Psychology")]
     [TestCase("ChiefEngineer", "AIUpload,EVA,AISatellite," + EngineeringAccess,
         "Court,Vault,Mining,Virology,Surgery,Psychology")]
@@ -64,14 +66,16 @@ public sealed class StationAccessTest : GameTest
     [TestCase("IS_JobLawyer", "Court", "AISatellite," + EngineeringAccess)]
     [TestCase("Lawyer", "Court", "AISatellite," + EngineeringAccess)]
     [TestCase("Magistrate", "Court", "AISatellite," + EngineeringAccess)]
-    [TestCase("JobMupRepresentative", "Court", "AISatellite," + EngineeringAccess)]
+    [TestCase("JobMupRepresentative", "Court,JusticeRepresentative,Lawyer", "AISatellite," + EngineeringAccess)]
+    [TestCase("InternalControlExecutor", "InternalControl", "CargoArmory,JusticeRepresentative")]
+    [TestCase("JobIvk", "InternalControl", "CargoArmory,JusticeRepresentative")]
     [TestCase("Warden", "Court", "AISatellite," + EngineeringAccess)]
     [TestCase("WardenHelper", "Court", "AISatellite," + EngineeringAccess)]
     [TestCase("Chaplain", "Morgue", "MorgueSecure,Surgery,Virology,Psychology,Vault,AIUpload,Mining")]
     [TestCase("ChurchServant", "Morgue", "MorgueSecure,Surgery,Virology,Psychology,Vault,AIUpload,Mining")]
     [TestCase("IS_JobPilot", "Pilot,EVA", "Brigmedic,Vault,AIUpload")]
     [TestCase("Pilot", "Pilot,EVA", "Brigmedic,Vault,AIUpload")]
-    [TestCase("JobMilitia", "Security,Brig", SecurityAccess + "," + InfrastructureAccess)]
+    [TestCase("JobMilitia", "Security,Brig", SecurityAccess + "," + InfrastructureAccess + "," + OrganisationAccess)]
     [TestCase("Passenger", "Maintenance", NewAccess)]
     public async Task JobsGrantTheirScopeWithoutGrantingOtherSpecialities(string jobId, string granted, string denied)
     {
@@ -139,8 +143,14 @@ public sealed class StationAccessTest : GameTest
                 ["IS14AirlockBrigmedicGlassLocked"] = "Brigmedic",
                 ["IS14AirlockCourtLocked"] = "Court",
                 ["IS14AirlockCourtGlassLocked"] = "Court",
-                ["IS14AirlockAISatelliteLocked"] = "AISatellite",
-                ["IS14AirlockAISatelliteGlassLocked"] = "AISatellite",
+                ["IS14AirlockAISatelliteLocked"] = "AIUpload,AISatellite",
+                ["IS14AirlockAISatelliteGlassLocked"] = "AIUpload,AISatellite",
+                ["IS14AirlockCargoArmoryLocked"] = "CargoArmory",
+                ["IS14AirlockCargoArmoryGlassLocked"] = "CargoArmory",
+                ["IS14AirlockInternalControlLocked"] = "InternalControl",
+                ["IS14AirlockInternalControlGlassLocked"] = "InternalControl",
+                ["IS14AirlockJusticeRepresentativeLocked"] = "JusticeRepresentative",
+                ["IS14AirlockJusticeRepresentativeGlassLocked"] = "JusticeRepresentative",
                 ["IS14AirlockTelecommunicationsLocked"] = "Telecommunications",
                 ["IS14AirlockTelecommunicationsGlassLocked"] = "Telecommunications",
                 ["IS14AirlockTechnicalStorageLocked"] = "TechnicalStorage",
@@ -157,6 +167,15 @@ public sealed class StationAccessTest : GameTest
                     Is.EquivalentTo(Parse(required)), prototype);
                 access.TrySetTags(card, Parse(required));
                 Assert.That(reader.IsAllowed(card, door), Is.True, $"{prototype} must accept {required}");
+                if (prototype.StartsWith("IS14AirlockAISatellite", StringComparison.Ordinal))
+                {
+                    foreach (var tag in Parse(required))
+                    {
+                        access.TrySetTags(card, new[] { tag });
+                        Assert.That(reader.IsAllowed(card, door), Is.True,
+                            $"{prototype} must accept unified and legacy AI permissions independently");
+                    }
+                }
                 access.TrySetTags(card, Parse("Medical,Security,Command,External,Salvage,ResearchDirector"));
                 Assert.That(reader.IsAllowed(card, door), Is.False,
                     $"{prototype} must require its specialised access");
@@ -196,6 +215,30 @@ public sealed class StationAccessTest : GameTest
             });
             Assert.That(component.WriteAccepted, Is.True);
             Assert.That(SComp<AccessComponent>(target).Tags, Is.EquivalentTo(Parse(NewAccess)));
+        });
+    }
+
+    [Test]
+    public async Task ConsoleCatalogMatchesTheTenDepartmentLayout()
+    {
+        await Pair.Server.WaitAssertion(() =>
+        {
+            var prototypes = Pair.Server.ResolveDependency<IPrototypeManager>();
+            var groups = prototypes.EnumeratePrototypes<IdCardAccessGroupPrototype>().ToList();
+            Assert.That(groups, Has.Count.EqualTo(10));
+            var access = groups.SelectMany(group => group.Access).ToList();
+            Assert.That(access, Has.Count.EqualTo(57));
+            Assert.That(access, Is.Unique, "An access must only be listed in one department.");
+            var console = SSpawn("ComputerId");
+            var captain = SSpawn("CaptainIDCard");
+            Assert.That(Pair.Server.System<ItemSlotsSystem>()
+                .TryInsert(console, PrivilegedIdCardSlotId, captain, null), Is.True);
+            Assert.That(SComp<IdCardConsoleComponent>(console).AccessLevels, Is.EquivalentTo(access));
+            var retired = new ProtoId<AccessLevelPrototype>("AISatellite");
+            Assert.That(prototypes.Index(retired).CanAddToIdCard, Is.False);
+            Assert.That(access, Does.Not.Contain(retired));
+            var justice = groups.Single(group => group.ID == "IS14Justice");
+            Assert.That(justice.Access, Is.EquivalentTo(Parse("InternalControl,JusticeRepresentative,Lawyer")));
         });
     }
 

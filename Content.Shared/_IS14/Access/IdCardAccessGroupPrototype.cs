@@ -22,5 +22,11 @@ public sealed partial class IdCardAccessGroupPrototype : IPrototype
     public int Order;
 
     [DataField(required: true)]
+    public Color BackgroundColor;
+
+    [DataField(required: true)]
+    public Color TextColor;
+
+    [DataField(required: true)]
     public List<ProtoId<AccessLevelPrototype>> Access = new();
 }

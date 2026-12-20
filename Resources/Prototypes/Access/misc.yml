@@ -57,6 +57,9 @@
   - AISatellite
   - Telecommunications
   - TechnicalStorage
+  - CargoArmory
+  - InternalControl
+  - JusticeRepresentative
   #IS14-change end
 
 - type: accessGroup

@@ -59,6 +59,8 @@
 - type: accessLevel
   id: AISatellite
   name: is14-access-ai-satellite
+  # Retained for existing cards and maps; the console now grants unified AI access.
+  canAddToIdCard: false
 
 - type: accessLevel
   id: Telecommunications
@@ -67,3 +69,15 @@
 - type: accessLevel
   id: TechnicalStorage
   name: is14-access-technical-storage
+
+- type: accessLevel
+  id: CargoArmory
+  name: is14-access-cargo-armory
+
+- type: accessLevel
+  id: InternalControl
+  name: is14-access-internal-control
+
+- type: accessLevel
+  id: JusticeRepresentative
+  name: is14-access-justice-representative

@@ -6,6 +6,7 @@ using System.Globalization;
 using System.Linq;
 using System.Numerics;
 using Content.Client._IS14.Controls;
+using Content.Client._IS14.Access;
 using Content.Client.Access.UI;
 using Content.IntegrationTests.Fixtures;
 using Content.Shared._IS14.Access;
@@ -22,6 +23,7 @@ using Robust.Shared.Localization;
 using Robust.Client.UserInterface;
 using Robust.Client.UserInterface.Controls;
 using Robust.Client.Input;
+using Robust.Client.Graphics;
 using Robust.Shared.Input;
 using Robust.Shared.Map;
 using Robust.Shared.Maths;
@@ -31,6 +33,41 @@ namespace Content.IntegrationTests.Tests._IS14;
 
 public sealed class IdCardConsoleAccessTest : GameTest
 {
+    [TestCase("ru-RU")]
+    [TestCase("en-US")]
+    public async Task DepartmentSelectorsUseThePrototypePalette(string culture)
+    {
+        await Pair.Client.WaitAssertion(() =>
+        {
+            var localization = Pair.Client.ResolveDependency<ILocalizationManager>();
+            var previous = localization.DefaultCulture;
+            try
+            {
+                localization.SetCulture(CultureInfo.GetCultureInfo(culture));
+                var prototypes = Pair.Client.ResolveDependency<IPrototypeManager>();
+                var groups = prototypes.EnumeratePrototypes<IdCardAccessGroupPrototype>().ToList();
+                using var owner = new IdCardConsoleBoundUserInterface(EntityUid.Invalid, IdCardConsoleUiKey.Key);
+                using var window = new IdCardConsoleWindow(owner, prototypes,
+                    groups.SelectMany(group => group.Access).ToList());
+                var choices = GetControls<IdCardAccessDepartmentButton>(window).ToList();
+                Assert.That(choices, Has.Count.EqualTo(10));
+                foreach (var group in groups)
+                {
+                    var choice = choices.Single(button => button.Name == $"Department_{group.ID}");
+                    Assert.That(((StyleBoxFlat) choice.StyleBoxOverride!).BackgroundColor,
+                        Is.EqualTo(group.BackgroundColor), group.ID);
+                    Assert.That(GetControls<Label>(choice).Single().FontColorOverride,
+                        Is.EqualTo(group.TextColor), group.ID);
+                    Assert.That(Loc.GetString(group.Name), Does.Not.StartWith("is14-id-"), group.ID);
+                }
+            }
+            finally
+            {
+                localization.SetCulture(previous);
+            }
+        });
+    }
+
     [TestCase("ru-RU")]
     [TestCase("en-US")]
     public async Task DepartmentTogglesAndJobTemplatesKeepTheDraft(string culture)
@@ -82,7 +119,8 @@ public sealed class IdCardConsoleAccessTest : GameTest
                 Assert.That(chemistry.Pressed, Is.True);
                 Assert.That(window.FindControl<IS14TextButton>("ApplyAccessButton").Disabled, Is.False);
             });
-            await Click(GetControls<IconTile>(window).Single(x => x.Name == "Department_IS14Engineering"));
+            await Click(GetControls<IdCardAccessDepartmentButton>(window)
+                .Single(x => x.Name == "Department_IS14Engineering"));
             await Click(medicalToggle);
             await Pair.Client.WaitAssertion(() =>
             {

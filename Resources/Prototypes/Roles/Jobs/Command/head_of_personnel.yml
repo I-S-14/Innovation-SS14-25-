@@ -41,6 +41,11 @@
   # - HeadOfPersonnel SOP Hidden by CorvaxGoob
   - Writing
   access:
+  #IS14-change start: specialised station permissions.
+  - CargoArmory
+  - InternalControl
+  - JusticeRepresentative
+  #IS14-change end
   - Command
   - HeadOfPersonnel
   - Bar

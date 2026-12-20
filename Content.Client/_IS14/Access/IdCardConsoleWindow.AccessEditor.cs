@@ -8,6 +8,7 @@ using Content.Shared.Access;
 using Content.Shared.Access.Components;
 using Robust.Client.UserInterface.Controls;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Utility;
 using static Content.Shared.Access.Components.IdCardConsoleComponent;
 
 namespace Content.Client.Access.UI;
@@ -19,7 +20,8 @@ public sealed partial class IdCardConsoleWindow
 
     private readonly List<AccessSection> _accessGroups = new();
     private readonly List<ProtoId<AccessLevelPrototype>> _visibleAccess = new();
-    private readonly Dictionary<string, (IconTile Choice, IS14GroupToggleButton Toggle)> _groupRows = new();
+    private readonly Dictionary<string, (IdCardAccessDepartmentButton Choice, IS14GroupToggleButton Toggle)>
+        _groupRows = new();
     private IdCardConsoleBoundUserInterfaceState? _lastState;
     private string? _selectedGroup;
     private string? _pendingPresetName;
@@ -71,10 +73,11 @@ public sealed partial class IdCardConsoleWindow
         {
             var access = group.Access.Where(remaining.Remove).ToList();
             if (access.Count > 0)
-                AddAccessGroup(group.ID, Loc.GetString(group.Name), DepartmentColor(group.ID), access);
+                AddAccessGroup(group.ID, Loc.GetString(group.Name), group.BackgroundColor, group.TextColor, access);
         }
         if (remaining.Count > 0)
-            AddAccessGroup("other", Loc.GetString("is14-id-other"), IS14Palette.Muted, remaining.ToList());
+            AddAccessGroup("other", Loc.GetString("is14-id-other"), IS14Palette.PanelRaised,
+                IS14Palette.Muted, remaining.ToList());
         _selectedGroup = _accessGroups.FirstOrDefault()?.Id;
 
         ApplyAccessButton.OnPressed += _ => SubmitData();
@@ -89,20 +92,8 @@ public sealed partial class IdCardConsoleWindow
         RefreshAccessActions();
     }
 
-    private static Color DepartmentColor(string id) => id switch
-    {
-        "IS14Medical" => Color.FromHex("#6DBBDE"),
-        "IS14Engineering" => Color.FromHex("#E4B85B"),
-        "IS14Security" => Color.FromHex("#D97979"),
-        "IS14Science" => Color.FromHex("#B39ADB"),
-        "IS14Cargo" => Color.FromHex("#C29D70"),
-        "IS14Service" => Color.FromHex("#84B98A"),
-        "IS14Command" => Color.FromHex("#6B91D6"),
-        "IS14CentralCommand" => Color.FromHex("#67B3A1"),
-        _ => IS14Palette.Muted,
-    };
-
-    private void AddAccessGroup(string id, string name, Color accent, List<ProtoId<AccessLevelPrototype>> access)
+    private void AddAccessGroup(string id, string name, Color background, Color accent,
+        List<ProtoId<AccessLevelPrototype>> access)
     {
         var group = new AccessSection(id, name, accent, access);
         _accessGroups.Add(group);
@@ -111,7 +102,7 @@ public sealed partial class IdCardConsoleWindow
         toggle.Name = $"GroupToggle_{id}";
         var choice = row.Choice;
         choice.Name = $"Department_{id}";
-        choice.Caption = name;
+        choice.Configure(name, background, accent);
         choice.OnPressed += _ =>
         {
             _selectedGroup = id;
@@ -325,8 +316,8 @@ public sealed partial class IdCardConsoleWindow
             }
         }
         var section = _accessGroups.FirstOrDefault(x => x.Id == _selectedGroup);
-        GroupTitleLabel.Text = section?.Name;
-        GroupTitleLabel.FontColorOverride = section?.Accent ?? IS14Palette.Accent;
+        GroupTitleLabel.SetMessage(FormattedMessage.FromUnformatted(section?.Name ?? string.Empty),
+            section?.Accent ?? IS14Palette.Accent);
         GroupSummaryLabel.Text = Loc.GetString("is14-id-visible-summary", ("count", _visibleAccess.Count),
             ("selected", _visibleAccess.Count(x => _accessButtons.ButtonsList[x].Pressed)));
         var canModify = _editorEnabled && _pendingWrite == Guid.Empty

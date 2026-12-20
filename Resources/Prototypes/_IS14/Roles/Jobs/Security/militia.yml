@@ -350,6 +350,7 @@
   icon: "JobIconIvk"
   supervisors: job-supervisors-hop
   access:
+  - InternalControl
   - Service
   - Brig
   - Maintenance
@@ -403,6 +404,8 @@
   icon: "JobIconMupRepresentative"
   supervisors: job-supervisors-hop
   access:
+  - JusticeRepresentative
+  - Lawyer
   - Service
   - Brig
   - Maintenance
