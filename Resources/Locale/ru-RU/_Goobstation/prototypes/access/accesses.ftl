@@ -6,6 +6,6 @@
 
 #IS14-change start: station access names match the IS14 roles.
 id-card-access-level-ntr = Инспектор МОКО
-id-card-access-level-bso = Оперативник Государственной службы охраны
+id-card-access-level-bso = Оперативник ГСО
 id-card-access-level-robotics = Робототехника
 #IS14-change end

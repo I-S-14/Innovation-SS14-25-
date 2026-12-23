@@ -8,7 +8,7 @@
     HorizontalExpand="True" MinHeight="30">
   <access:IdCardAccessDepartmentButton.StyleBoxOverride>
     <gfx:StyleBoxFlat BorderThickness="1" ContentMarginLeftOverride="6" ContentMarginRightOverride="6"
-      ContentMarginTopOverride="6" ContentMarginBottomOverride="6" />
+      ContentMarginTopOverride="4" ContentMarginBottomOverride="4" />
   </access:IdCardAccessDepartmentButton.StyleBoxOverride>
   <BoxContainer HorizontalExpand="True" SeparationOverride="6" MouseFilter="Ignore">
     <RichTextLabel Name="CaptionLabel" HorizontalExpand="True" VerticalAlignment="Center" MouseFilter="Ignore" />

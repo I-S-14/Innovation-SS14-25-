@@ -1,7 +1,7 @@
 #IS14-change start: station access names match the IS14 departments and roles.
-id-card-access-level-command = Командный центр
+id-card-access-level-command = Командный
 id-card-access-level-captain = Капитан
-id-card-access-level-head-of-personnel = Начальник отдела кадров (ГП)
+id-card-access-level-head-of-personnel = Начальник отдела кадров
 id-card-access-level-cryogenics = Криогеника
 id-card-access-level-emergency-shuttle-repeal = Э.Шаттл Отозвать Все
 id-card-access-level-head-of-security = Глава милиции
@@ -26,11 +26,11 @@ id-card-access-level-salvage = Экспедитор
 id-card-access-level-bar = Бар
 id-card-access-level-kitchen = Кухня
 id-card-access-level-hydroponics = Гидропоника
-id-card-access-level-service = Сервисное отделение
+id-card-access-level-service = Сервис
 id-card-access-level-janitor = Санитарный специалист
 id-card-access-level-theatre = Театр
 id-card-access-level-chapel = Агитатор
-id-card-access-level-lawyer = Юридический сотрудник
+id-card-access-level-lawyer = Юрист
 id-card-access-level-maintenance = Техобслуживание
 id-card-access-level-external = Внешний
 id-card-access-level-nuclear-operative = Ядерный оперативник

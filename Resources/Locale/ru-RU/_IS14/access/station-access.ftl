@@ -21,5 +21,5 @@ is14-access-ai-satellite = Спутник ИИ
 is14-access-telecommunications = Телекоммуникации
 is14-access-technical-storage = Технический склад
 is14-access-cargo-armory = Оружейная экспедиторов
-is14-access-internal-control = Исполнитель внутреннего контроля
+is14-access-internal-control = ИВК
 is14-access-justice-representative = Представитель МЮиП

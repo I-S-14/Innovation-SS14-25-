@@ -14,6 +14,7 @@ job-name-is14-pilot = Pilot
 job-name-ivk = IVK Officer
 job-name-lawyer-militia = Lawyer
 job-name-mup-representative = MUP Representative
+job-name-senior-researcher = Senior Researcher
 
 JobSeniorExpeditioner = Senior Expeditioner
 JobChurchServant = Church Servant

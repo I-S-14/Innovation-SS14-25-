@@ -35,7 +35,7 @@ public sealed class IdCardConsoleAccessTest : GameTest
 {
     [TestCase("ru-RU")]
     [TestCase("en-US")]
-    public async Task DepartmentSelectorsAreNeutralAndHeadingUsesThePrototypePalette(string culture)
+    public async Task DepartmentSelectorsAreNeutralAndHeadingFollowsTheSelection(string culture)
     {
         await Pair.Client.WaitAssertion(() =>
         {
@@ -49,6 +49,12 @@ public sealed class IdCardConsoleAccessTest : GameTest
                 using var owner = new IdCardConsoleBoundUserInterface(EntityUid.Invalid, IdCardConsoleUiKey.Key);
                 using var window = new IdCardConsoleWindow(owner, prototypes,
                     groups.SelectMany(group => group.Access).ToList());
+                window.OpenCentered();
+                window.Measure(new Vector2(960, 720));
+                window.Arrange(UIBox2.FromDimensions(Vector2.Zero, new Vector2(960, 720)));
+                var scroll = window.FindControl<ScrollContainer>("DepartmentsScroll");
+                var scrollbar = GetControls<VScrollBar>(scroll).Single();
+                Assert.That(scrollbar.Visible, Is.False, "All departments must fit at the default window size.");
                 var choices = GetControls<IdCardAccessDepartmentButton>(window).ToList();
                 Assert.That(choices, Has.Count.EqualTo(10));
                 foreach (var group in groups)
@@ -58,12 +64,14 @@ public sealed class IdCardConsoleAccessTest : GameTest
                         Is.EqualTo(choice.Selected ? IS14Palette.Panel : IS14Palette.PanelRaised), group.ID);
                     Assert.That(GetControls<Label>(choice).Single().FontColorOverride,
                         Is.EqualTo(IS14Palette.Text), group.ID);
+                    Assert.That(GetControls<Label>(choice).Single().GlobalRect.Right,
+                        Is.LessThanOrEqualTo(scroll.GlobalRect.Right - scrollbar.DesiredSize.X), group.ID);
                     Assert.That(Loc.GetString(group.Name), Does.Not.StartWith("is14-id-"), group.ID);
                 }
                 var selected = groups.OrderBy(group => group.Order).ThenBy(group => group.ID).First();
-                var title = window.FindControl<PanelContainer>("GroupTitlePanel");
-                Assert.That(((StyleBoxFlat) title.PanelOverride!).BackgroundColor,
-                    Is.EqualTo(selected.BackgroundColor));
+                var title = window.FindControl<RichTextLabel>("GroupTitleLabel");
+                Assert.That(title.GetMessage(), Is.EqualTo(Loc.GetString(selected.Name)));
+                Assert.That(title.Parent, Is.Not.TypeOf<PanelContainer>());
             }
             finally
             {
@@ -111,6 +119,8 @@ public sealed class IdCardConsoleAccessTest : GameTest
             await Pair.Client.WaitAssertion(() =>
             {
                 Assert.That(medicalToggle.State, Is.EqualTo(IS14GroupToggleButton.SelectionState.Partial));
+                Assert.That(chemistry.Label.Align, Is.EqualTo(Label.AlignMode.Left));
+                Assert.That(engineering.Label.Align, Is.EqualTo(Label.AlignMode.Left));
                 Assert.That(paramedic.Disabled, Is.True);
             });
             await Click(medicalToggle);
@@ -129,9 +139,8 @@ public sealed class IdCardConsoleAccessTest : GameTest
             await Pair.Client.WaitAssertion(() =>
             {
                 Assert.That(engineering.Visible, Is.True);
-                var heading = window.FindControl<PanelContainer>("GroupTitlePanel");
-                Assert.That(((StyleBoxFlat) heading.PanelOverride!).BackgroundColor,
-                    Is.EqualTo(Color.FromHex("#383838")));
+                var heading = window.FindControl<RichTextLabel>("GroupTitleLabel");
+                Assert.That(heading.GetMessage(), Is.EqualTo(Loc.GetString("is14-id-group-engineering")));
                 Assert.That(chemistry.Visible, Is.False);
                 Assert.That(chemistry.Pressed, Is.False);
                 Assert.That(paramedic.Pressed, Is.True, "Protected access must survive a bulk revoke.");

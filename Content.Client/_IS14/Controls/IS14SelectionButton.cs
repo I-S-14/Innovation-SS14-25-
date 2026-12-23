@@ -43,6 +43,8 @@ public sealed partial class IS14SelectionButton : IS14TextButton
         RobustXamlLoader.Load(this);
         // Button owns its caption; retain its Text/Label API when placing it in the XAML row.
         Label.Orphan();
+        // The stock button label style overrides the XAML TextAlign with centered alignment.
+        Label.RemoveStyleClass(StyleClassButton);
         CaptionHost.AddChild(Label);
         var resources = IoCManager.Resolve<IResourceCache>();
         _checkedTexture = resources.GetTexture(

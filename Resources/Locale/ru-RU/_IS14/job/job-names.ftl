@@ -18,6 +18,7 @@ job-name-mup-representative = Представитель МУП
 job-name-senior-engineer = Ведущий инженер
 
 job-name-senior-physician = Старший врач
+job-name-senior-researcher = Старший исследователь
 
 JobSeniorExpeditioner = Старший экспедитор
 JobChurchServant = Служитель церкви

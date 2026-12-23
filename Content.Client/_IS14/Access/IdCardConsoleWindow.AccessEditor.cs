@@ -7,7 +7,6 @@ using Content.Shared._IS14.Access;
 using Content.Shared.Access;
 using Content.Shared.Access.Components;
 using Robust.Client.UserInterface.Controls;
-using Robust.Client.Graphics;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
 using static Content.Shared.Access.Components.IdCardConsoleComponent;
@@ -16,7 +15,7 @@ namespace Content.Client.Access.UI;
 
 public sealed partial class IdCardConsoleWindow
 {
-    private sealed record AccessSection(string Id, string Name, Color Background, Color Accent,
+    private sealed record AccessSection(string Id, string Name, Color HeadingColor,
         List<ProtoId<AccessLevelPrototype>> Access);
 
     private readonly List<AccessSection> _accessGroups = new();
@@ -74,11 +73,10 @@ public sealed partial class IdCardConsoleWindow
         {
             var access = group.Access.Where(remaining.Remove).ToList();
             if (access.Count > 0)
-                AddAccessGroup(group.ID, Loc.GetString(group.Name), group.BackgroundColor, group.TextColor, access);
+                AddAccessGroup(group.ID, Loc.GetString(group.Name), group.TextColor, access);
         }
         if (remaining.Count > 0)
-            AddAccessGroup("other", Loc.GetString("is14-id-other"), IS14Palette.PanelRaised,
-                IS14Palette.Muted, remaining.ToList());
+            AddAccessGroup("other", Loc.GetString("is14-id-other"), IS14Palette.Muted, remaining.ToList());
         _selectedGroup = _accessGroups.FirstOrDefault()?.Id;
 
         ApplyAccessButton.OnPressed += _ => SubmitData();
@@ -93,10 +91,10 @@ public sealed partial class IdCardConsoleWindow
         RefreshAccessActions();
     }
 
-    private void AddAccessGroup(string id, string name, Color background, Color accent,
+    private void AddAccessGroup(string id, string name, Color headingColor,
         List<ProtoId<AccessLevelPrototype>> access)
     {
-        var group = new AccessSection(id, name, background, accent, access);
+        var group = new AccessSection(id, name, headingColor, access);
         _accessGroups.Add(group);
         var row = new IdCardAccessGroupRow();
         var toggle = row.Toggle;
@@ -317,9 +315,8 @@ public sealed partial class IdCardConsoleWindow
             }
         }
         var section = _accessGroups.FirstOrDefault(x => x.Id == _selectedGroup);
-        ((StyleBoxFlat) GroupTitlePanel.PanelOverride!).BackgroundColor = section?.Background ?? IS14Palette.Panel;
         GroupTitleLabel.SetMessage(FormattedMessage.FromUnformatted(section?.Name ?? string.Empty),
-            section?.Accent ?? IS14Palette.Accent);
+            section?.HeadingColor ?? IS14Palette.Accent);
         GroupSummaryLabel.Text = Loc.GetString("is14-id-visible-summary", ("count", _visibleAccess.Count),
             ("selected", _visibleAccess.Count(x => _accessButtons.ButtonsList[x].Pressed)));
         var canModify = _editorEnabled && _pendingWrite == Guid.Empty

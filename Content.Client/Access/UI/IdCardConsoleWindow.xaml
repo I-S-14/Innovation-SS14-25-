@@ -145,12 +145,13 @@ IS14-change start: separate employee/preset panels and an access-only commit bar
             </PanelContainer.PanelOverride>
             <BoxContainer Orientation="Vertical" SeparationOverride="8" HorizontalExpand="True" VerticalExpand="True">
               <BoxContainer HorizontalExpand="True" VerticalExpand="True" SeparationOverride="10">
-                <BoxContainer Orientation="Vertical" MinWidth="220" MaxWidth="220" SeparationOverride="6">
+                <BoxContainer Orientation="Vertical" MinWidth="240" MaxWidth="240" SeparationOverride="6">
                   <Label Text="{Loc 'is14-id-departments'}" StyleClasses="LabelKeyText" />
-                  <ScrollContainer HScrollEnabled="False" ReserveScrollbarSpace="True" VerticalExpand="True"
+                  <ScrollContainer Name="DepartmentsScroll" HScrollEnabled="False"
+                    ReserveScrollbarSpace="True" VerticalExpand="True"
                     HorizontalExpand="True">
                     <BoxContainer Name="GroupNavigation" Orientation="Vertical" SeparationOverride="2"
-                      HorizontalExpand="True" />
+                      HorizontalExpand="True" Margin="0 0 6 0" />
                   </ScrollContainer>
                   <is14:IS14IconButton Name="SelectAllButton"
                     TintBackground="True" Accent="{x:Static is14:IS14Palette.Good}"
@@ -161,13 +162,7 @@ IS14-change start: separate employee/preset panels and an access-only commit bar
                 </BoxContainer>
                 <BoxContainer Orientation="Vertical" HorizontalExpand="True" VerticalExpand="True"
                   SeparationOverride="6">
-                  <PanelContainer Name="GroupTitlePanel" HorizontalExpand="True">
-                    <PanelContainer.PanelOverride>
-                      <gfx:StyleBoxFlat ContentMarginLeftOverride="8" ContentMarginRightOverride="8"
-                        ContentMarginTopOverride="6" ContentMarginBottomOverride="6" />
-                    </PanelContainer.PanelOverride>
-                    <RichTextLabel Name="GroupTitleLabel" StyleClasses="LabelHeading" HorizontalExpand="True" />
-                  </PanelContainer>
+                  <RichTextLabel Name="GroupTitleLabel" StyleClasses="LabelHeading" HorizontalExpand="True" />
                   <Label Name="GroupSummaryLabel" StyleClasses="LabelSubText" />
                   <BoxContainer SeparationOverride="4">
                     <is14:IS14IconButton Name="GrantVisibleButton"
