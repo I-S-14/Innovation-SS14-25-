@@ -1,7 +1,7 @@
 {
   "version": 1,
   "license": "CC-BY-SA-3.0",
-  "copyright": "Taken from TauCetiClassic at commit https://github.com/TauCetiStation/TauCetiClassic/tree/23b5c47245804dd24507b75f250de5e87d34e294 and modified by AsnDen (github) | Legacy states: (CC-BY-SA-3.0) Taken from TauCetiClassic at commit https://github.com/TauCetiStation/TauCetiClassic/tree/23b5c47245804dd24507b75f250de5e87d34e294, inserting_squackroach by dootythefrooty",
+  "copyright": "IS14 resprite (icon, idle, inserting, printing, inserting_hamster, inserting_mouse, inserting_mothroach) supplied in Resources/codex. Previous artwork and retained legacy states: Taken from TauCetiClassic at commit https://github.com/TauCetiStation/TauCetiClassic/tree/23b5c47245804dd24507b75f250de5e87d34e294 and modified by AsnDen (github) | Legacy states: (CC-BY-SA-3.0) Taken from TauCetiClassic at commit https://github.com/TauCetiStation/TauCetiClassic/tree/23b5c47245804dd24507b75f250de5e87d34e294, inserting_squackroach by dootythefrooty",
   "size": {
     "x": 32,
     "y": 32
@@ -14,10 +14,18 @@
       "name": "idle",
       "delays": [
         [
-          0.4,
-          0.4,
-          0.4,
-          0.4
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
         ]
       ]
     },
