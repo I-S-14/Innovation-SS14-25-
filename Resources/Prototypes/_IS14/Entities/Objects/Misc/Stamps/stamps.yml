@@ -9,6 +9,8 @@
   components:
   - type: Sprite
     sprite: _IS14/Objects/Misc/Stamps/stamps.rsi
+  - type: Item
+    sprite: Objects/Misc/stamps.rsi
 
 - type: entity
   parent: IS14RubberStampBase
