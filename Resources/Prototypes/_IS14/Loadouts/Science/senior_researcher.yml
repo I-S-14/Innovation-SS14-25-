@@ -69,6 +69,10 @@
   - IS14SeniorResearcherBackpack
   - IS14SeniorResearcherSatchel
   - IS14SeniorResearcherDuffel
+  - IS14ShoulderBagScience
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 
 - type: loadoutGroup
   id: IS14SeniorResearcherGloves

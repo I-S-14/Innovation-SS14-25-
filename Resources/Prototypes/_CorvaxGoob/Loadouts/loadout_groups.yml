@@ -68,6 +68,13 @@
   - ChiefEngineerBackpack
   - ChiefEngineerSatchel
   - ChiefEngineerDuffel
+  # IS14-change start
+  - IS14ShoulderBagEngineering
+  - IS14ShoulderBagCommand
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
+  # IS14-change end
 
 # Security
 - type: loadoutGroup
@@ -134,6 +141,12 @@
   - SecurityDuffel
   - SecurityMessenger
   - WardenBackpackAlt
+  # IS14-change start
+  - IS14ShoulderBagMilitia
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
+  # IS14-change end
 
 # Science
 - type: loadoutGroup

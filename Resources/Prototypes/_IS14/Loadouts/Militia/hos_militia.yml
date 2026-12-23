@@ -98,6 +98,11 @@
   - IS14HosBackpack
   - IS14HosSatchel
   - IS14HosDuffel
+  - IS14ShoulderBagMilitia
+  - IS14ShoulderBagCommand
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 
 - type: loadoutGroup
   id: IS14HosBelt

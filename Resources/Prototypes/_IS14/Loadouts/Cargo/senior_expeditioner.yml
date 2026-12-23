@@ -75,6 +75,10 @@
   - IS14SeniorExpeditionerBackpack
   - IS14SeniorExpeditionerSatchel
   - IS14SeniorExpeditionerDuffel
+  - IS14ShoulderBagCargo
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 
 - type: loadoutGroup
   id: IS14SeniorExpeditionerGloves

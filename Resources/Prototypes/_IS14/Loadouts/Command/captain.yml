@@ -72,6 +72,11 @@
   - IS14CaptainSatchel
   - IS14CaptainDuffel
   - IS14CaptainMessenger # Frontier
+  - IS14ShoulderBagCaptain
+  - IS14ShoulderBagCommand
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 
 - type: loadoutGroup
   id: IS14CaptainGloves

@@ -191,6 +191,11 @@
   - CaptainSatchel
   - CaptainDuffel
   - CaptainMessenger
+  - IS14ShoulderBagCaptain
+  - IS14ShoulderBagCommand
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 - type: loadoutGroup
   id: CaptainOuterClothing
   name: loadout-group-captain-outerclothing
@@ -238,6 +243,10 @@
   - CommonDuffel
   - CommonMessenger
   - HoPBackpackIan
+  - IS14ShoulderBagCommand
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 - type: loadoutGroup
   id: HoPOuterClothing
   name: loadout-group-hop-outerclothing
@@ -301,6 +310,10 @@
   - CommonSatchel
   - CommonDuffel
   - CommonMessenger
+  - IS14ShoulderBagService
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 - type: loadoutGroup
   id: PassengerNeck
   name: loadout-group-passenger-neck
@@ -557,6 +570,10 @@
   - BotanistSatchel
   - BotanistDuffel
   - BotanistMessenger
+  - IS14ShoulderBagService
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 - type: loadoutGroup
   id: BotanistOuterClothing
   name: loadout-group-botanist-outerclothing
@@ -593,6 +610,10 @@
   - ClownSatchel
   - ClownDuffel
   - ClownMessenger
+  - IS14ShoulderBagService
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 - type: loadoutGroup
   id: ClownOuterClothing
   name: loadout-group-clown-outerclothing
@@ -655,6 +676,10 @@
   - MimeSatchel
   - MimeDuffel
   - MimeMessenger
+  - IS14ShoulderBagService
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 - type: loadoutGroup
   id: MimeOuterClothing
   name: loadout-group-mime-outerclothing
@@ -810,6 +835,10 @@
   - CargoTechnicianSatchel
   - CargoTechnicianDuffel
   - CargoTechnicianMessenger
+  - IS14ShoulderBagCargo
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 - type: loadoutGroup
   id: CargoTechnicianOuterClothing
   name: loadout-group-cargo-technician-outerclothing
@@ -843,6 +872,10 @@
   - SalvageSpecialistSatchel
   - SalvageSpecialistDuffel
   - SalvageSpecialistMessenger
+  - IS14ShoulderBagCargo
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 - type: loadoutGroup
   id: SalvageSpecialistOuterClothing
   name: loadout-group-salvage-specialist-outerclothing
@@ -945,6 +978,10 @@
   - StationEngineerSatchel
   - StationEngineerDuffel
   - StationEngineerMessenger
+  - IS14ShoulderBagEngineering
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 - type: loadoutGroup
   id: StationEngineerOuterClothing
   name: loadout-group-station-engineer-outerclothing
@@ -997,6 +1034,10 @@
   - AtmosphericTechnicianSatchel
   - AtmosphericTechnicianDuffel
   - AtmosphericTechnicianMessenger
+  - IS14ShoulderBagEngineering
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 - type: loadoutGroup
   id: AtmosphericTechnicianShoes
   name: loadout-group-atmospheric-technician-shoes
@@ -1099,6 +1140,10 @@
   - ScientistSatchel
   - ScientistDuffel
   - ScientistMessenger
+  - IS14ShoulderBagScience
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 - type: loadoutGroup
   id: ScientistOuterClothing
   name: loadout-group-scientist-outerclothing
@@ -1259,6 +1304,10 @@
   - SecuritySatchel
   - SecurityDuffel
   - SecurityMessenger
+  - IS14ShoulderBagMilitia
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 - type: loadoutGroup
   id: SecurityBelt
   name: loadout-group-security-belt

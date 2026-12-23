@@ -57,6 +57,10 @@
   - IS14IvkBackpack
   - IS14IvkSatchel
   - IS14IvkDuffel
+  - IS14ShoulderBagLaw
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 
 - type: loadoutGroup
   id: IS14IvkHead

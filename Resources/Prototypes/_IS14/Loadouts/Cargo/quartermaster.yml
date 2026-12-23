@@ -71,6 +71,11 @@
   - IS14CargoTechnicianSatchel
   - IS14CargoTechnicianDuffel
   - IS14CargoTechnicianMessenger # Frontier
+  - IS14ShoulderBagCargo
+  - IS14ShoulderBagCommand
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 
 - type: loadoutGroup
   id: IS14QmBelt

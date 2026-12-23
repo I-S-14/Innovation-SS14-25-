@@ -83,6 +83,10 @@
   - IS14CadetBackpack
   - IS14CadetSatchel
   - IS14CadetDuffel
+  - IS14ShoulderBagMilitia
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 
 - type: loadoutGroup
   id: IS14CadetBelt

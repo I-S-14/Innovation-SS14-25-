@@ -77,6 +77,10 @@
   - IS14CargoTechBackpack
   - IS14CargoTechSatchel
   - IS14CargoTechDuffel
+  - IS14ShoulderBagCargo
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 
 - type: loadoutGroup
   id: IS14CargoTechGloves

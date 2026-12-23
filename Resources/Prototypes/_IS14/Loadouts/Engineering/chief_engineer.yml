@@ -96,3 +96,8 @@
   - IS14StationEngineerSatchel
   - IS14StationEngineerDuffel
   - IS14StationEngineerMessenger # Frontier
+  - IS14ShoulderBagEngineering
+  - IS14ShoulderBagCommand
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed

@@ -42,6 +42,10 @@
   - IS14SeniorMilitiaBackpack
   - IS14SeniorMilitiaSatchel
   - IS14SeniorMilitiaDuffel
+  - IS14ShoulderBagMilitia
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 
 - type: loadoutGroup
   id: IS14SeniorMilitiaEyes

@@ -158,6 +158,10 @@
   - IS14ScientistBackpack
   - IS14ScientistSatchel
   - IS14ScientistDuffel
+  - IS14ShoulderBagScience
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 
 - type: loadoutGroup
   id: IS14RoboticistGlasses

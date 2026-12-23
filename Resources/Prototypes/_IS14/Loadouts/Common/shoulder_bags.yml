@@ -1,0 +1,66 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: loadout
+  id: IS14ShoulderBagEngineering
+  equipment:
+    back: ClothingBackpackIS14ShoulderBagEngineering
+
+- type: loadout
+  id: IS14ShoulderBagCaptain
+  equipment:
+    back: ClothingBackpackIS14ShoulderBagCaptain
+
+- type: loadout
+  id: IS14ShoulderBagCommand
+  equipment:
+    back: ClothingBackpackIS14ShoulderBagCommand
+
+- type: loadout
+  id: IS14ShoulderBagMedical
+  equipment:
+    back: ClothingBackpackIS14ShoulderBagMedical
+
+- type: loadout
+  id: IS14ShoulderBagMilitia
+  equipment:
+    back: ClothingBackpackIS14ShoulderBagMilitia
+
+- type: loadout
+  id: IS14ShoulderBagMoko
+  equipment:
+    back: ClothingBackpackIS14ShoulderBagMoko
+
+- type: loadout
+  id: IS14ShoulderBagScience
+  equipment:
+    back: ClothingBackpackIS14ShoulderBagScience
+
+- type: loadout
+  id: IS14ShoulderBagService
+  equipment:
+    back: ClothingBackpackIS14ShoulderBagService
+
+- type: loadout
+  id: IS14ShoulderBagCargo
+  equipment:
+    back: ClothingBackpackIS14ShoulderBagCargo
+
+- type: loadout
+  id: IS14ShoulderBagLaw
+  equipment:
+    back: ClothingBackpackIS14ShoulderBagLaw
+
+- type: loadout
+  id: IS14ShoulderBagRed
+  equipment:
+    back: ClothingBackpackIS14ShoulderBagRed
+
+- type: loadout
+  id: IS14ShoulderBagBlack
+  equipment:
+    back: ClothingBackpackIS14ShoulderBagBlack
+
+- type: loadout
+  id: IS14ShoulderBagBlackRed
+  equipment:
+    back: ClothingBackpackIS14ShoulderBagBlackRed

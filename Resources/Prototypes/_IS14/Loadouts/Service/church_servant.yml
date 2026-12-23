@@ -58,6 +58,10 @@
   - IS14ChurchServantBackpack
   - IS14ChurchServantSatchel
   - IS14ChurchServantDuffel
+  - IS14ShoulderBagService
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 
 - type: loadoutGroup
   id: IS14ChurchServantHead

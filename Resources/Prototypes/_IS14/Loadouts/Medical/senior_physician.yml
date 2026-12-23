@@ -68,6 +68,10 @@
   - IS14SeniorPhysicianBackpack
   - IS14SeniorPhysicianSatchel
   - IS14SeniorPhysicianDuffel
+  - IS14ShoulderBagMedical
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 
 - type: loadoutGroup
   id: IS14SeniorPhysicianGloves

@@ -43,6 +43,10 @@
   - IS14LawyerBackpack
   - IS14LawyerSatchel
   - IS14LawyerDuffel
+  - IS14ShoulderBagLaw
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 
 - type: loadoutGroup
   id: IS14LawyerJumpsuit

@@ -54,6 +54,10 @@
   - IS14CommonSatchel
   - IS14CommonDuffel
   - IS14CommonMessenger # Frontier
+  - IS14ShoulderBagLaw
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 
 - type: loadoutGroup
   id: IS14MagistrateHead
