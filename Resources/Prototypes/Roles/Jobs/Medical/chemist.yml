@@ -23,6 +23,9 @@
   - Medical
   - Chemistry
   - Maintenance
+  #IS14-change start: specialized station access.
+  - Morgue
+  #IS14-change end
   # Shitmed Change
   special:
   - !type:AddComponentSpecial

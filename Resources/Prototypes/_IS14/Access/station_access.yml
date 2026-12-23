@@ -1,0 +1,83 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: accessLevel
+  id: Morgue
+  name: is14-access-morgue
+
+- type: accessLevel
+  id: MorgueSecure
+  name: is14-access-morguesecure
+
+- type: accessLevel
+  id: Surgery
+  name: is14-access-surgery
+
+- type: accessLevel
+  id: Virology
+  name: is14-access-virology
+
+- type: accessLevel
+  id: Psychology
+  name: is14-access-psychology
+
+- type: accessLevel
+  id: EVA
+  name: is14-access-eva
+
+- type: accessLevel
+  id: Vault
+  name: is14-access-vault
+
+- type: accessLevel
+  id: AIUpload
+  name: is14-access-aiupload
+
+- type: accessLevel
+  id: Mining
+  name: is14-access-mining
+
+- type: accessLevel
+  id: Xenobiology
+  name: is14-access-xenobiology
+
+- type: accessLevel
+  id: Xenoarchaeology
+  name: is14-access-xenoarchaeology
+
+- type: accessLevel
+  id: Pilot
+  name: is14-access-pilot
+
+- type: accessLevel
+  id: Brigmedic
+  name: is14-access-brigmedic
+
+- type: accessLevel
+  id: Court
+  name: is14-access-court
+
+- type: accessLevel
+  id: AISatellite
+  name: is14-access-ai-satellite
+  # Retained for existing cards and maps; the console now grants unified AI access.
+  canAddToIdCard: false
+
+- type: accessLevel
+  id: Telecommunications
+  name: is14-access-telecommunications
+
+- type: accessLevel
+  id: TechnicalStorage
+  name: is14-access-technical-storage
+
+- type: accessLevel
+  id: CargoArmory
+  name: is14-access-cargo-armory
+
+- type: accessLevel
+  id: InternalControl
+  name: is14-access-internal-control
+
+- type: accessLevel
+  id: JusticeRepresentative
+  name: is14-access-justice-representative

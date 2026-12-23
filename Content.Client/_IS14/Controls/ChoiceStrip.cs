@@ -21,8 +21,24 @@ public sealed class ChoiceStrip : BoxContainer
     private IS14ThemePalette _palette = IS14ThemePalette.Default;
     private readonly List<ChoiceStripItem> _items = new();
     private string? _selectedId;
+    private bool _clipCaptions;
 
     public event Action<string>? OnChoiceSelected;
+
+    /// <summary>Keep navigation within its column while leaving trailing values visible.</summary>
+    public bool ClipCaptions
+    {
+        get => _clipCaptions;
+        set
+        {
+            _clipCaptions = value;
+            foreach (var child in Children)
+            {
+                if (child is IconTile tile)
+                    tile.ClipCaption = value;
+            }
+        }
+    }
 
     public IS14ThemePalette Palette
     {
@@ -75,6 +91,7 @@ public sealed class ChoiceStrip : BoxContainer
             if (i < ChildCount && GetChild(i) is IconTile tile)
             {
                 tile.Caption = items[i].Caption;
+                tile.Detail = items[i].Detail;
                 tile.Icon = items[i].Icon;
                 tile.Swatch = items[i].Swatch;
                 tile.ToolTip = items[i].ToolTip;
@@ -95,6 +112,8 @@ public sealed class ChoiceStrip : BoxContainer
                 Palette = _palette,
                 Compact = Orientation == LayoutOrientation.Vertical,
                 Caption = item.Caption,
+                Detail = item.Detail,
+                ClipCaption = _clipCaptions,
                 Icon = item.Icon,
                 Swatch = item.Swatch,
                 IconSize = 14,
@@ -136,4 +155,7 @@ public readonly record struct ChoiceStripItem(
     string Caption,
     Texture? Icon = null,
     Color? Swatch = null,
-    string? ToolTip = null);
+    string? ToolTip = null)
+{
+    public string? Detail { get; init; }
+}

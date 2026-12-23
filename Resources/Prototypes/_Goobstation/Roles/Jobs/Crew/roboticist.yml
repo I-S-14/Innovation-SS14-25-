@@ -18,6 +18,9 @@
   - Research
   - Maintenance
   - Robotics
+  #IS14-change start: specialized station access.
+  - TechnicalStorage
+  #IS14-change end
 
 - type: startingGear
   id: RoboticistGear

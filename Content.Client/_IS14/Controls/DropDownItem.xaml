@@ -1,0 +1,7 @@
+<!-- Licensed under IS14's EULA, see EULA.txt for more information. -->
+<is14:DropDownItem
+    xmlns="https://spacestation14.io"
+    xmlns:is14="clr-namespace:Content.Client._IS14.Controls"
+    HorizontalExpand="True">
+  <is14:IconTile Name="Tile" Access="Public" Compact="True" IconSize="14" HorizontalExpand="True" />
+</is14:DropDownItem>

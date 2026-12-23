@@ -17,6 +17,8 @@
   access:
   - Research
   - Maintenance
+  - Xenobiology
+  - Xenoarchaeology
 
 - type: startingGear
   id: SeniorResearcherGear

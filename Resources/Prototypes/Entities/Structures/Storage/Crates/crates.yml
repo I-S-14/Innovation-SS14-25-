@@ -360,7 +360,9 @@
   - type: Sprite
     sprite: Structures/Storage/Crates/command.rsi
   - type: AccessReader
-    access: [["Command"], ["External"]]
+    #IS14-change start: dedicated area access.
+    access: [["EVA"]]
+    #IS14-change end
 
 - type: entity
   parent: CrateBaseSecure

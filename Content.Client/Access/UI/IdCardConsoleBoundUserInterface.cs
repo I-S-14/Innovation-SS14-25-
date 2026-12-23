@@ -69,13 +69,42 @@ namespace Content.Client.Access.UI
             _window?.UpdateState(castState);
         }
 
-        public void SubmitData(string newFullName, string newJobTitle, List<ProtoId<AccessLevelPrototype>> newAccessList, ProtoId<JobPrototype>? newJobPrototype)
+        //IS14-change start
+        protected override void ReceiveMessage(BoundUserInterfaceMessage message)
+        {
+            base.ReceiveMessage(message);
+            if (message is Content.Shared._IS14.Access.IdCardWriteResultMessage result)
+                _window?.ReceiveWriteResult(result.State);
+        }
+
+        public void SavePreset(string name, List<ProtoId<AccessLevelPrototype>> access, bool delete = false)
+        {
+            SendMessage(new Content.Shared._IS14.Access.IdCardAccessPresetMessage(name, access, delete));
+        }
+        //IS14-change end
+
+        //IS14-change start
+        public void SubmitData(string newFullName, string newJobTitle,
+            List<ProtoId<AccessLevelPrototype>> newAccessList, ProtoId<JobPrototype>? newJobPrototype,
+            NetEntity? target, Guid requestId, List<ProtoId<AccessLevelPrototype>> expectedAccess,
+            string? newJobIcon)
         {
             SendMessage(new WriteToTargetIdMessage(
                 newFullName,
                 newJobTitle,
                 newAccessList,
-                newJobPrototype));
+                newJobPrototype)
+            //IS14-change start
+            {
+                Target = target,
+                RequestId = requestId,
+                ExpectedAccess = expectedAccess,
+                JobIcon = newJobIcon is { } icon
+                    ? new ProtoId<Content.Shared.StatusIcon.JobIconPrototype>(icon)
+                    : (ProtoId<Content.Shared.StatusIcon.JobIconPrototype>?)null,
+            });
+            //IS14-change end
         }
+        //IS14-change end
     }
 }

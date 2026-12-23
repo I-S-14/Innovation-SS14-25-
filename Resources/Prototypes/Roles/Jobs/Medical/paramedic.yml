@@ -24,6 +24,11 @@
   - Medical
   - Maintenance
   - External # goobstation
+  #IS14-change start: specialized station access.
+  - Paramedic
+  - Morgue
+  - EVA
+  #IS14-change end
   extendedAccess:
   - Chemistry
   # Shitmed change

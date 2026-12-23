@@ -25,6 +25,10 @@
   - Salvage
   - Maintenance
   - External
+  #IS14-change start: specialized station access.
+  - EVA
+  - Mining
+  #IS14-change end
 
 - type: startingGear
   id: ShaftMinerGear

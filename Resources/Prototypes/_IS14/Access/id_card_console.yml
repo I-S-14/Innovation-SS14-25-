@@ -1,0 +1,140 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+# UI groups are separate from job accessGroup prototypes. New entries appear on consoles automatically.
+
+- type: idCardAccessGroup
+  id: IS14Medical
+  name: is14-id-group-medical
+  order: 0
+  backgroundColor: "#24711A"
+  textColor: "#FFFFFF"
+  access:
+  - Medical
+  - Chemistry
+  - Paramedic
+  - Morgue
+  - MorgueSecure
+  - Surgery
+  - Virology
+  - Psychology
+
+- type: idCardAccessGroup
+  id: IS14Engineering
+  name: is14-id-group-engineering
+  order: 1
+  backgroundColor: "#383838"
+  textColor: "#FA8D34"
+  access:
+  - Engineering
+  - Atmospherics
+  - Telecommunications
+  - TechnicalStorage
+
+- type: idCardAccessGroup
+  id: IS14Security
+  name: is14-id-group-security
+  order: 2
+  backgroundColor: "#3B5967"
+  textColor: "#EFB100"
+  access:
+  - Security
+  - Brig
+  - Armory
+  - Detective
+  - GenpopEnter
+  - GenpopLeave
+  - Pilot
+  - Brigmedic
+  - Court
+
+- type: idCardAccessGroup
+  id: IS14Science
+  name: is14-id-group-science
+  order: 3
+  backgroundColor: "#11294B"
+  textColor: "#FFFFFF"
+  access:
+  - Research
+  - Xenobiology
+  - Xenoarchaeology
+  - Robotics
+  - AIUpload
+
+- type: idCardAccessGroup
+  id: IS14Cargo
+  name: is14-id-group-cargo
+  order: 4
+  backgroundColor: "#315FAA"
+  textColor: "#67E6FE"
+  access:
+  - Cargo
+  - Salvage
+  - Mining
+  - CargoArmory
+
+- type: idCardAccessGroup
+  id: IS14Service
+  name: is14-id-group-service
+  order: 5
+  backgroundColor: "#363B55"
+  textColor: "#C6C6C6"
+  access:
+  - Service
+  - Bar
+  - Kitchen
+  - Hydroponics
+  - Janitor
+  - Chapel
+  - Theatre
+  - Journalism
+
+- type: idCardAccessGroup
+  id: IS14General
+  name: is14-id-group-general
+  order: 6
+  backgroundColor: "#3D4A58"
+  textColor: "#D4E0EF"
+  access:
+  - Maintenance
+  - External
+  - Cryogenics
+  - EVA
+
+- type: idCardAccessGroup
+  id: IS14Command
+  name: is14-id-group-command
+  order: 7
+  backgroundColor: "#631314"
+  textColor: "#FFD700"
+  access:
+  - Command
+  - Captain
+  - HeadOfPersonnel
+  - ChiefMedicalOfficer
+  - ChiefEngineer
+  - HeadOfSecurity
+  - ResearchDirector
+  - Quartermaster
+  - Vault
+
+- type: idCardAccessGroup
+  id: IS14CentralCommand
+  name: is14-id-group-centralcommand
+  order: 8
+  backgroundColor: "#383838"
+  textColor: "#FFD700"
+  access:
+  - CentralCommand
+  - NanotrasenRepresentative
+  - BlueshieldOfficer
+
+- type: idCardAccessGroup
+  id: IS14Justice
+  name: is14-id-group-justice
+  order: 9
+  backgroundColor: "#000000"
+  textColor: "#FFD700"
+  access:
+  - InternalControl
+  - JusticeRepresentative
+  - Lawyer

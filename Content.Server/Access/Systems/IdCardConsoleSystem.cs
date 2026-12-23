@@ -56,6 +56,10 @@ public sealed partial class IdCardConsoleSystem : SharedIdCardConsoleSystem
 
         SubscribeLocalEvent<IdCardConsoleComponent, WriteToTargetIdMessage>(OnWriteToTargetIdMessage);
 
+        //IS14-change start
+        InitializeAccessPresets();
+        //IS14-change end
+
         // one day, maybe bound user interfaces can be shared too.
         SubscribeLocalEvent<IdCardConsoleComponent, ComponentStartup>(UpdateUserInterface);
         SubscribeLocalEvent<IdCardConsoleComponent, EntInsertedIntoContainerMessage>(UpdateUserInterface);
@@ -72,9 +76,31 @@ public sealed partial class IdCardConsoleSystem : SharedIdCardConsoleSystem
         if (args.Actor is not { Valid: true } player)
             return;
 
-        TryWriteToTargetId(uid, args.FullName, args.JobTitle, args.AccessList, args.JobPrototype, player, component);
+        //IS14-change start: reject stale writes when another card or operator changed the target.
+        component.WriteRequestId = args.RequestId;
+        component.WriteAccepted = false;
+        if (component.TargetIdSlot.Item is { } target
+            && args.Target == GetNetEntity(target)
+            && args.ExpectedAccess.ToHashSet().SetEquals(
+                _access.TryGetTags(target) ?? Array.Empty<ProtoId<AccessLevelPrototype>>())
+            && PrivilegedIdIsAuthorized(uid, component, out var privileged)
+            && ValidateAccessEdit(component, target, privileged.Value, args.AccessList)
+            && ValidateConsoleJobIcon(args.JobIcon, args.JobPrototype))
+        {
+            TryWriteToTargetId(uid, args.FullName, args.JobTitle, args.AccessList, args.JobPrototype, player, component);
+            ApplyConsoleJobIcon(target, args.JobIcon, player);
+            component.WriteAccepted = true;
+        }
+        //IS14-change end
 
         UpdateUserInterface(uid, component, args);
+        //IS14-change start: acknowledge each operator even when UI state updates are coalesced.
+        if (_userInterface.TryGetUiState<IdCardConsoleBoundUserInterfaceState>(uid, IdCardConsoleUiKey.Key, out var state))
+        {
+            _userInterface.ServerSendUiMessage(uid, IdCardConsoleUiKey.Key,
+                new Content.Shared._IS14.Access.IdCardWriteResultMessage(state), player);
+        }
+        //IS14-change end
     }
 
     private void UpdateUserInterface(EntityUid uid, IdCardConsoleComponent component, EntityEventArgs args)
@@ -82,6 +108,9 @@ public sealed partial class IdCardConsoleSystem : SharedIdCardConsoleSystem
         if (!component.Initialized)
             return;
 
+        //IS14-change start
+        EnsureAccessGroups(uid, component);
+        //IS14-change end
         var privilegedIdName = string.Empty;
         List<ProtoId<AccessLevelPrototype>>? possibleAccess = null;
         if (component.PrivilegedIdSlot.Item is { Valid: true } item)
@@ -132,6 +161,15 @@ public sealed partial class IdCardConsoleSystem : SharedIdCardConsoleSystem
                 Name(targetId));
         }
 
+        //IS14-change start
+        newState.Target = GetNetEntity(component.TargetIdSlot.Item);
+        newState.Privileged = GetNetEntity(component.PrivilegedIdSlot.Item);
+        newState.WriteRequestId = component.WriteRequestId;
+        newState.WriteAccepted = component.WriteAccepted;
+        if (component.TargetIdSlot.Item is { } iconTarget)
+            newState.TargetIdJobIcon = Comp<IdCardComponent>(iconTarget).JobIcon;
+        newState.Presets = component.AccessPresets.ToDictionary(x => x.Key, x => x.Value.ToList());
+        //IS14-change end
         _userInterface.SetUiState(uid, IdCardConsoleUiKey.Key, newState);
     }
 
@@ -152,6 +190,12 @@ public sealed partial class IdCardConsoleSystem : SharedIdCardConsoleSystem
 
         if (component.TargetIdSlot.Item is not { Valid: true } targetId || !PrivilegedIdIsAuthorized(uid, component, out var privilegedId))
             return;
+
+        //IS14-change start: validate the entire transaction before changing identity or records.
+        if (!ValidateAccessEdit(component, targetId, privilegedId.Value, newAccessList))
+            return;
+        newAccessList = newAccessList.Distinct().ToList();
+        //IS14-change end
 
         // Limit name and job title lengths
         var maxNameLength = _cfgManager.GetCVar(CCVars.MaxNameLength);

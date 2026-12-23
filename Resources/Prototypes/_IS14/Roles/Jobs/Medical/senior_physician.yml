@@ -24,6 +24,11 @@
   access:
   - Medical
   - Maintenance
+  - Morgue
+  - MorgueSecure
+  - Surgery
+  - Virology
+  - Psychology
   extendedAccess:
   - Chemistry
   special:

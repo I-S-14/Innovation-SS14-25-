@@ -41,6 +41,11 @@
   # - HeadOfPersonnel SOP Hidden by CorvaxGoob
   - Writing
   access:
+  #IS14-change start: specialised station permissions.
+  - CargoArmory
+  - InternalControl
+  - JusticeRepresentative
+  #IS14-change end
   - Command
   - HeadOfPersonnel
   - Bar
@@ -69,6 +74,26 @@
   - Medical
   - Journalism # Goob
   - Robotics # Goob
+  #IS14-change start: specialized station access.
+  - Paramedic
+  - Morgue
+  - EVA
+  - MorgueSecure
+  - Surgery
+  - Virology
+  - Psychology
+  - Vault
+  - Pilot
+  - Brigmedic
+  - AIUpload
+  - Xenobiology
+  - Xenoarchaeology
+  - Mining
+  - Court
+  - AISatellite
+  - Telecommunications
+  - TechnicalStorage
+  #IS14-change end
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]

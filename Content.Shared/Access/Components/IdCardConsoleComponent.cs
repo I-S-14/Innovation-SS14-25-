@@ -3,6 +3,9 @@
 using Content.Shared.Access.Systems;
 using Content.Shared.Containers.ItemSlots;
 using Content.Shared.Roles;
+//IS14-change start
+using Content.Shared.StatusIcon;
+//IS14-change end
 using Robust.Shared.GameStates;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
@@ -25,6 +28,12 @@ public sealed partial class IdCardConsoleComponent : Component
     [Serializable, NetSerializable]
     public sealed class WriteToTargetIdMessage : BoundUserInterfaceMessage
     {
+        //IS14-change start
+        public NetEntity? Target;
+        public Guid RequestId;
+        public List<ProtoId<AccessLevelPrototype>> ExpectedAccess = new();
+        public ProtoId<JobIconPrototype>? JobIcon;
+        //IS14-change end
         public readonly string FullName;
         public readonly string JobTitle;
         public readonly List<ProtoId<AccessLevelPrototype>> AccessList;
@@ -86,6 +95,14 @@ public sealed partial class IdCardConsoleComponent : Component
     [Serializable, NetSerializable]
     public sealed class IdCardConsoleBoundUserInterfaceState : BoundUserInterfaceState
     {
+        //IS14-change start
+        public NetEntity? Target;
+        public NetEntity? Privileged;
+        public Guid WriteRequestId;
+        public bool WriteAccepted;
+        public ProtoId<JobIconPrototype> TargetIdJobIcon = "JobIconUnknown";
+        public Dictionary<string, List<ProtoId<AccessLevelPrototype>>> Presets = new();
+        //IS14-change end
         public readonly string PrivilegedIdName;
         public readonly bool IsPrivilegedIdPresent;
         public readonly bool IsPrivilegedIdAuthorized;

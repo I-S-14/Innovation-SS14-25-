@@ -18,12 +18,19 @@
   supervisors: job-supervisors-centcom
   canBeAntag: false
   access:
+  #IS14-change start: specialised station permissions.
+  - JusticeRepresentative
+  #IS14-change end
   - Command
   - Brig
   - Maintenance
   - External
   - Security
   - Lawyer
+  #IS14-change start: specialized station access.
+  - EVA
+  - Court
+  #IS14-change end
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]

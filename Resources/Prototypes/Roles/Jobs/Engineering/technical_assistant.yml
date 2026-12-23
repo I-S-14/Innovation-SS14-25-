@@ -27,6 +27,11 @@
   - Maintenance
   - Engineering
   - External
+  #IS14-change start: specialized station access.
+  - EVA
+  - Telecommunications
+  - TechnicalStorage
+  #IS14-change end
   special: # Goobstation
   - !type:AddComponentSpecial
     components:
