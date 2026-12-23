@@ -32,6 +32,9 @@ public sealed partial class DropDown : ContainerButton
     private string? _selectedId;
     private bool _initialized;
 
+    /// <summary>Space below the button before the popup, configured by the XAML template.</summary>
+    public float PopupGap { get; set; }
+
     public event Action<string>? OnItemSelected;
 
     /// <summary>Shown when nothing is selected, or when there is nothing to select.</summary>
@@ -110,7 +113,7 @@ public sealed partial class DropDown : ContainerButton
 
         // Below the button, and never narrower than it: a list narrower than its own button
         // would clip the very names it exists to show.
-        var origin = GlobalPosition + new Vector2(0, Size.Y + 1);
+        var origin = GlobalPosition + new Vector2(0, Size.Y + PopupGap);
 
         PopupPanel.Measure(Window?.Size ?? Vector2Helpers.Infinity);
         var desired = PopupPanel.DesiredSize;

@@ -2,7 +2,8 @@
 <is14:DropDown
     xmlns="https://spacestation14.io"
     xmlns:is14="clr-namespace:Content.Client._IS14.Controls"
-    xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client">
+    xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+    PopupGap="1">
   <is14:DropDown.StyleBoxOverride>
     <gfx:StyleBoxFlat BorderThickness="1"
                       ContentMarginLeftOverride="6" ContentMarginRightOverride="6"
