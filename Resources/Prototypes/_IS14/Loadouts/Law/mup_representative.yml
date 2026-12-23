@@ -50,6 +50,10 @@
   - IS14MupRepresentativeBackpack
   - IS14MupRepresentativeSatchel
   - IS14MupRepresentativeDuffel
+  - IS14ShoulderBagLaw
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 
 - type: loadoutGroup
   id: IS14MupRepresentativeJumpsuit

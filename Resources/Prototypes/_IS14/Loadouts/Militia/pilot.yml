@@ -83,6 +83,10 @@
   - IS14PilotBackpack
   - IS14PilotSatchel
   - IS14PilotDuffel
+  - IS14ShoulderBagMilitia
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 
 - type: loadoutGroup
   id: IS14PilotBelt

@@ -63,6 +63,10 @@
   - IS14SeniorEngineerBackpack
   - IS14SeniorEngineerSatchel
   - IS14SeniorEngineerDuffel
+  - IS14ShoulderBagEngineering
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 
 - type: loadoutGroup
   id: IS14SeniorEngineerGloves

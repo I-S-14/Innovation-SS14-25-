@@ -972,6 +972,12 @@
   - NanotrasenRepresentativeSatchel
   - NanotrasenRepresentativeDuffel
   - NanotrasenRepresentativeMessenger
+  # IS14-change start
+  - IS14ShoulderBagCommand
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
+  # IS14-change end
 
 - type: loadoutGroup
   id: NanotrasenRepresentativeJumpsuit
@@ -1053,6 +1059,12 @@
   - BlueshieldOfficerSatchel
   - BlueshieldOfficerDuffel
   - BlueshieldOfficerMessenger
+  # IS14-change start
+  - IS14ShoulderBagMoko
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
+  # IS14-change end
 
 - type: loadoutGroup
   id: BlueshieldOfficerJumpsuit
@@ -1151,6 +1163,12 @@
   - NanotrasenTrainerSatchel
   - NanotrasenTrainerBackpack
   - NanotrasenTrainerDuffel
+  # IS14-change start
+  - IS14ShoulderBagCommand
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
+  # IS14-change end
 
 - type: loadoutGroup
   id: NanotrasenTrainerJumpsuit
@@ -1322,6 +1340,12 @@
   - ScientistBackpack
   - ScientistSatchel
   - ScientistDuffel
+  # IS14-change start
+  - IS14ShoulderBagScience
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
+  # IS14-change end
 
 - type: loadoutGroup
   id: RoboticistOuterClothing
@@ -1517,6 +1541,12 @@
   - BrigmedicSatchel
   - BrigmedicDuffel
   - BrigmedicMessenger
+  # IS14-change start
+  - IS14ShoulderBagMilitia
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
+  # IS14-change end
 
 - type: loadoutGroup
   id: BrigmedicEnvirohelm
@@ -1658,6 +1688,12 @@
    - VirologistBackpack
    - VirologistSatchel
    - VirologistDuffel
+   # IS14-change start
+   - IS14ShoulderBagMedical
+   - IS14ShoulderBagRed
+   - IS14ShoulderBagBlack
+   - IS14ShoulderBagBlackRed
+   # IS14-change end
 
 - type: loadoutGroup
   id: VirologistOuterClothing

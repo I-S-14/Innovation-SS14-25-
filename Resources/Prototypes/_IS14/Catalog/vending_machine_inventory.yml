@@ -17,6 +17,9 @@
 - type: vendingMachineInventory
   id: IS14ObshiyInventory
   startingInventory:
+     ClothingBackpackIS14ShoulderBagRed: 3
+     ClothingBackpackIS14ShoulderBagBlack: 3
+     ClothingBackpackIS14ShoulderBagBlackRed: 3
      ClothingBackpackMessenger: 2 # was ClothingBackpackMessengerMailman, removed upstream (mailfix TODO)
     # ClothingUniformMailCarrier: 2
     # ClothingUniformSkirtMailCarrier: 2

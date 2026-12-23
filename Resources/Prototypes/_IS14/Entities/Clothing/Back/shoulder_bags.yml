@@ -1,0 +1,170 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  parent: ClothingBackpackSatchel
+  id: ClothingBackpackIS14ShoulderBagEngineering
+  name: engineering shoulder bag
+  description: As its owner's experience grows, so does its layer of metal.
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Back/ShoulderBags/engineering.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Back/ShoulderBags/engineering.rsi
+  - type: Item
+    sprite: _IS14/Clothing/Back/ShoulderBags/engineering.rsi
+
+- type: entity
+  parent: ClothingBackpackSatchelCaptain
+  id: ClothingBackpackIS14ShoulderBagCaptain
+  name: captain's shoulder bag
+  description: Tailored to the latest fashion and the captain's demands.
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Back/ShoulderBags/captain.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Back/ShoulderBags/captain.rsi
+  - type: Item
+    sprite: _IS14/Clothing/Back/ShoulderBags/captain.rsi
+
+- type: entity
+  parent: [ClothingBackpackSatchel, BaseCommandContraband]
+  id: ClothingBackpackIS14ShoulderBagCommand
+  name: command shoulder bag
+  description: A collector edition for command staff who have misplaced their personal bag.
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Back/ShoulderBags/command.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Back/ShoulderBags/command.rsi
+  - type: Item
+    sprite: _IS14/Clothing/Back/ShoulderBags/command.rsi
+
+- type: entity
+  parent: ClothingBackpackSatchel
+  id: ClothingBackpackIS14ShoulderBagMedical
+  name: medical shoulder bag
+  description: Preserves ten percent of its contents when shaken vigorously.
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Back/ShoulderBags/medical.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Back/ShoulderBags/medical.rsi
+  - type: Item
+    sprite: _IS14/Clothing/Back/ShoulderBags/medical.rsi
+
+- type: entity
+  parent: ClothingBackpackSatchelSecurity
+  id: ClothingBackpackIS14ShoulderBagMilitia
+  name: militia shoulder bag
+  description: Suitable for arrests, self-defense, or catapulting a felinid officer.
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Back/ShoulderBags/militia.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Back/ShoulderBags/militia.rsi
+  - type: Item
+    sprite: _IS14/Clothing/Back/ShoulderBags/militia.rsi
+
+- type: entity
+  parent: ClothingBackpackSatchelBlueshield
+  id: ClothingBackpackIS14ShoulderBagMoko
+  name: MOKO shoulder bag
+  description: Unlimited potential, an astronomical price, and a threat to anyone outside MOKO who tries to claim it.
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Back/ShoulderBags/moko.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Back/ShoulderBags/moko.rsi
+  - type: Item
+    sprite: _IS14/Clothing/Back/ShoulderBags/moko.rsi
+
+- type: entity
+  parent: ClothingBackpackSatchel
+  id: ClothingBackpackIS14ShoulderBagScience
+  name: science shoulder bag
+  description: Everything is relative, says the embroidery inside. Compared to a pocket, this bag is spacious.
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Back/ShoulderBags/science.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Back/ShoulderBags/science.rsi
+  - type: Item
+    sprite: _IS14/Clothing/Back/ShoulderBags/science.rsi
+
+- type: entity
+  parent: ClothingBackpackSatchel
+  id: ClothingBackpackIS14ShoulderBagService
+  name: service shoulder bag
+  description: An elegant bag that doubles as a tray, lunchbox, or carrier for crew shorter than 150 centimeters.
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Back/ShoulderBags/service.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Back/ShoulderBags/service.rsi
+  - type: Item
+    sprite: _IS14/Clothing/Back/ShoulderBags/service.rsi
+
+- type: entity
+  parent: ClothingBackpackSatchel
+  id: ClothingBackpackIS14ShoulderBagCargo
+  name: cargo shoulder bag
+  description: Like a magician's hat, it can hold just about anything.
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Back/ShoulderBags/cargo.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Back/ShoulderBags/cargo.rsi
+  - type: Item
+    sprite: _IS14/Clothing/Back/ShoulderBags/cargo.rsi
+
+- type: entity
+  parent: ClothingBackpackSatchel
+  id: ClothingBackpackIS14ShoulderBagLaw
+  name: legal shoulder bag
+  description: Has never seen anything heavier than a pen. A whole pen. Belonging to the victim.
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Back/ShoulderBags/law.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Back/ShoulderBags/law.rsi
+  - type: Item
+    sprite: _IS14/Clothing/Back/ShoulderBags/law.rsi
+
+- type: entity
+  parent: ClothingBackpackSatchel
+  id: ClothingBackpackIS14ShoulderBagRed
+  name: red shoulder bag
+  description: A lifesaver when bleeding, and a way to skip laundry day.
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Back/ShoulderBags/red.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Back/ShoulderBags/red.rsi
+  - type: Item
+    sprite: _IS14/Clothing/Back/ShoulderBags/red.rsi
+
+- type: entity
+  parent: ClothingBackpackSatchel
+  id: ClothingBackpackIS14ShoulderBagBlack
+  name: elegant black shoulder bag
+  description: Elegantly warms in the sun, keeping its contents cozy.
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Back/ShoulderBags/black.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Back/ShoulderBags/black.rsi
+  - type: Item
+    sprite: _IS14/Clothing/Back/ShoulderBags/black.rsi
+
+- type: entity
+  parent: ClothingBackpackSatchel
+  id: ClothingBackpackIS14ShoulderBagBlackRed
+  name: black and red shoulder bag
+  description: A secret meeting of the Ascension union declared black and red the finest color combination.
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Back/ShoulderBags/black_red.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Back/ShoulderBags/black_red.rsi
+  - type: Item
+    sprite: _IS14/Clothing/Back/ShoulderBags/black_red.rsi

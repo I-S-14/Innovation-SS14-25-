@@ -37,6 +37,10 @@
   - IS14LrrChiefBackpack
   - IS14LrrChiefSatchel
   - IS14LrrChiefDuffel
+  - IS14ShoulderBagMilitia
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 
 - type: loadoutGroup
   id: IS14LrrChiefHead

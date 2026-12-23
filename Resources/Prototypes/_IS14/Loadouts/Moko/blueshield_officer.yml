@@ -150,6 +150,10 @@
   - IS14BlueshieldOfficerSatchel
   - IS14BlueshieldOfficerDuffel
   - IS14BlueshieldOfficerMessenger
+  - IS14ShoulderBagMoko
+  - IS14ShoulderBagRed
+  - IS14ShoulderBagBlack
+  - IS14ShoulderBagBlackRed
 
 - type: loadoutGroup
   id: IS14BlueshieldOfficerGloves
