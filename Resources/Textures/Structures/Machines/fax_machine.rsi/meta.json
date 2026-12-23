@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "license": "CC-BY-SA-3.0",
-  "copyright": "Taken from TauCetiClassic at commit https://github.com/TauCetiStation/TauCetiClassic/tree/23b5c47245804dd24507b75f250de5e87d34e294 and modified by AsnDen (github) | Legacy states: (CC-BY-SA-3.0) Taken from TauCetiClassic at commit https://github.com/TauCetiStation/TauCetiClassic/tree/23b5c47245804dd24507b75f250de5e87d34e294, inserting_squackroach by dootythefrooty",
+  "license": "All Rights Reserved",
+  "copyright": "Created by melvilla (discord) for Innovation Station 14 (icon, idle, inserting, printing, inserting_hamster, inserting_mouse, inserting_mothroach). Exception: inserting_mothroach_cecropia, inserting_mothroach_leopard, inserting_mothroach_lunar, inserting_mothroach_mustard and inserting_squackroach remain licensed under CC-BY-SA-3.0. Previous artwork and retained legacy states: Taken from TauCetiClassic at commit https://github.com/TauCetiStation/TauCetiClassic/tree/23b5c47245804dd24507b75f250de5e87d34e294 and modified by AsnDen (github) | Legacy states: (CC-BY-SA-3.0) Taken from TauCetiClassic at commit https://github.com/TauCetiStation/TauCetiClassic/tree/23b5c47245804dd24507b75f250de5e87d34e294, inserting_squackroach by dootythefrooty",
   "size": {
     "x": 32,
     "y": 32
@@ -14,10 +14,18 @@
       "name": "idle",
       "delays": [
         [
-          0.4,
-          0.4,
-          0.4,
-          0.4
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
         ]
       ]
     },
