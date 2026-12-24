@@ -48,7 +48,7 @@
   - type: Sprite
     layers:
     - state: std_mod
-    - sprite: Interface/Misc/job_icons.rsi
+    - sprite: _IS14/Interface/Misc/job_icons.rsi # IS14-edit
       state: HeadOfPersonnel
       scale: 1.2, 1.2
 

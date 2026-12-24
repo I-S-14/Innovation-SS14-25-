@@ -20,8 +20,8 @@
   parent: JobIcon
   id: JobIconBlueshield
   icon:
-    sprite: /Textures/_Goobstation/Interface/Misc/job_icons.rsi
-    state: blueshield
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
+    state: BlueshieldOfficer # IS14-edit
   jobName: job-name-bs
 
 - type: jobIcon
