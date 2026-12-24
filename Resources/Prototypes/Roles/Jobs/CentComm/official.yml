@@ -8,7 +8,7 @@
   playTimeTracker: JobCentralCommandOfficial
   setPreference: false
   startingGear: CentcomGear
-  icon: "JobIconNanotrasen"
+  icon: "JobIconIS14MokoInspector" # IS14-edit
   supervisors: job-supervisors-centcom # Goobstation
   skills: # CorvaxGoob-Skills
   - All

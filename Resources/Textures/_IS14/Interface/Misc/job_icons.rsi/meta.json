@@ -135,6 +135,33 @@
         },
         {
             "name": "InternalControlExecutor"
+        },
+        {
+            "name": "Yasari"
+        },
+        {
+            "name": "Magistrate"
+        },
+        {
+            "name": "ServiceAdministrator"
+        },
+        {
+            "name": "CrbAgent"
+        },
+        {
+            "name": "CBURN"
+        },
+        {
+            "name": "ERTLeader"
+        },
+        {
+            "name": "DeathSquad"
+        },
+        {
+            "name": "Vympel"
+        },
+        {
+            "name": "MailCarrier"
         }
     ]
 }
