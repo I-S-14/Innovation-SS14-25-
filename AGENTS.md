@@ -2,6 +2,10 @@
 
 This file provides guidance to Codex when working with code in this repository.
 
+## Communication
+
+Respond to the user in Russian unless they request another language.
+
 ## Project
 
 **Innovation Station** — actively developed fork of Goob Station (itself a fork of Space Station 14). A multiplayer game built on the RobustToolbox engine using C# with an Entity-Component-System (ECS) architecture. Official SS14 docs: https://docs.spacestation14.io/
@@ -30,14 +34,9 @@ dotnet run --project Content.Packaging client --no-wipe-release
 
 SDK: .NET 10.0.100 (pinned in `global.json`, with feature-band roll-forward). Use `runclient-Tools` / `runserver-Tools` variants for in-game developer tools.
 
-Upstream migration is in progress on `2026-29-10-upstream`; read `UPSTREAM_REPORT.md`
-before continuing. Wizards is the new regular upstream; retained Goob medicine,
-body/appearance, antagonists and IS14 features take priority during adaptation.
 Use published Wizards engine revisions; do not introduce local engine changes.
 Successful compilation alone does not establish runtime or prototype compatibility.
-Run `Tools/_IS14/upstream/run_compatibility_tests.ps1` from the repository root after
-a DebugOpt build for the explicit migration suite. Run integration-test processes
-sequentially when they share `bin/Content.IntegrationTests`: the engine test pool
+Run integration-test processes sequentially when they share `bin/Content.IntegrationTests`: the engine test pool
 uses shared `gravestone-*.txt` files. The YAML linter has a separate output directory
 and can run alongside an integration test. Do not rebuild output assemblies while
 their test/linter processes are using them.
@@ -102,6 +101,67 @@ Only modify upstream prototypes directly when inheritance cannot achieve the des
 
 Minimize the footprint in files outside `_IS14/`. Prefer adding new files over patching existing ones. If upstream logic must be extended, use partial classes, event subscriptions, or child prototypes before resorting to direct edits.
 
+### Working tree and change scope
+
+Check `git status` before starting work. Preserve existing changes unrelated to the task;
+do not revert them or include them in your commits.
+Do not run destructive commands such as `git reset --hard` or `git clean` without explicit user authorization.
+Keep changes focused on the requested task. Avoid unrelated refactoring, mass formatting, and dependency updates.
+Report unrelated problems separately; fix them as part of the task only when necessary to complete it.
+
+### Server authority and network prediction
+
+Treat the server as the source of truth for gameplay actions.
+Validate permissions, interaction range, entity state, and other action requirements on the server.
+Never rely on client UI restrictions or client-supplied data alone to authorize an action.
+When changing shared state, check whether `Dirty` calls, network serialization, and prediction support are required.
+Ensure prediction replay does not duplicate effects, sounds, or other side effects.
+
+### UI layout and styling
+
+Define UI layout and styling in XAML whenever possible. XAML is easier to edit and supports built-in hot reload.
+Keep sizes, colors, margins, spacing, alignment, and other presentation properties in XAML,
+using XAML styles and resources where appropriate.
+Keep Bound User Interfaces (BUIs) and control C# code focused on populating the UI with data,
+handling events, and implementing behavior. Set layout or styling in C# only when runtime behavior requires it
+and XAML cannot reasonably express it.
+
+### Localization and UI lifetime
+
+Put new player-facing text in Fluent localization files and reference localization keys from code and XAML.
+Check that longer Russian labels fit the UI without clipping or hiding controls.
+Clean up event subscriptions and temporary resources when their owning UI or control is disposed.
+Check repeated opening and closing, data updates, and deletion of the associated entity.
+
+### Validation and test quality
+
+Choose validation appropriate to the change: check gameplay behavior in game, UI appearance and interaction,
+and prototype loading and validation when those areas are affected.
+State exactly what was tested and what could not be verified; do not present compilation as runtime validation.
+Commit tests that provide lasting regression coverage or verify meaningful behavior.
+Do not commit disposable tests used only as scaffolding during test-driven development,
+or tests that merely mirror the implementation without checking a useful outcome.
+Keep useful regression tests even when they were originally written during test-driven development.
+Tests must be deterministic and isolated: control random seeds, time, and shared state where relevant;
+avoid dependence on execution order, arbitrary sleeps, or external services.
+Do not introduce intermittently failing tests. Investigate and fix nondeterminism rather than masking it
+with retries, weaker assertions, or repeated runs until a test happens to pass.
+
+### Preserving functionality
+
+Do not remove or disable components, systems, prototypes, features, or tests merely to make the build pass.
+Preserve intended behavior when adapting upstream code.
+If preserving behavior requires a separate design decision, explain the incompatibility and available options
+instead of silently reducing functionality.
+
+### Commit contents and temporary assets
+
+Commit only files directly required by the project.
+Do not commit temporary source assets, scripts, or intermediate files used to generate presentation materials,
+such as GIFs for pull requests. Keep these working files outside the repository.
+When RSI assets are assembled from PNG images supplied with a prompt, remove the original input PNGs
+from the solution and repository once the RSI is complete; retain the PNG files required inside the RSI itself.
+
 ## Namespaces
 
 Use **file-scoped namespaces** (`namespace Foo.Bar;`).
@@ -129,6 +189,16 @@ Prefer `var` throughout. Expression-bodied members for properties and accessors.
 
 ## Pull Requests
 
+Write PR descriptions in plain language so players and changelog authors can understand the changes
+without reading code, downloading a local build, or testing the feature themselves.
+Explain what was added or changed, how it works from the player's perspective, how to use it,
+and any relevant limitations or balance implications. For fixes, explain the before and after behavior.
+For gameplay-visible changes, include informative GIFs or screenshots showing the actual result;
+use GIFs when motion or an interaction sequence is needed to explain the mechanic.
+Caption the media so readers can tell which changes it demonstrates. Media should support a complete
+written explanation, not replace it. If media cannot be captured, state that limitation explicitly.
+Attach presentation media to the PR without committing temporary generation files to the repository.
+
 PR template (`.github/PULL_REQUEST_TEMPLATE.md`) requires:
 - Description, balance/reasoning, technical details, media (if gameplay-visible)
 - A changelog block using the `:cl:` marker — required for player-facing changes:
@@ -143,7 +213,13 @@ PR template (`.github/PULL_REQUEST_TEMPLATE.md`) requires:
 
 Breaking changes (renamed namespaces, changed public APIs, renamed prototypes) must be listed explicitly with migration instructions.
 
-Open PRs against `master` in this repository. Push changes to a feature branch, then target `master` in the PR.
+Do not push commits unless the user explicitly requests a push in their prompt.
+Creating local commits does not authorize pushing them, even when the branch already has an open PR.
+PR CI/CD runs an extensive test suite, so avoid triggering it repeatedly by pushing individual commits.
+When a push is explicitly requested, batch the completed changes into that push where possible.
+
+Open PRs against `master` in this repository. When pushing is explicitly authorized,
+push changes to a feature branch, then target `master` in the PR.
 The `close-master-pr.yml` workflow checks the source branch (`github.head_ref`), not the PR target:
 it closes PRs originating from `master`, `main`, or `develop`.
 
