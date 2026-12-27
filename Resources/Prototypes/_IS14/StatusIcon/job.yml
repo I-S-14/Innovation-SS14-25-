@@ -117,3 +117,35 @@
     sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi
     state: NanotrasenRepresentative
   jobName: job-name-mup-representative
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconIS14MokoInspector
+  icon:
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi
+    state: CentralCommandRepOfficial
+  jobName: job-name-centcomoff
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconIS14MokoDirector
+  icon:
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi
+    state: CentralCommandCommanderOfficial
+  jobName: job-name-navy-captain
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconIS14MokoResponseOfficer
+  icon:
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi
+    state: CentralCommandOfficerOfficial
+  jobName: job-name-special-operations-officer
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconIS14CrbAgent
+  icon:
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi
+    state: CrbAgent
+  jobName: job-name-navy-officer-undercover

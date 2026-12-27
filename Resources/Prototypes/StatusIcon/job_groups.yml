@@ -7,7 +7,7 @@
   id: CommandIconGroup
   groupName: job-icon-group-command
   sprite:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
     state: Captain
   icons:
   - JobIconCaptain
@@ -22,7 +22,7 @@
   id: CargoIconGroup
   groupName: job-icon-group-cargo
   sprite:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
     state: CargoTechnician
   icons:
   - JobIconQuarterMaster
@@ -33,7 +33,7 @@
   id: EngineeringIconGroup
   groupName: job-icon-group-engineering
   sprite:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
     state: StationEngineer
   icons:
   - JobIconChiefEngineer
@@ -45,7 +45,7 @@
   id: MedicalIconGroup
   groupName: job-icon-group-medical
   sprite:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
     state: MedicalDoctor
   icons:
   - JobIconChiefMedicalOfficer
@@ -61,7 +61,7 @@
   id: ScienceIconGroup
   groupName: job-icon-group-science
   sprite:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
     state: Scientist
   icons:
   - JobIconResearchDirector
@@ -73,7 +73,7 @@
   id: SecurityIconGroup
   groupName: job-icon-group-security
   sprite:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
     state: SecurityOfficer
   icons:
   - JobIconHeadOfSecurity
@@ -87,7 +87,7 @@
   id: ServiceIconGroup
   groupName: job-icon-group-service
   sprite:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
     state: ServiceWorker
   icons:
   - JobIconHeadOfPersonnel

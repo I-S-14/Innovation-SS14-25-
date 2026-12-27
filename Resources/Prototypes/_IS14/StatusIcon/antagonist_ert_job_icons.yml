@@ -52,13 +52,13 @@
   parent: JobIcon
   id: JobIconCBURN
   icon:
-    sprite: *id001
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi
     state: CBURN
   jobName: job-name-cburn
 - type: jobIcon
   parent: JobIcon
   id: JobIconDeathSquad
   icon:
-    sprite: *id001
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi
     state: DeathSquad
   jobName: job-name-deathsquad

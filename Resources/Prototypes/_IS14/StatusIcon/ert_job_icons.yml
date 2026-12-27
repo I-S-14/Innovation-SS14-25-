@@ -4,14 +4,14 @@
   parent: JobIcon
   id: JobIconERTLeader
   icon:
-    sprite: &id001 /Textures/_IS14/Interface/JobIcons/ert.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi
     state: ERTLeader
   jobName: job-name-ertleader
 - type: jobIcon
   parent: JobIcon
   id: JobIconERTChaplain
   icon:
-    sprite: *id001
+    sprite: &id001 /Textures/_IS14/Interface/JobIcons/ert.rsi
     state: ERTChaplain
   jobName: job-name-ertchaplain
 - type: jobIcon

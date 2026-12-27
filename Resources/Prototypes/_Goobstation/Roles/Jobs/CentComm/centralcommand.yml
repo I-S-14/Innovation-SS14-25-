@@ -49,7 +49,7 @@
   playTimeTracker: JobNavyCaptain
   setPreference: false
   startingGear: NavyCaptainGear
-  icon: "JobIconNanotrasen"
+  icon: "JobIconIS14MokoDirector" # IS14-edit
   supervisors: job-supervisors-null
   canBeAntag: false
   skills: # CorvaxGoob-Skills
@@ -92,7 +92,7 @@
   playTimeTracker: JobNavyOfficerUndercover
   setPreference: false
   startingGear: NavyOfficerUndercoverGear
-  icon: "JobIconNanotrasen"
+  icon: "JobIconIS14CrbAgent" # IS14-edit
   supervisors: job-supervisors-commander
   canBeAntag: false
   skills: # CorvaxGoob-Skills
@@ -136,7 +136,7 @@
   playTimeTracker: JobSpecialOperationsOfficer
   setPreference: false
   startingGear: SpecialOperationsOfficerGear
-  icon: "JobIconNanotrasen"
+  icon: "JobIconIS14MokoResponseOfficer" # IS14-edit
   supervisors: job-supervisors-commander
   canBeAntag: false
   skills: # CorvaxGoob-Skills
