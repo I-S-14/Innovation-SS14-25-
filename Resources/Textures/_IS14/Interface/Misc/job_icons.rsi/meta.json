@@ -162,6 +162,36 @@
         },
         {
             "name": "MailCarrier"
+        },
+        {
+            "name": "Bartender"
+        },
+        {
+            "name": "Librarian"
+        },
+        {
+            "name": "Botanist"
+        },
+        {
+            "name": "Clown"
+        },
+        {
+            "name": "Reporter"
+        },
+        {
+            "name": "Mime"
+        },
+        {
+            "name": "Musician"
+        },
+        {
+            "name": "Chef"
+        },
+        {
+            "name": "Passenger"
+        },
+        {
+            "name": "Janitor"
         }
     ]
 }

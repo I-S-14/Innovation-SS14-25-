@@ -112,7 +112,7 @@
   parent: JobIcon
   id: JobIconPassenger
   icon:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
     state: Passenger
   jobName: job-name-passenger
 
@@ -328,7 +328,7 @@
   parent: JobIcon
   id: JobIconBartender
   icon:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
     state: Bartender
   jobName: job-name-bartender
 
@@ -336,7 +336,7 @@
   parent: JobIcon
   id: JobIconBotanist
   icon:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
     state: Botanist
   jobName: job-name-botanist
 
@@ -360,7 +360,7 @@
   parent: JobIcon
   id: JobIconChef
   icon:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
     state: Chef
   jobName: job-name-chef
 
@@ -368,7 +368,7 @@
   parent: JobIcon
   id: JobIconJanitor
   icon:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
     state: Janitor
   jobName: job-name-janitor
 
@@ -384,7 +384,7 @@
   parent: JobIcon
   id: JobIconLibrarian
   icon:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
     state: Librarian
   jobName: job-name-librarian
 
@@ -392,7 +392,7 @@
   parent: JobIcon
   id: JobIconReporter
   icon:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
     state: Reporter
   jobName: job-name-reporter
 
@@ -424,7 +424,7 @@
   parent: JobIcon
   id: JobIconClown
   icon:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
     state: Clown
   jobName: job-name-clown
 
@@ -432,7 +432,7 @@
   parent: JobIcon
   id: JobIconMime
   icon:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
     state: Mime
   jobName: job-name-mime
 
@@ -440,7 +440,7 @@
   parent: JobIcon
   id: JobIconMusician
   icon:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
     state: Musician
   jobName: job-name-musician
 
