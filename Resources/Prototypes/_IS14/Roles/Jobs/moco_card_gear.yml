@@ -1,0 +1,17 @@
+- type: startingGear
+  parent: NavyCaptainGear
+  id: IS14NavyCaptainGear
+  equipment:
+    id: IS14_PdaMocoDirector
+
+- type: startingGear
+  parent: SpecialOperationsOfficerGear
+  id: IS14SpecialOperationsOfficerGear
+  equipment:
+    id: IS14_PdaResponseOfficer
+
+- type: startingGear
+  parent: BlueshieldOfficerGear
+  id: IS14BlueshieldOfficerGear
+  equipment:
+    id: IS14_PdaStateProtectionOfficer

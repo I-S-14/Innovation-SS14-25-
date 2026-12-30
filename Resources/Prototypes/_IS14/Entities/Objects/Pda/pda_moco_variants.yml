@@ -1,0 +1,20 @@
+- type: entity
+  parent: IS14_PdaOfficerMOCO
+  id: IS14_PdaMocoDirector
+  components:
+  - type: Pda
+    id: IS14_IdCardMocoDirector
+
+- type: entity
+  parent: IS14_PdaOfficerMOCO
+  id: IS14_PdaStateProtectionOfficer
+  components:
+  - type: Pda
+    id: IS14_IdCardStateProtectionOfficer
+
+- type: entity
+  parent: IS14_PdaOfficerMOCO
+  id: IS14_PdaResponseOfficer
+  components:
+  - type: Pda
+    id: IS14_IdCardResponseOfficer
