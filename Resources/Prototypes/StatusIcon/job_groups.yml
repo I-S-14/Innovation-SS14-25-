@@ -108,7 +108,7 @@
   id: TheatreIconGroup # Not exactly service workers, but not civilians either
   groupName: job-icon-group-theatre
   sprite:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
     state: Clown
   icons:
   - JobIconClown
@@ -119,7 +119,7 @@
   id: CivilianIconGroup
   groupName: job-icon-group-civilian
   sprite:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+    sprite: /Textures/_IS14/Interface/Misc/job_icons.rsi # IS14-edit
     state: Passenger
   icons:
   - JobIconPassenger
