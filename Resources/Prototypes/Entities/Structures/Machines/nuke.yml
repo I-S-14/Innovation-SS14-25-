@@ -8,7 +8,12 @@
   components:
   - type: Transform
     anchored: true
+  #IS14-change start
+  - type: SpriteFade
+    alwaysFade: true
   - type: Sprite
+    drawdepth: Overdoors
+    #IS14-change end
     sprite: Objects/Devices/nuke.rsi
     noRot: true
     layers:
@@ -16,7 +21,9 @@
       map: ["enum.NukeVisualLayers.Base"]
     - state: nuclearbomb_deployed_unlit
       map: ["enum.NukeVisualLayers.Unlit"]
-#      shader: unshaded # IS14 Edit
+      #IS14-change start
+      shader: unshaded # IS14 Edit
+      #IS14-change end
       visible: false
     - state: nuclearbomb_gay
       map: ["pride"]
@@ -138,7 +145,12 @@
   - type: Transform
     anchored: false
   - type: NukeLabel
+  #IS14-change start
+  - type: SpriteFade
+    alwaysFade: true
   - type: Sprite
+    drawdepth: Overdoors
+    #IS14-change end
     sprite: Objects/Devices/nuke.rsi
     layers:
     - state: nuclearbomb_base
