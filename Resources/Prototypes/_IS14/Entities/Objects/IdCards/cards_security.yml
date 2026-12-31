@@ -106,9 +106,9 @@
     appearanceDataInit:
      enum.IdCardVisualLayers.Base:
        !type:String
-       warden
+       head_of_security
   - type: Sprite
-    sprite: /Textures/_IS14/Objects/Devices/id_cards/security.rsi
+    sprite: /Textures/_IS14/Objects/Devices/id_cards/command.rsi
 
 - type: entity
   parent: IS14_IdCardBase
@@ -148,7 +148,7 @@
     appearanceDataInit:
      enum.IdCardVisualLayers.Base:
        !type:String
-       security_officer
+       brigmedic
   - type: Sprite
     sprite: /Textures/_IS14/Objects/Devices/id_cards/security.rsi
 
@@ -176,7 +176,7 @@
     appearanceDataInit:
      enum.IdCardVisualLayers.Base:
        !type:String
-       security_officer
+       pilot
   - type: Sprite
     sprite: /Textures/_IS14/Objects/Devices/id_cards/security.rsi
 
@@ -190,9 +190,9 @@
     appearanceDataInit:
      enum.IdCardVisualLayers.Base:
        !type:String
-       senior_officer
+       justice_officer
   - type: Sprite
-    sprite: /Textures/_IS14/Objects/Devices/id_cards/security.rsi
+    sprite: /Textures/_IS14/Objects/Devices/id_cards/justice.rsi
 
 - type: entity
   parent: IS14_IdCardBase

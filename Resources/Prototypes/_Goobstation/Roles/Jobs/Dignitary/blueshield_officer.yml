@@ -36,7 +36,9 @@
   # - BlueshieldOfficer SOP Hidden by CorvaxGoob
   - Command
   # - Succession Hidden by CorvaxGoob
-  startingGear: BlueshieldOfficerGear
+  #IS14-change start
+  startingGear: IS14BlueshieldOfficerGear
+  #IS14-change end
   icon: "JobIconBlueshield"
   joinNotifyCrew: true
   supervisors: job-supervisors-ntr-centcom

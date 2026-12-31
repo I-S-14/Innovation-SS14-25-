@@ -27,6 +27,9 @@
     },
     {
       "name": "internal_control_executor"
+    },
+    {
+      "name": "pilot"
     }
   ]
 }

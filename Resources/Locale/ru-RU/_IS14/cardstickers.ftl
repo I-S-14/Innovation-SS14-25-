@@ -12,46 +12,47 @@ card-sticker-galaxy = Цдар-Дао
 card-sticker-emag = ЕМАГ
 
 ent-IS_CardStickerGalaxy = наклейка Цдар-Дао
-    .desc = Одноразовый стикер для айди-карт. Сделайте свои доступы модными!
-ent-IS_CardStickerMementoUltionis = наклейка "Легитимисты"
-    .desc = { ent-IS_CardStickerGalaxy.desc }
-ent-IS_CardStickerSkull = наклейка "Вольные люди"
-    .desc = { ent-IS_CardStickerGalaxy.desc }
-ent-IS_CardStickerSyndicate = наклейка "CyberSun"
-    .desc = { ent-IS_CardStickerGalaxy.desc }
-ent-IS_CardStickerUSSP = наклейка СССП
-    .desc = { ent-IS_CardStickerGalaxy.desc }
+    .desc = Изображает сингулярность, освобожденную бравыми советскими инженерами.
+ent-IS_CardStickerMementoUltionis = наклейка «Легитимисты»
+    .desc = Придаёт поддельным айди большей аутентичности.
+ent-IS_CardStickerSkull = наклейка «Вольные люди»
+    .desc = напоминает смотрящим о правилах безопасности.
+ent-IS_CardStickerSyndicate = наклейка «Cybersun»
+    .desc = С - социализм, союз и многие другие аналогии, связанные с этой буквой.
+ent-IS_CardStickerUSSP = наклейка «СССП»
+    .desc = Предлогает смотрящему найти третью “С”.
 ent-IS_CardStickerOrange = наклейка с апельсином
-    .desc = { ent-IS_CardStickerGalaxy.desc }
+    .desc = Одноразовый стикер для айди-карт. Сделайте свои доступы модными!
 ent-IS_CardStickerHolo = голо-наклейка СССП
-    .desc = { ent-IS_CardStickerGalaxy.desc }
+    .desc = Одноразовый стикер для айди-карт. Сделайте свои доступы модными!
 ent-IS_CardStickerMashunist = наклейка "Машьюнисты"
-    .desc = { ent-IS_CardStickerGalaxy.desc }
+    .desc = Одноразовый стикер для айди-карт. Сделайте свои доступы модными!
 ent-IS_CardStickerMelon = наклейка с арбузом
-    .desc = { ent-IS_CardStickerGalaxy.desc }
+    .desc = Одноразовый стикер для айди-карт. Сделайте свои доступы модными!
 ent-IS_CardStickerMIA = наклейка "Militarum intergalactic aggregator"
-    .desc = { ent-IS_CardStickerGalaxy.desc }
+    .desc = Одноразовый стикер для айди-карт. Сделайте свои доступы модными!
 ent-IS_CardStickerPlasma = наклейка "СовПлазма"
-    .desc = { ent-IS_CardStickerGalaxy.desc }
+    .desc = Одноразовый стикер для айди-карт. Сделайте свои доступы модными!
 ent-IS_CardStickerEmag = наклейка "ЕМАГ"
-    .desc = { ent-IS_CardStickerGalaxy.desc }
+    .desc = Одноразовый стикер для айди-карт. Сделайте свои доступы модными!
 
 card-sticker-red-star = Пульс революции
 ent-IS_CardStickerRedStar = наклейка «Пульс революции»
     .desc = Красная звезда мерцает в такт светлому будущему. Одноразовая наклейка для айди-карты.
 
-card-sticker-white-rabbit = Белый кролик
-ent-IS_CardStickerWhiteRabbit = наклейка «Белый кролик»
-    .desc = Белый ушастый спутник на голубом фоне. За ним можно следовать, но доступы придётся получать самостоятельно.
+card-sticker-white-rabbit = Бронежилет
+ent-IS_CardStickerWhiteRabbit = наклейка «Бронежилет»
+    .desc = Выдается за выслугу лет работникам МВД или за деньги людям, сочувствующим сотрудникам МВД.
 
-card-sticker-black-creeper = Тихий подрывник
-ent-IS_CardStickerBlackCreeper = наклейка «Тихий подрывник»
-    .desc = Тёмная пиксельная мордочка смотрит с айди-карты с подозрительным спокойствием. Если зашипит — отойдите.
+card-sticker-black-creeper = Черная звезда
+ent-IS_CardStickerBlackCreeper = наклейка «Черная звезда»
+    .desc = Из-за обильного использования наклейки “АнимированнаЯ”, фотоэлементы стерлись и теперь на
+        наклейке есть только нищенская чёрная звезда.
 
-card-sticker-red-creeper = Красная тревога
-ent-IS_CardStickerRedCreeper = наклейка «Красная тревога»
-    .desc = Знакомая пиксельная мордочка в тревожных красных тонах. Взрывной характер, безопасный клей.
+card-sticker-red-creeper = Красно-черная
+ent-IS_CardStickerRedCreeper = наклейка «Красно-черная»
+    .desc = Даже то, что красный с черным хорошо сочетаются, на спасает от нищенства затёртую черную звезду.
 
 card-sticker-green-cross = Зелёный крест
 ent-IS_CardStickerGreenCross = наклейка «Зелёный крест»
-    .desc = Белый крест на зелёном фоне напоминает, где искать помощь. Медицинского образования владельцу не добавляет.
+    .desc = Собран из нарезаных фантиков из под мятных конфет. Медицинского образования владельцу не добавляет.

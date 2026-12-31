@@ -9,6 +9,9 @@
   "states": [
     {
       "name": "moco_officer"
+    },
+    {
+      "name": "state_protection_officer"
     }
   ]
 }

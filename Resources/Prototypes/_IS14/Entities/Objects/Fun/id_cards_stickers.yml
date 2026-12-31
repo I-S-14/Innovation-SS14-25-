@@ -249,3 +249,88 @@
   icon:
     sprite: _IS14/Objects/Fun/id_stickers.rsi
     state: emag
+
+- type: entity
+  parent: IS_CardStickerGalaxy
+  id: IS_CardStickerRedStar
+  name: animated card sticker
+  components:
+  - type: Sprite
+    state: red_star
+  - type: CardSticker
+    cardStickerProto: IS_CardStickerRedStar
+
+- type: cardSticker
+  id: IS_CardStickerRedStar
+  name: card-sticker-red-star
+  icon:
+    sprite: _IS14/Objects/Fun/id_stickers.rsi
+    state: red_star
+
+- type: entity
+  parent: IS_CardStickerGalaxy
+  id: IS_CardStickerWhiteRabbit
+  name: body armor card sticker
+  components:
+  - type: Sprite
+    state: white_rabbit
+  - type: CardSticker
+    cardStickerProto: IS_CardStickerWhiteRabbit
+
+- type: cardSticker
+  id: IS_CardStickerWhiteRabbit
+  name: card-sticker-white-rabbit
+  icon:
+    sprite: _IS14/Objects/Fun/id_stickers.rsi
+    state: white_rabbit
+
+- type: entity
+  parent: IS_CardStickerGalaxy
+  id: IS_CardStickerBlackCreeper
+  name: black star card sticker
+  components:
+  - type: Sprite
+    state: black_creeper
+  - type: CardSticker
+    cardStickerProto: IS_CardStickerBlackCreeper
+
+- type: cardSticker
+  id: IS_CardStickerBlackCreeper
+  name: card-sticker-black-creeper
+  icon:
+    sprite: _IS14/Objects/Fun/id_stickers.rsi
+    state: black_creeper
+
+- type: entity
+  parent: IS_CardStickerGalaxy
+  id: IS_CardStickerRedCreeper
+  name: red and black card sticker
+  components:
+  - type: Sprite
+    state: red_creeper
+  - type: CardSticker
+    cardStickerProto: IS_CardStickerRedCreeper
+
+- type: cardSticker
+  id: IS_CardStickerRedCreeper
+  name: card-sticker-red-creeper
+  icon:
+    sprite: _IS14/Objects/Fun/id_stickers.rsi
+    state: red_creeper
+
+- type: entity
+  parent: IS_CardStickerGalaxy
+  id: IS_CardStickerGreenCross
+  name: little plus card sticker
+  components:
+  - type: Sprite
+    state: green_cross
+  - type: CardSticker
+    cardStickerProto: IS_CardStickerGreenCross
+
+- type: cardSticker
+  id: IS_CardStickerGreenCross
+  name: card-sticker-green-cross
+  icon:
+    sprite: _IS14/Objects/Fun/id_stickers.rsi
+    state: green_cross
