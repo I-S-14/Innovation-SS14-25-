@@ -12,6 +12,12 @@
     },
     {
       "name": "state_protection_officer"
+    },
+    {
+      "name": "moco_director"
+    },
+    {
+      "name": "response_officer"
     }
   ]
 }
