@@ -1,0 +1,69 @@
+- type: entity
+  parent: IS14_IdCardOfficerMOCO
+  id: IS14_IdCardMocoDirector
+  components:
+  - type: Appearance
+    appearanceDataInit:
+      enum.IdCardVisualLayers.Base: !type:String moco_director
+  - type: Sprite
+    sprite: _IS14/Objects/Devices/id_cards/moco.rsi
+
+- type: entity
+  parent: IS14_IdCardOfficerMOCO
+  id: IS14_IdCardStateProtectionOfficer
+  components:
+  - type: Appearance
+    appearanceDataInit:
+      enum.IdCardVisualLayers.Base: !type:String state_protection_officer
+  - type: Sprite
+    sprite: _IS14/Objects/Devices/id_cards/moco.rsi
+
+- type: entity
+  parent: IS14_IdCardOfficerMOCO
+  id: IS14_IdCardResponseOfficer
+  components:
+  - type: Appearance
+    appearanceDataInit:
+      enum.IdCardVisualLayers.Base: !type:String response_officer
+  - type: Sprite
+    sprite: _IS14/Objects/Devices/id_cards/moco.rsi
+
+- type: entity
+  parent: IS14_IdCardBase
+  id: IS14_IdCardAgitator
+  components:
+  - type: Appearance
+    appearanceDataInit:
+      enum.IdCardVisualLayers.Base: !type:String agitator
+  - type: Sprite
+    sprite: _IS14/Objects/Devices/id_cards/service.rsi
+
+- type: entity
+  parent: IS14_IdCardIntelOfficer
+  id: IS14_IdCardCBURN
+  components:
+  - type: Appearance
+    appearanceDataInit:
+      enum.IdCardVisualLayers.Base: !type:String cburn
+  - type: Sprite
+    sprite: _IS14/Objects/Devices/id_cards/crb.rsi
+
+- type: entity
+  parent: IS14_IdCardIntelOfficer
+  id: IS14_IdCardERT
+  components:
+  - type: Appearance
+    appearanceDataInit:
+      enum.IdCardVisualLayers.Base: !type:String ert
+  - type: Sprite
+    sprite: _IS14/Objects/Devices/id_cards/crb.rsi
+
+- type: entity
+  parent: IS14_IdCardIntelOfficer
+  id: IS14_IdCardAlpha
+  components:
+  - type: Appearance
+    appearanceDataInit:
+      enum.IdCardVisualLayers.Base: !type:String alpha
+  - type: Sprite
+    sprite: _IS14/Objects/Devices/id_cards/crb.rsi

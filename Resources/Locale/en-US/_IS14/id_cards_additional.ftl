@@ -1,0 +1,14 @@
+ent-IS14_IdCardMocoDirector = MOCO headquarters director ID card
+    .desc = Identification for the director of MOCO headquarters.
+ent-IS14_IdCardStateProtectionOfficer = state protection officer ID card
+    .desc = Identification for an officer of the state protection service.
+ent-IS14_IdCardResponseOfficer = response headquarters officer ID card
+    .desc = Identification for an officer of the ministry of defense response headquarters.
+ent-IS14_IdCardAgitator = agitator ID card
+    .desc = Identification for an agitator.
+ent-IS14_IdCardCBURN = CBURN ID card
+    .desc = Identification for a CBURN agent.
+ent-IS14_IdCardERT = special response unit ID card
+    .desc = Identification for a special response unit officer.
+ent-IS14_IdCardAlpha = Alpha directorate ID card
+    .desc = Identification for an Alpha directorate officer.

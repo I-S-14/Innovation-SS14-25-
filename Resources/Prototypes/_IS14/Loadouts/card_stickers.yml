@@ -16,6 +16,11 @@
   - IS_CardStickerMIA
   - IS_CardStickerPlasma
   - IS_CardStickerEmag
+  - IS_CardStickerRedStar
+  - IS_CardStickerWhiteRabbit
+  - IS_CardStickerBlackCreeper
+  - IS_CardStickerRedCreeper
+  - IS_CardStickerGreenCross
 
 - type: loadout
   id: IS_CardStickerGalaxy
@@ -76,3 +81,28 @@
   id: IS_CardStickerEmag
   dummyEntity: IS_CardStickerEmag
   cardSticker: IS_CardStickerEmag
+
+- type: loadout
+  id: IS_CardStickerRedStar
+  dummyEntity: IS_CardStickerRedStar
+  cardSticker: IS_CardStickerRedStar
+
+- type: loadout
+  id: IS_CardStickerWhiteRabbit
+  dummyEntity: IS_CardStickerWhiteRabbit
+  cardSticker: IS_CardStickerWhiteRabbit
+
+- type: loadout
+  id: IS_CardStickerBlackCreeper
+  dummyEntity: IS_CardStickerBlackCreeper
+  cardSticker: IS_CardStickerBlackCreeper
+
+- type: loadout
+  id: IS_CardStickerRedCreeper
+  dummyEntity: IS_CardStickerRedCreeper
+  cardSticker: IS_CardStickerRedCreeper
+
+- type: loadout
+  id: IS_CardStickerGreenCross
+  dummyEntity: IS_CardStickerGreenCross
+  cardSticker: IS_CardStickerGreenCross

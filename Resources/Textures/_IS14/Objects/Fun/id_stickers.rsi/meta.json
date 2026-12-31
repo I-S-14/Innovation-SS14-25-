@@ -1,4 +1,4 @@
-﻿{
+{
   "version": 2,
   "license": "All Rights Reserved",
   "copyright": "made for innovation station by melvilla (discord)",
@@ -40,27 +40,54 @@
     {
       "name": "holo",
       "delays": [
-                        [
-                            3.0,
-                            0.2,
-                            0.2,
-                            0.2
-                        ]
-                    ]
+        [
+          3.0,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ]
+      ]
     },
     {
       "name": "emag",
       "delays": [
-                        [
-                            0.3,
-                            0.3,
-                            0.3,
-                            0.3,
-                            0.3,
-                            0.3,
-                            0.3
-                        ]
-                    ]
+        [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ]
+      ]
+    },
+    {
+      "name": "red_star",
+      "delays": [
+        [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ]
+      ]
+    },
+    {
+      "name": "white_rabbit"
+    },
+    {
+      "name": "black_creeper"
+    },
+    {
+      "name": "red_creeper"
+    },
+    {
+      "name": "green_cross"
     }
   ]
 }

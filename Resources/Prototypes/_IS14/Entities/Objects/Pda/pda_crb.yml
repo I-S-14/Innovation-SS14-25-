@@ -1,0 +1,13 @@
+- type: entity
+  parent: IS14_PdaIntelOfficer
+  id: IS14_PdaCBURN
+  components:
+  - type: Pda
+    id: IS14_IdCardCBURN
+
+- type: entity
+  parent: IS14_PdaIntelOfficer
+  id: IS14_PdaAlpha
+  components:
+  - type: Pda
+    id: IS14_IdCardAlpha

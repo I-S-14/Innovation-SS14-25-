@@ -9,6 +9,15 @@
   "states": [
     {
       "name": "moco_officer"
+    },
+    {
+      "name": "state_protection_officer"
+    },
+    {
+      "name": "moco_director"
+    },
+    {
+      "name": "response_officer"
     }
   ]
 }
