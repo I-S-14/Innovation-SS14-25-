@@ -1,6 +1,6 @@
 - type: entity
   parent: [ RadioHandheld, BaseSecurityContraband ]
-  id: RadioHandheldIS14Militia
+  id: IS14RadioHandheldMilitia
   components:
   - type: RadioMicrophone
     broadcastChannel: Security

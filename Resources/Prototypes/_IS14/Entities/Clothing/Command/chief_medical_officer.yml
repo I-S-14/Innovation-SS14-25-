@@ -2,7 +2,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14CmoBeret
+  id: IS14ClothingHeadCmoBeret
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Command/ChiefMedicalOfficer/cmo_beret.rsi
@@ -11,7 +11,7 @@
 
 - type: entity
   parent: ClothingNeckBase
-  id: ClothingNeckIS14CmoCloak
+  id: IS14ClothingNeckCmoCloak
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Neck/Command/ChiefMedicalOfficer/cmo_cloak.rsi
@@ -22,7 +22,7 @@
 
 - type: entity
   parent: ClothingNeckBase
-  id: ClothingNeckIS14CmoFormalCloak
+  id: IS14ClothingNeckCmoFormalCloak
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Neck/Command/ChiefMedicalOfficer/cmo_formal_cloak.rsi
@@ -30,8 +30,8 @@
     sprite: _IS14/Clothing/Neck/Command/ChiefMedicalOfficer/cmo_formal_cloak.rsi
 
 - type: entity
-  parent: ClothingOuterIS14LabCoatBase
-  id: ClothingOuterIS14CmoFormalRobe
+  parent: IS14ClothingOuterLabCoatBase
+  id: IS14ClothingOuterCmoFormalRobe
   components:
   - type: Sprite
     sprite: _IS14/Clothing/OuterClothing/Command/ChiefMedicalOfficer/cmo_formal_robe.rsi
@@ -40,7 +40,7 @@
 
 - type: entity
   parent: ClothingOuterCoatLab
-  id: ClothingOuterIS14CmoRobe
+  id: IS14ClothingOuterCmoRobe
   components:
   - type: Sprite
     sprite: _IS14/Clothing/OuterClothing/Command/ChiefMedicalOfficer/cmo_robe.rsi
@@ -48,8 +48,8 @@
     sprite: _IS14/Clothing/OuterClothing/Command/ChiefMedicalOfficer/cmo_robe.rsi
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14Cmo
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitCmo
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Command/ChiefMedicalOfficer/cmo.rsi

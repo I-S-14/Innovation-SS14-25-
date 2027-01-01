@@ -1631,7 +1631,9 @@
     rotateWhilePulling: true
 
 - type: entity
-  parent: BaseIS14ShopVendingMachine
+  # IS14-change start
+  parent: IS14BaseShopVendingMachine
+  # IS14-change end
   id: VendingMachineSalvage
   name: Salvage Vendor
   description: A dwarf's best friend!

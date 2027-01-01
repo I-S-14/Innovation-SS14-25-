@@ -2,13 +2,13 @@
   id: IS14LawLockerFillClothes
   table: !type:AllSelector
     children:
-    - id: ClothingUniformJumpskirtIS14MupRepresentative
-    - id: ClothingUniformJumpskirtIS14Lawyer
-    - id: ClothingUniformJumpsuitIS14MupRepresentative
-    - id: ClothingUniformJumpsuitIS14Lawyer
-    - id: ClothingUniformJumpsuitIS14FormalMupRepresentative
-    - id: ClothingNeckIS14MupRepresentative
-    - id: ClothingHeadIS14MupRepresentativeCap
+    - id: IS14ClothingUniformJumpskirtMupRepresentative
+    - id: IS14ClothingUniformJumpskirtLawyer
+    - id: IS14ClothingUniformJumpsuitMupRepresentative
+    - id: IS14ClothingUniformJumpsuitLawyer
+    - id: IS14ClothingUniformJumpsuitFormalMupRepresentative
+    - id: IS14ClothingNeckMupRepresentative
+    - id: IS14ClothingHeadMupRepresentativeCap
 
 - type: entity
   id: IS14LawLockerFilled
@@ -24,11 +24,11 @@
   id: IS14LawWideLockerFillClothes
   table: !type:AllSelector
     children:
-    - id: ClothingHeadIS14IVKBeret
-    - id: ClothingOuterIS14IVKVest
-    - id: ClothingUniformJumpsuitIS14Cmo
-    - id: ClothingHeadIS14IVKCap
-    - id: ClothingOuterIS14IVKShinel
+    - id: IS14ClothingHeadIVKBeret
+    - id: IS14ClothingOuterIVKVest
+    - id: IS14ClothingUniformJumpsuitCmo
+    - id: IS14ClothingHeadIVKCap
+    - id: IS14ClothingOuterIVKShinel
 
 - type: entity
   id: IS14LawWideLockerFilled

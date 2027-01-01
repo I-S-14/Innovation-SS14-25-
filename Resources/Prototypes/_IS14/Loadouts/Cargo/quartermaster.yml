@@ -25,7 +25,7 @@
 - type: loadout
   id: IS14QmBelt
   equipment:
-    belt: ClothingBeltIS14Qm
+    belt: IS14ClothingBeltQm
 
 # ========================
 # Head of Militia
@@ -34,7 +34,7 @@
 - type: loadout
   id: IS14QmCap
   equipment:
-    head: ClothingHeadIS14QmCap
+    head: IS14ClothingHeadQmCap
 
 - type: loadout
   id: IS14QmClipboard
@@ -44,23 +44,23 @@
 - type: loadout
   id: IS14QmCloak
   equipment:
-    neck: ClothingNeckIS14QmCloak
+    neck: IS14ClothingNeckQmCloak
 
 - type: loadout
   id: IS14QmGreatcoat
   equipment:
-    outerClothing: ClothingOuterIS14QmGreatcoat
+    outerClothing: IS14ClothingOuterQmGreatcoat
 
 - type: loadout
   id: IS14QmJumpskirt
   equipment:
-    jumpsuit: ClothingUniformJumpskirtIS14Qm
+    jumpsuit: IS14ClothingUniformJumpskirtQm
   groupBy: "jumpskirt"
 
 - type: loadout
   id: IS14QmJumpsuit
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14Qm
+    jumpsuit: IS14ClothingUniformJumpsuitQm
   groupBy: "jumpsuit"
 
 - type: loadoutGroup

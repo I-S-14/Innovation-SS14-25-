@@ -2,7 +2,7 @@
 
 - type: entity
   parent: ClothingBeltSecurityWebbing
-  id: ClothingBeltIS14MedOfficerWebbing
+  id: IS14ClothingBeltMedOfficerWebbing
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Belt/Militia/MedOfficer/med_officer_rps.rsi
@@ -11,7 +11,7 @@
 
 - type: entity
   parent: [ClothingEyesBase, ShowMedicalIcons]
-  id: ClothingEyesIS14MedEyeScanner
+  id: IS14ClothingEyesMedEyeScanner
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Eyes/Militia/MedOfficer/med_eye_scanner.rsi
@@ -20,7 +20,7 @@
 
 - type: entity
   parent: ClothingHeadHardsuitWithLightBase
-  id: ClothingHeadHelmetIS14MedOfficer
+  id: IS14ClothingHeadHelmetMedOfficer
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Militia/MedOfficer/med_officer_helmet.rsi
@@ -29,7 +29,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14MedOfficerBeret
+  id: IS14ClothingHeadMedOfficerBeret
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Militia/MedOfficer/med_officer_beret.rsi
@@ -39,7 +39,7 @@
 
 - type: entity
   parent: ClothingOuterHardsuitBase
-  id: ClothingOuterHardsuitIS14MedOfficer
+  id: IS14ClothingOuterHardsuitMedOfficer
   components:
   - type: Sprite
     sprite: _IS14/Clothing/OuterClothing/Militia/MedOfficer/med_officer_suit.rsi
@@ -76,11 +76,11 @@
     damageCoefficient: 0.65
   - type: ToggleableClothing
     clothingPrototypes:
-      head: ClothingHeadHelmetIS14MedOfficer
+      head: IS14ClothingHeadHelmetMedOfficer
 
 - type: entity
-  parent: ClothingOuterIS14Base
-  id: ClothingOuterIS14MedOfficerArmoredRobe
+  parent: IS14ClothingOuterBase
+  id: IS14ClothingOuterMedOfficerArmoredRobe
   components:
   - type: Sprite
     sprite: _IS14/Clothing/OuterClothing/Militia/MedOfficer/med_officer_armored_robe.rsi
@@ -112,8 +112,8 @@
     damageCoefficient: 0.7
 
 - type: entity
-  parent: ClothingOuterIS14FoldableBase
-  id: ClothingOuterIS14MedOfficerRobe
+  parent: IS14ClothingOuterFoldableBase
+  id: IS14ClothingOuterMedOfficerRobe
   components:
   - type: Sprite
     sprite: _IS14/Clothing/OuterClothing/Militia/MedOfficer/med_officer_robe.rsi
@@ -142,8 +142,8 @@
     damageCoefficient: 0.85
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14MedOfficerJumpsuit
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitMedOfficerJumpsuit
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Militia/MedOfficer/med_officer_jumpsuit.rsi

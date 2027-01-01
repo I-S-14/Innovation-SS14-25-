@@ -1,6 +1,6 @@
 - type: entity
   parent: WeatherBase
-  id: WeatherSnowfallMagic
+  id: IS14WeatherSnowfallMagic
   components:
   - type: WeatherStatusEffect
     sprite:

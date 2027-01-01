@@ -1,12 +1,12 @@
-ent-HoSDog = служебный пёс
+ent-IS14HoSDog = служебный пёс
     .desc = Очень строгий как и его хозяин
-ent-PetCarrierHoSDog = клетка служебного пса
+ent-IS14PetCarrierHoSDog = клетка служебного пса
     .desc = Вызывает чувство, что за тобою следят
-ent-ActionPetStay = стоять
+ent-IS14ActionPetStay = стоять
     .desc = Приказать остаться на месте
-ent-ActionPetAttack = атаковать
+ent-IS14ActionPetAttack = атаковать
     .desc = Укажите на своего противника и он нападёт
-ent-ActionPetFollow = следовать
+ent-IS14ActionPetFollow = следовать
     .desc = Приказать следовать за Вами
 
 PetBasePhraseAttack = Фас!

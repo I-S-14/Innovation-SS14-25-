@@ -13,13 +13,13 @@
 - type: loadout
   id: IS14LawyerJumpskirt
   equipment:
-    jumpsuit: ClothingUniformJumpskirtIS14Lawyer
+    jumpsuit: IS14ClothingUniformJumpskirtLawyer
   groupBy: "jumpskirt"
 
 - type: loadout
   id: IS14LawyerJumpsuit
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14Lawyer
+    jumpsuit: IS14ClothingUniformJumpsuitLawyer
   groupBy: "jumpsuit"
 
 - type: loadout

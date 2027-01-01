@@ -8,7 +8,7 @@
 - type: loadout
   id: IS14SeniorExpeditionerBeret
   equipment:
-    head: ClothingHeadIS14ExpeditionerBeret
+    head: IS14ClothingHeadExpeditionerBeret
 
 - type: loadout
   id: IS14SeniorExpeditionerBoots
@@ -60,7 +60,7 @@
 - type: loadout
   id: IS14SeniorExpeditionerUniform
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14SeniorExpeditioner
+    jumpsuit: IS14ClothingUniformJumpsuitSeniorExpeditioner
   groupBy: "jumpsuit"
 
 - type: loadout

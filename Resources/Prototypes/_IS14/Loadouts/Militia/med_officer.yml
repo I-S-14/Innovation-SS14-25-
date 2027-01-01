@@ -3,12 +3,12 @@
 - type: loadout
   id: IS14MedEyeScanner
   equipment:
-    eyes: ClothingEyesIS14MedEyeScanner
+    eyes: IS14ClothingEyesMedEyeScanner
 
 - type: loadout
   id: IS14MedOfficerArmoredRobe
   equipment:
-    outerClothing: ClothingOuterIS14MedOfficerArmoredRobe
+    outerClothing: IS14ClothingOuterMedOfficerArmoredRobe
 
 - type: loadout
   id: IS14MedOfficerBackpack
@@ -18,7 +18,7 @@
 - type: loadout
   id: IS14MedOfficerBeret
   equipment:
-    head: ClothingHeadIS14MedOfficerBeret
+    head: IS14ClothingHeadMedOfficerBeret
 
 - type: loadout
   id: IS14MedOfficerBoots
@@ -33,18 +33,18 @@
 - type: loadout
   id: IS14MedOfficerJumpsuit
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14MedOfficerJumpsuit
+    jumpsuit: IS14ClothingUniformJumpsuitMedOfficerJumpsuit
   groupBy: "jumpsuit"
 
 - type: loadout
   id: IS14MedOfficerMilitiaBoots
   equipment:
-    shoes: ClothingShoesIS14MilitiaBoots
+    shoes: IS14ClothingShoesMilitiaBoots
 
 - type: loadout
   id: IS14MedOfficerRobe
   equipment:
-    outerClothing: ClothingOuterIS14MedOfficerRobe
+    outerClothing: IS14ClothingOuterMedOfficerRobe
 
 - type: loadout
   id: IS14MedOfficerSatchel
@@ -54,7 +54,7 @@
 - type: loadout
   id: IS14MedOfficerWebbing
   equipment:
-    belt: ClothingBeltIS14MedOfficerWebbing
+    belt: IS14ClothingBeltMedOfficerWebbing
 
 - type: loadoutGroup
   id: IS14MedOfficerBackpack

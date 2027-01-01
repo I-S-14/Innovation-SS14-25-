@@ -3,64 +3,64 @@
 - type: loadout
   id: IS14ShoulderBagEngineering
   equipment:
-    back: ClothingBackpackIS14ShoulderBagEngineering
+    back: IS14ClothingBackpackShoulderBagEngineering
 
 - type: loadout
   id: IS14ShoulderBagCaptain
   equipment:
-    back: ClothingBackpackIS14ShoulderBagCaptain
+    back: IS14ClothingBackpackShoulderBagCaptain
 
 - type: loadout
   id: IS14ShoulderBagCommand
   equipment:
-    back: ClothingBackpackIS14ShoulderBagCommand
+    back: IS14ClothingBackpackShoulderBagCommand
 
 - type: loadout
   id: IS14ShoulderBagMedical
   equipment:
-    back: ClothingBackpackIS14ShoulderBagMedical
+    back: IS14ClothingBackpackShoulderBagMedical
 
 - type: loadout
   id: IS14ShoulderBagMilitia
   equipment:
-    back: ClothingBackpackIS14ShoulderBagMilitia
+    back: IS14ClothingBackpackShoulderBagMilitia
 
 - type: loadout
   id: IS14ShoulderBagMoko
   equipment:
-    back: ClothingBackpackIS14ShoulderBagMoko
+    back: IS14ClothingBackpackShoulderBagMoko
 
 - type: loadout
   id: IS14ShoulderBagScience
   equipment:
-    back: ClothingBackpackIS14ShoulderBagScience
+    back: IS14ClothingBackpackShoulderBagScience
 
 - type: loadout
   id: IS14ShoulderBagService
   equipment:
-    back: ClothingBackpackIS14ShoulderBagService
+    back: IS14ClothingBackpackShoulderBagService
 
 - type: loadout
   id: IS14ShoulderBagCargo
   equipment:
-    back: ClothingBackpackIS14ShoulderBagCargo
+    back: IS14ClothingBackpackShoulderBagCargo
 
 - type: loadout
   id: IS14ShoulderBagLaw
   equipment:
-    back: ClothingBackpackIS14ShoulderBagLaw
+    back: IS14ClothingBackpackShoulderBagLaw
 
 - type: loadout
   id: IS14ShoulderBagRed
   equipment:
-    back: ClothingBackpackIS14ShoulderBagRed
+    back: IS14ClothingBackpackShoulderBagRed
 
 - type: loadout
   id: IS14ShoulderBagBlack
   equipment:
-    back: ClothingBackpackIS14ShoulderBagBlack
+    back: IS14ClothingBackpackShoulderBagBlack
 
 - type: loadout
   id: IS14ShoulderBagBlackRed
   equipment:
-    back: ClothingBackpackIS14ShoulderBagBlackRed
+    back: IS14ClothingBackpackShoulderBagBlackRed

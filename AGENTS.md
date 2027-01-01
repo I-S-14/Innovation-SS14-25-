@@ -86,6 +86,16 @@ This makes upstream diffs easy to locate and minimizes merge conflicts during up
 
 All new prototypes and YAML data files go in `Resources/Prototypes/_IS14/`.
 
+Every entity prototype owned by this fork, including abstract entities, must have an ID starting with
+`IS14` (for example, `IS14ClothingHeadMilitiaCap`). Keep upstream IDs for restored upstream definitions.
+
+Whenever an entity prototype ID changes, update all references and record the rename in
+`Resources/migration.yml` in the same change. Add an `OldID: NewID` mapping for each spawnable entity.
+For abstract parents, record `# OldID: NewID` as a comment because the map loader rejects abstract targets.
+Update existing mappings to avoid duplicate keys or chains.
+Check references in maps, localization, code and tests. Preserve IDs of unrelated prototype types that
+happen to share the old name.
+
 When an existing upstream prototype needs to be adjusted, **create a child prototype** instead of editing the original:
 
 ```yaml
@@ -220,6 +230,8 @@ When a push is explicitly requested, batch the completed changes into that push 
 
 Open PRs against `master` in this repository. When pushing is explicitly authorized,
 push changes to a feature branch, then target `master` in the PR.
+When creating a PR, check the repository's available labels and apply all relevant labels whenever possible.
+Verify the labels on the published PR and report any permission or tooling limitations.
 The `close-master-pr.yml` workflow checks the source branch (`github.head_ref`), not the PR target:
 it closes PRs originating from `master`, `main`, or `develop`.
 

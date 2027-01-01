@@ -16,25 +16,25 @@ namespace Content.Shared._IS14.Modsuit.Components;
 public sealed partial class ModsuitActionsComponent : Component
 {
     [DataField]
-    public EntProtoId? DeployAction = "ActionModsuitToggleDeploy";
+    public EntProtoId? DeployAction = "IS14ActionModsuitToggleDeploy";
 
     [DataField, AutoNetworkedField]
     public EntityUid? DeployActionEntity;
 
     [DataField]
-    public EntProtoId? SealAction = "ActionModsuitToggleSeal";
+    public EntProtoId? SealAction = "IS14ActionModsuitToggleSeal";
 
     [DataField, AutoNetworkedField]
     public EntityUid? SealActionEntity;
 
     [DataField]
-    public EntProtoId? ModulesAction = "ActionModsuitOpenModules";
+    public EntProtoId? ModulesAction = "IS14ActionModsuitOpenModules";
 
     [DataField, AutoNetworkedField]
     public EntityUid? ModulesActionEntity;
 
     [DataField]
-    public EntProtoId? PanelAction = "ActionModsuitOpenPanel";
+    public EntProtoId? PanelAction = "IS14ActionModsuitOpenPanel";
 
     [DataField, AutoNetworkedField]
     public EntityUid? PanelActionEntity;

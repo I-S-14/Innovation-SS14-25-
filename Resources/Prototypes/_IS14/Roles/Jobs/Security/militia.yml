@@ -332,7 +332,7 @@
   id: IS14GearPilot
   equipment:
     id: IS14_PdaPilot
-    ears: ClothingHeadsetIS14Pilot
+    ears: IS14ClothingHeadsetPilot
 
 - type: job
   id: JobIvk

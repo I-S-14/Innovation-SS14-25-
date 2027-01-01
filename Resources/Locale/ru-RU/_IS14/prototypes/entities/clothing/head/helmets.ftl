@@ -1,4 +1,4 @@
-ent-ClothingHeadIS14AssaultHelmetGreen = штурмовой шлем (зеленый)
+ent-IS14ClothingHeadAssaultHelmetGreen = штурмовой шлем (зеленый)
     .desc = При отсутствии тарана может быть использован как ударное средство прорыва.
-ent-ClothingHeadIS14AssaultHelmetBlue = штурмовой шлем (синий)
+ent-IS14ClothingHeadAssaultHelmetBlue = штурмовой шлем (синий)
     .desc = При отсутствии тарана не может быть использован как ударное средство прорыва.

@@ -2,7 +2,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14PrisonerCap
+  id: IS14ClothingHeadPrisonerCap
   name: prisoner cap
   description: A cheap cap issued to inmates.
   components:
@@ -18,8 +18,8 @@
     - WhitelistChameleon
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14Prisoner
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitPrisoner
   name: prisoner jumpsuit
   description: A jumpsuit used for prisoners. It has suit sensors automatically enabled at all times.
   components:

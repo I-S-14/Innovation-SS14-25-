@@ -13,12 +13,12 @@
 - type: loadout
   id: IS14InvestigatorBelt
   equipment:
-    belt: ClothingBeltIS14Militia
+    belt: IS14ClothingBeltMilitia
 
 - type: loadout
   id: IS14InvestigatorBeret
   equipment:
-    head: ClothingHeadIS14MilitiaBeret
+    head: IS14ClothingHeadMilitiaBeret
 
 - type: loadout
   id: IS14InvestigatorBoots
@@ -28,7 +28,7 @@
 - type: loadout
   id: IS14InvestigatorCap
   equipment:
-    head: ClothingHeadIS14MilitiaCap
+    head: IS14ClothingHeadMilitiaCap
 
 - type: loadout
   id: IS14InvestigatorDuffel
@@ -38,28 +38,28 @@
 - type: loadout
   id: IS14InvestigatorEyeScanner
   equipment:
-    eyes: ClothingEyesIS14MilitiaEyeScanner
+    eyes: IS14ClothingEyesMilitiaEyeScanner
 
 - type: loadout
   id: IS14InvestigatorGlasses
   equipment:
-    eyes: ClothingEyesIS14MilitiaGlasses
+    eyes: IS14ClothingEyesMilitiaGlasses
 
 - type: loadout
   id: IS14InvestigatorJacket
   equipment:
-    outerClothing: ClothingOuterIS14MilitiaFormalJacket
+    outerClothing: IS14ClothingOuterMilitiaFormalJacket
 
 - type: loadout
   id: IS14InvestigatorJumpsuit
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14Investigator
+    jumpsuit: IS14ClothingUniformJumpsuitInvestigator
   groupBy: "jumpsuit"
 
 - type: loadout
   id: IS14InvestigatorMilitiaBoots
   equipment:
-    shoes: ClothingShoesIS14MilitiaBoots
+    shoes: IS14ClothingShoesMilitiaBoots
 
 - type: loadout
   id: IS14InvestigatorSatchel
@@ -69,12 +69,12 @@
 - type: loadout
   id: IS14InvestigatorVisor
   equipment:
-    eyes: ClothingEyesIS14MilitiaVisor
+    eyes: IS14ClothingEyesMilitiaVisor
 
 - type: loadout
   id: IS14InvestigatorWebbing
   equipment:
-    belt: ClothingBeltIS14MilitiaWebbing
+    belt: IS14ClothingBeltMilitiaWebbing
 
 - type: loadoutGroup
   id: IS14InvestigatorBackpack

@@ -1,2 +1,2 @@
-ent-ClothingNeckIS14MupRepresentative = плащ представителя МЮиП
+ent-IS14ClothingNeckMupRepresentative = плащ представителя МЮиП
     .desc = Невызывающий плащ, который скрывает под собой высокорангового носителя.

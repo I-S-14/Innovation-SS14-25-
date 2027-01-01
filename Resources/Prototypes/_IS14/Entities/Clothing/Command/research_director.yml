@@ -2,7 +2,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14RdBeret
+  id: IS14ClothingHeadRdBeret
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Command/ResearchDirector/rd_beret.rsi
@@ -10,8 +10,8 @@
     sprite: _IS14/Clothing/Head/Command/ResearchDirector/rd_beret.rsi
 
 - type: entity
-  parent: ClothingOuterIS14LabCoatBase
-  id: ClothingOuterIS14RdLabCoat
+  parent: IS14ClothingOuterLabCoatBase
+  id: IS14ClothingOuterRdLabCoat
   components:
   - type: Sprite
     sprite: _IS14/Clothing/OuterClothing/Command/ResearchDirector/rd_labcoat.rsi
@@ -19,8 +19,8 @@
     sprite: _IS14/Clothing/OuterClothing/Command/ResearchDirector/rd_labcoat.rsi
 
 - type: entity
-  parent: ClothingOuterIS14Base
-  id: ClothingOuterIS14RdRobe
+  parent: IS14ClothingOuterBase
+  id: IS14ClothingOuterRdRobe
   components:
   - type: Sprite
     sprite: _IS14/Clothing/OuterClothing/Command/ResearchDirector/rd_robe.rsi
@@ -28,8 +28,8 @@
     sprite: _IS14/Clothing/OuterClothing/Command/ResearchDirector/rd_robe.rsi
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14Rd
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitRd
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Command/ResearchDirector/rd.rsi
@@ -39,8 +39,8 @@
       path: /Audio/Items/jumpsuit_equip.ogg
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14RdWhite
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitRdWhite
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Command/ResearchDirector/rd_white.rsi

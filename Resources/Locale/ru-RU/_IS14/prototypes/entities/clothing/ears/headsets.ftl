@@ -1,65 +1,65 @@
-ent-ClothingHeadsetIS14Pilot = наушники пилота
+ent-IS14ClothingHeadsetPilot = наушники пилота
     .desc = В перерывах между сообщениями диспетчера проигрывают мелодию «Крутое Пике».
 
-ent-ClothingHeadsetIS14Command = гарнитура командования
+ent-IS14ClothingHeadsetCommand = гарнитура командования
     .desc = Понтовость наушника выдает смотрящему высокого начальника.
 
-ent-ClothingHeadsetIS14ResearchDirector = полноразмерная гарнитура директора НИЦ
+ent-IS14ClothingHeadsetResearchDirector = полноразмерная гарнитура директора НИЦ
     .desc = При попытке зарядки прокидывает совершенно естественную электрическую искру.
 
-ent-ClothingHeadsetIS14ChiefMedicalOfficer = полноразмерная гарнитура главного врача
+ent-IS14ClothingHeadsetChiefMedicalOfficer = полноразмерная гарнитура главного врача
     .desc = Перманентно съезжает во время операций.
 
-ent-ClothingHeadsetIS14ChiefEngineer = полноразмерная гарнитура главного инженера
+ent-IS14ClothingHeadsetChiefEngineer = полноразмерная гарнитура главного инженера
     .desc = Заметно повторное использование материалов.
 
-ent-ClothingHeadsetIS14CommandAlt = полноразмерная гарнитура командования
+ent-IS14ClothingHeadsetCommandAlt = полноразмерная гарнитура командования
     .desc = Обладает подогревом ушных раковин.
 
-ent-ClothingHeadsetIS14HeadOfMilitia = полноразмерная гарнитура начальника милиции
+ent-IS14ClothingHeadsetHeadOfMilitia = полноразмерная гарнитура начальника милиции
     .desc = Из соображений экономии из конструкции была убрана мигалка.
 
-ent-ClothingHeadsetIS14HeadOfSupply = полноразмерная гарнитура руководителя ЭСО
+ent-IS14ClothingHeadsetHeadOfSupply = полноразмерная гарнитура руководителя ЭСО
     .desc = Специальное колёсико позволяет усиливать громкость отдаваемых команд.
 
-ent-ClothingHeadsetIS14Engineering = гарнитура инженера
+ent-IS14ClothingHeadsetEngineering = гарнитура инженера
     .desc = На стенке гарнитуры выгравирована инструкция к её починке.
 
-ent-ClothingHeadsetIS14Medical = гарнитура медиков
+ent-IS14ClothingHeadsetMedical = гарнитура медиков
     .desc = Рекомендуется осмотреть наушники гарнитуры перед тем, как её надеть.
 
-ent-ClothingHeadsetIS14MedicalOfficer = гарнитура медицинского офицера
+ent-IS14ClothingHeadsetMedicalOfficer = гарнитура медицинского офицера
     .desc = Совмещает дефекты гарнитур милицейских и медицинских.
 
-ent-ClothingHeadsetIS14Militia = гарнитура милиции
+ent-IS14ClothingHeadsetMilitia = гарнитура милиции
     .desc = Иногда спасает уши носителя от удара с ноги.
 
-ent-ClothingHeadsetIS14MOKO = гарнитура МОКО
+ent-IS14ClothingHeadsetMOKO = гарнитура МОКО
     .desc = По ней можно определить, кто в толпе персонала главнее.
 
-ent-ClothingHeadsetIS14Science = гарнитура НИЦ
+ent-IS14ClothingHeadsetScience = гарнитура НИЦ
     .desc = Обладает встроенным голосовым ИИ-помощником (чернорабочим).
 
-ent-ClothingHeadsetIS14Worker = гарнитура разнорабочего
+ent-IS14ClothingHeadsetWorker = гарнитура разнорабочего
     .desc = Вещь неудобная, но нужная — всегда норовит выпасть.
 
-ent-ClothingHeadsetIS14Service = гарнитура сервисного работника
+ent-IS14ClothingHeadsetService = гарнитура сервисного работника
     .desc = Почти не бросается в глаза клиентуре, как и было задумано.
 
-ent-ClothingHeadsetIS14StateProtection = гарнитура оперативника государственной службы охраны
+ent-IS14ClothingHeadsetStateProtection = гарнитура оперативника государственной службы охраны
     .desc = Настроена на частоту подзащитного главы отдела.
 
-ent-ClothingHeadsetIS14CRB = гарнитура агента ЦРБ
+ent-IS14ClothingHeadsetCRB = гарнитура агента ЦРБ
     .desc = Настроена на частоту всех подпольных каналов и нескольких порноволн.
 
-ent-ClothingHeadsetIS14Supply = гарнитура ЭСО
+ent-IS14ClothingHeadsetSupply = гарнитура ЭСО
     .desc = Иногда прокидывает помехи при приближении к заброшенным объектам.
 
-ent-ClothingHeadsetIS14JusticeRepresentative = гарнитура представителя МЮиП
+ent-IS14ClothingHeadsetJusticeRepresentative = гарнитура представителя МЮиП
     .desc = Разработана студентами юрфака для оперативной взаимопомощи на экзамене.
 
-ent-ClothingHeadsetIS14Legal = гарнитура юридического сотрудника
+ent-IS14ClothingHeadsetLegal = гарнитура юридического сотрудника
     .desc = Напрямую связана с гарнитурой судьи, в которую подсказывают алгоритм действий в отношении обвиняемого.
 
-ent-ClothingHeadsetIS14JusticeRepresentativeAlt = полноразмерная гарнитура представителя МЮиП
+ent-IS14ClothingHeadsetJusticeRepresentativeAlt = полноразмерная гарнитура представителя МЮиП
     .desc = Позволяет абстрагироваться от происходящего благодаря высокому шумоподавлению.

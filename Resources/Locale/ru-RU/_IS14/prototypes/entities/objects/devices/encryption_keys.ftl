@@ -1,32 +1,32 @@
-ent-EncryptionKeyIS14Captain = капитанский ключ шифрования
+ent-IS14EncryptionKeyCaptain = капитанский ключ шифрования
     .desc = Предназначен для внутрикомандной связи.
 
-ent-EncryptionKeyIS14Engineering = инженерный ключ шифрования
+ent-IS14EncryptionKeyEngineering = инженерный ключ шифрования
     .desc = Обладает встроенным переводчиком с матерного на общегалактический.
 
-ent-EncryptionKeyIS14Command = командный ключ шифрования
+ent-IS14EncryptionKeyCommand = командный ключ шифрования
     .desc = Предназначен для внутрикомандной связи, но не как у капитана.
 
-ent-EncryptionKeyIS14Militia = милиционерский ключ шифрования
+ent-IS14EncryptionKeyMilitia = милиционерский ключ шифрования
     .desc = У ветеранов на них выгравированы иконы, купола и прочая атрибутика.
 
-ent-EncryptionKeyIS14Supply = ключ шифрования ЭСО
+ent-IS14EncryptionKeySupply = ключ шифрования ЭСО
     .desc = Ловит даже на парковке.
 
-ent-EncryptionKeyIS14Medical = медицинский ключ шифрования
+ent-IS14EncryptionKeyMedical = медицинский ключ шифрования
     .desc = Заметно вымочен в этиловом спирте.
 
-ent-EncryptionKeyIS14Science = ключ шифрования НИЦ
+ent-IS14EncryptionKeyScience = ключ шифрования НИЦ
     .desc = Сделан прямо на объекте, ловит тоже только в пределах объекта.
 
-ent-EncryptionKeyIS14Common = общий ключ шифрования
+ent-IS14EncryptionKeyCommon = общий ключ шифрования
     .desc = Обеспечивает коммуникатор носящего бесконечным потоком бесполезной информации.
 
-ent-EncryptionKeyIS14Service = ключ шифрования сервисного отдела
+ent-IS14EncryptionKeyService = ключ шифрования сервисного отдела
     .desc = Передаёт слухи со скоростью звука.
 
-ent-EncryptionKeyIS14MOKO = ключ шифрования МОКО
+ent-IS14EncryptionKeyMOKO = ключ шифрования МОКО
     .desc = Может прослушивать любую частоту.
 
-ent-EncryptionKeyIS14Legal = ключ шифрования юридического отдела
+ent-IS14EncryptionKeyLegal = ключ шифрования юридического отдела
     .desc = Позволяет судье, юристу и ИВК обсуждать зарплату.

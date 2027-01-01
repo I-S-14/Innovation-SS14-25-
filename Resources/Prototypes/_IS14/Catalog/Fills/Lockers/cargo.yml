@@ -53,13 +53,13 @@
   id: IS14CargoLockerFillClothes
   table: !type:AllSelector
     children:
-    - id: ClothingUniformJumpsuitIS14CargoTechVest
-    - id: ClothingHeadIS14CargoTechCap
-    - id: ClothingHeadIS14PostmanPilotka
-    - id: ClothingUniformJumpsuitIS14CargoTech
-    - id: ClothingUniformJumpsuitIS14Postman
-    - id: ClothingUniformJumpskirtIS14Postman
-    - id: ClothingHeadIS14PostmanCap
+    - id: IS14ClothingUniformJumpsuitCargoTechVest
+    - id: IS14ClothingHeadCargoTechCap
+    - id: IS14ClothingHeadPostmanPilotka
+    - id: IS14ClothingUniformJumpsuitCargoTech
+    - id: IS14ClothingUniformJumpsuitPostman
+    - id: IS14ClothingUniformJumpskirtPostman
+    - id: IS14ClothingHeadPostmanCap
 
 - type: entity
   id: IS14CargoLockerFilled
@@ -79,12 +79,12 @@
   id: IS14CargoWideLockerFillClothes
   table: !type:AllSelector
     children:
-    - id: ClothingHeadIS14ExpeditionerBeret
-    - id: ClothingOuterIS14ExpeditionerArmor
-    - id: ClothingMaskIS14ExpeditionerRespirator
-    - id: ClothingOuterHardsuitIS14Expeditioner
-    - id: ClothingUniformJumpsuitIS14SeniorExpeditioner
-    - id: ClothingUniformJumpsuitIS14Expeditioner
+    - id: IS14ClothingHeadExpeditionerBeret
+    - id: IS14ClothingOuterExpeditionerArmor
+    - id: IS14ClothingMaskExpeditionerRespirator
+    - id: IS14ClothingOuterHardsuitExpeditioner
+    - id: IS14ClothingUniformJumpsuitSeniorExpeditioner
+    - id: IS14ClothingUniformJumpsuitExpeditioner
 
 - type: entity
   id: IS14CargoWideLockerFilled

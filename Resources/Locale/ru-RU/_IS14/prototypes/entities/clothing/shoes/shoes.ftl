@@ -1,2 +1,2 @@
-ent-ClothingShoesIS14MilitiaBoots = сапоги милиции
+ent-IS14ClothingShoesMilitiaBoots = сапоги милиции
     .desc = Специально-разработанная противоударная насадка для носка продлевает жизнь ботинкам на года.

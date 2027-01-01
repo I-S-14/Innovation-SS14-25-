@@ -4,12 +4,12 @@
   id: IS14QuarterLockerFillClothes
   table: !type:AllSelector
     children:
-    - id: ClothingUniformJumpskirtIS14Qm
-    - id: ClothingUniformJumpsuitIS14Qm
-    - id: ClothingNeckIS14QmCloak
-    - id: ClothingBeltIS14Qm
-    - id: ClothingHeadIS14QmCap
-    - id: ClothingOuterIS14QmGreatcoat
+    - id: IS14ClothingUniformJumpskirtQm
+    - id: IS14ClothingUniformJumpsuitQm
+    - id: IS14ClothingNeckQmCloak
+    - id: IS14ClothingBeltQm
+    - id: IS14ClothingHeadQmCap
+    - id: IS14ClothingOuterQmGreatcoat
 
 - type: entity
   id: IS14QuarterLockerFilled
@@ -45,12 +45,12 @@
   id: IS14CaptainLockerFillClothes
   table: !type:AllSelector
     children:
-    - id: ClothingHeadIS14CaptainCap
-    - id: ClothingNeckIS14CaptainCloak
-    - id: ClothingUniformJumpskirtIS14Captain
-    - id: ClothingUniformJumpsuitIS14Captain
-    - id: ClothingUniformJumpsuitIS14CaptainFormal
-    - id: ClothingHandsIS14CaptainGloves
+    - id: IS14ClothingHeadCaptainCap
+    - id: IS14ClothingNeckCaptainCloak
+    - id: IS14ClothingUniformJumpskirtCaptain
+    - id: IS14ClothingUniformJumpsuitCaptain
+    - id: IS14ClothingUniformJumpsuitCaptainFormal
+    - id: IS14ClothingHandsCaptainGloves
 
 # No laser locker, used when the antique laser is placed in the special display crate
 - type: entity
@@ -152,11 +152,11 @@
   id: IS14HoPLockerFillClothes
   table: !type:AllSelector
     children:
-    - id: ClothingHeadIS14HopBeret
-    - id: ClothingUniformJumpsuitIS14Hop
-    - id: ClothingUniformJumpsuitIS14HopFormal
-    - id: ClothingNeckIS14HopCloak
-    - id: ClothingHeadIS14HopCap
+    - id: IS14ClothingHeadHopBeret
+    - id: IS14ClothingUniformJumpsuitHop
+    - id: IS14ClothingUniformJumpsuitHopFormal
+    - id: IS14ClothingNeckHopCloak
+    - id: IS14ClothingHeadHopCap
 
 - type: entity
   id: IS14HoPLockerFilled
@@ -192,11 +192,11 @@
   id: IS14CEEngineeringLockerFillClothes
   table: !type:AllSelector
     children:
-    - id: ClothingHeadIS14CeBeret
-    - id: ClothingUniformJumpsuitIS14Ce
-    - id: ClothingNeckIS14CeFormalCloak
-    - id: ClothingNeckIS14CeCloak
-    - id: ClothingUniformJumpsuitIS14CeWork
+    - id: IS14ClothingHeadCeBeret
+    - id: IS14ClothingUniformJumpsuitCe
+    - id: IS14ClothingNeckCeFormalCloak
+    - id: IS14ClothingNeckCeCloak
+    - id: IS14ClothingUniformJumpsuitCeWork
 
 # No hardsuit locker
 - type: entity
@@ -268,12 +268,12 @@
   id: IS14SmoLockerFillClothes
   table: !type:AllSelector
     children:
-    - id: ClothingHeadIS14CmoBeret
-    - id: ClothingUniformJumpsuitIS14Cmo
-    - id: ClothingNeckIS14CmoFormalCloak
-    - id: ClothingOuterIS14CmoFormalRobe
-    - id: ClothingNeckIS14CmoCloak
-    - id: ClothingOuterIS14CmoRobe
+    - id: IS14ClothingHeadCmoBeret
+    - id: IS14ClothingUniformJumpsuitCmo
+    - id: IS14ClothingNeckCmoFormalCloak
+    - id: IS14ClothingOuterCmoFormalRobe
+    - id: IS14ClothingNeckCmoCloak
+    - id: IS14ClothingOuterCmoRobe
 
 # No hardsuit locker
 - type: entity
@@ -345,10 +345,10 @@
   id: IS14RDLockerFillClothes
   table: !type:AllSelector
     children:
-    - id: ClothingHeadIS14RdBeret
-    - id: ClothingUniformJumpsuitIS14Rd
-    - id: ClothingOuterIS14RdLabCoat
-    - id: ClothingOuterIS14RdRobe
+    - id: IS14ClothingHeadRdBeret
+    - id: IS14ClothingUniformJumpsuitRd
+    - id: IS14ClothingOuterRdLabCoat
+    - id: IS14ClothingOuterRdRobe
 
 # No hardsuit locker
 - type: entity
@@ -386,22 +386,22 @@
   id: IS14HoSLockerFillClothes
   table: !type:AllSelector
     children:
-    - id: ClothingHeadIS14HosMilitiaBeret
-    - id: ClothingEyesIS14MilitiaVisor
-    - id: ClothingUniformJumpsuitIS14MilitiaSummer
-    - id: ClothingUniformJumpsuitIS14HosMilitia
-    - id: ClothingUniformJumpskirtIS14HosMilitia
-    - id: ClothingEyesIS14MilitiaGlasses
-    - id: ClothingOuterIS14HosMilitiaJacket
-    - id: ClothingHeadIS14MilitiaPilotka
-    - id: ClothingNeckIS14HosMilitiaCloak
-    - id: ClothingBeltIS14HosMilitia
-    - id: ClothingUniformJumpsuitIS14MilitiaCeremonial
-    - id: ClothingHeadIS14HatBlueMilitiaUshanka
-    - id: ClothingHandsIS14HosMilitiaGloves
-    - id: ClothingShoesIS14HosMilitiaBoots
-    - id: ClothingHeadIS14HosMilitiaCap
-    - id: ClothingOuterIS14HosMilitiaGreatcoat
+    - id: IS14ClothingHeadHosMilitiaBeret
+    - id: IS14ClothingEyesMilitiaVisor
+    - id: IS14ClothingUniformJumpsuitMilitiaSummer
+    - id: IS14ClothingUniformJumpsuitHosMilitia
+    - id: IS14ClothingUniformJumpskirtHosMilitia
+    - id: IS14ClothingEyesMilitiaGlasses
+    - id: IS14ClothingOuterHosMilitiaJacket
+    - id: IS14ClothingHeadMilitiaPilotka
+    - id: IS14ClothingNeckHosMilitiaCloak
+    - id: IS14ClothingBeltHosMilitia
+    - id: IS14ClothingUniformJumpsuitMilitiaCeremonial
+    - id: IS14ClothingHeadHatBlueMilitiaUshanka
+    - id: IS14ClothingHandsHosMilitiaGloves
+    - id: IS14ClothingShoesHosMilitiaBoots
+    - id: IS14ClothingHeadHosMilitiaCap
+    - id: IS14ClothingOuterHosMilitiaGreatcoat
 
 - type: entityTable
   id: IS14LockerFillHeadOfSecurityNoHardsuit
@@ -511,11 +511,11 @@
   id: IS14BridgeAssistantLockerFillClothes
   table: !type:AllSelector
     children:
-    - id: ClothingUniformJumpskirtIS14CommandSecretary
-    - id: ClothingUniformJumpsuitIS14CommandSecretary
-    - id: ClothingOuterIS14CommandSecretaryCoat
-    - id: ClothingHeadIS14CommandSecretaryCap
-    - id: ClothingOuterIS14CommandSecretaryGreatcoat
+    - id: IS14ClothingUniformJumpskirtCommandSecretary
+    - id: IS14ClothingUniformJumpsuitCommandSecretary
+    - id: IS14ClothingOuterCommandSecretaryCoat
+    - id: IS14ClothingHeadCommandSecretaryCap
+    - id: IS14ClothingOuterCommandSecretaryGreatcoat
 
 - type: entity
   id: IS14BridgeAssistantLockerFilled

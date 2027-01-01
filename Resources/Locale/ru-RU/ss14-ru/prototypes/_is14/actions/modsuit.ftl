@@ -1,8 +1,8 @@
-ent-ActionModsuitToggleDeploy = Развернуть МОД-костюм
+ent-IS14ActionModsuitToggleDeploy = Развернуть МОД-костюм
     .desc = Разворачивает или складывает все части костюма.
-ent-ActionModsuitToggleSeal = Загерметизировать МОД-костюм
+ent-IS14ActionModsuitToggleSeal = Загерметизировать МОД-костюм
     .desc = Последовательно герметизирует или расшивает надетые части костюма.
-ent-ActionModsuitOpenModules = Модули МОД-костюма
+ent-IS14ActionModsuitOpenModules = Модули МОД-костюма
     .desc = Вызывает кольцо модулей для быстрого переключения.
-ent-ActionModsuitOpenPanel = Панель МОД-костюма
+ent-IS14ActionModsuitOpenPanel = Панель МОД-костюма
     .desc = Открывает интерфейс костюма: заряд, обшивка, модули и их настройки.

@@ -31,19 +31,19 @@ public sealed partial class PetOverlordComponent : Component
     public PetOrderType CurrentOrder = PetOrderType.Follow;
 
     [DataField]
-    public EntProtoId StayAction = "ActionPetStay";
+    public EntProtoId StayAction = "IS14ActionPetStay";
 
     [DataField, AutoNetworkedField]
     public EntityUid? StayActionEntity;
 
     [DataField]
-    public EntProtoId AttackAction = "ActionPetAttack";
+    public EntProtoId AttackAction = "IS14ActionPetAttack";
 
     [DataField, AutoNetworkedField]
     public EntityUid? AttackActionEntity;
 
     [DataField]
-    public EntProtoId FollowAction = "ActionPetFollow";
+    public EntProtoId FollowAction = "IS14ActionPetFollow";
 
     [DataField, AutoNetworkedField]
     public EntityUid? FollowActionEntity;
@@ -61,7 +61,7 @@ public sealed partial class PetOverlordComponent : Component
 public sealed partial class PetMakeOverlordOnOpenComponent : Component
 {
     [DataField]
-    public EntProtoId PetToSpawn = "HoSDog";
+    public EntProtoId PetToSpawn = "IS14HoSDog";
 }
 
 [Serializable, NetSerializable]

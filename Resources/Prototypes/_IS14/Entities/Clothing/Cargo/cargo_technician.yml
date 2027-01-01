@@ -2,7 +2,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14CargoTechCap
+  id: IS14ClothingHeadCargoTechCap
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Cargo/CargoTechnician/cargo_tech_cap.rsi
@@ -11,8 +11,8 @@
     equippedState: equipped-HEAD
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14CargoTech
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitCargoTech
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Cargo/CargoTechnician/cargo_tech.rsi
@@ -22,8 +22,8 @@
       path: /Audio/Items/jumpsuit_equip.ogg
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14CargoTechVest
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitCargoTechVest
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Cargo/CargoTechnician/cargo_tech_vest.rsi

@@ -30,23 +30,23 @@
 - type: loadout
   id: IS14CaptainCap
   equipment:
-    head: ClothingHeadIS14CaptainCap
+    head: IS14ClothingHeadCaptainCap
 
 - type: loadout
   id: IS14CaptainCloak
   equipment:
-    neck: ClothingNeckIS14CaptainCloak
+    neck: IS14ClothingNeckCaptainCloak
 
 - type: loadout
   id: IS14CaptainFormal
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14CaptainFormal
+    jumpsuit: IS14ClothingUniformJumpsuitCaptainFormal
   groupBy: "jumpsuit"
 
 - type: loadout
   id: IS14CaptainGloves
   equipment:
-    gloves: ClothingHandsIS14CaptainGloves
+    gloves: IS14ClothingHandsCaptainGloves
 
 # ========================
 # Head of Personnel
@@ -55,13 +55,13 @@
 - type: loadout
   id: IS14CaptainJumpskirt
   equipment:
-    jumpsuit: ClothingUniformJumpskirtIS14Captain
+    jumpsuit: IS14ClothingUniformJumpskirtCaptain
   groupBy: "jumpskirt"
 
 - type: loadout
   id: IS14CaptainJumpsuit
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14Captain
+    jumpsuit: IS14ClothingUniformJumpsuitCaptain
   groupBy: "jumpsuit"
 
 - type: loadoutGroup

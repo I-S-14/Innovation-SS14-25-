@@ -1,7 +1,7 @@
 # ========================== Galaxy
 
 - type: entity
-  id: IS_CardStickerGalaxy
+  id: IS14CardStickerGalaxy
   name: galaxy card sticker
   parent: BaseItem
   description: Make your id card more cool!
@@ -22,7 +22,7 @@
 # ========================== Memento Ultionis
 
 - type: entity
-  id: IS_CardStickerMementoUltionis
+  id: IS14CardStickerMementoUltionis
   name: memento ultionis card sticker
   parent: BaseItem
   description: Make your id card more cool!
@@ -43,7 +43,7 @@
 # ========================== Skull
 
 - type: entity
-  id: IS_CardStickerSkull
+  id: IS14CardStickerSkull
   name: skull card sticker
   parent: BaseItem
   description: Make your id card more cool!
@@ -64,7 +64,7 @@
 # ========================== Syndicate
 
 - type: entity
-  id: IS_CardStickerSyndicate
+  id: IS14CardStickerSyndicate
   name: syndicate card sticker
   parent: BaseItem
   description: Make your id card more cool!
@@ -85,7 +85,7 @@
 # ========================== USSP
 
 - type: entity
-  id: IS_CardStickerUSSP
+  id: IS14CardStickerUSSP
   name: USSP card sticker
   parent: BaseItem
   description: Make your id card more cool!
@@ -106,7 +106,7 @@
 # ========================== Orange
 
 - type: entity
-  id: IS_CardStickerOrange
+  id: IS14CardStickerOrange
   name: orange card sticker
   parent: BaseItem
   description: Make your id card more cool!
@@ -127,7 +127,7 @@
 # ========================== Holo
 
 - type: entity
-  id: IS_CardStickerHolo
+  id: IS14CardStickerHolo
   name: holo card sticker
   parent: BaseItem
   description: Make your id card more cool!
@@ -148,7 +148,7 @@
 # ========================== Mashunist
 
 - type: entity
-  id: IS_CardStickerMashunist
+  id: IS14CardStickerMashunist
   name: mashunist card sticker
   parent: BaseItem
   description: Make your id card more cool!
@@ -169,7 +169,7 @@
 # ========================== Melon
 
 - type: entity
-  id: IS_CardStickerMelon
+  id: IS14CardStickerMelon
   name: melon card sticker
   parent: BaseItem
   description: Make your id card more cool!
@@ -190,7 +190,7 @@
 # ========================== MIA
 
 - type: entity
-  id: IS_CardStickerMIA
+  id: IS14CardStickerMIA
   name: MIA card sticker
   parent: BaseItem
   description: Make your id card more cool!
@@ -211,7 +211,7 @@
 # ========================== plasma
 
 - type: entity
-  id: IS_CardStickerPlasma
+  id: IS14CardStickerPlasma
   name: plasma card sticker
   parent: BaseItem
   description: Make your id card more cool!
@@ -232,7 +232,7 @@
 # ========================== plasma
 
 - type: entity
-  id: IS_CardStickerEmag
+  id: IS14CardStickerEmag
   name: emag card sticker
   parent: BaseItem
   description: Make your id card more cool!
@@ -251,8 +251,8 @@
     state: emag
 
 - type: entity
-  parent: IS_CardStickerGalaxy
-  id: IS_CardStickerRedStar
+  parent: IS14CardStickerGalaxy
+  id: IS14CardStickerRedStar
   name: animated card sticker
   components:
   - type: Sprite
@@ -268,8 +268,8 @@
     state: red_star
 
 - type: entity
-  parent: IS_CardStickerGalaxy
-  id: IS_CardStickerWhiteRabbit
+  parent: IS14CardStickerGalaxy
+  id: IS14CardStickerWhiteRabbit
   name: body armor card sticker
   components:
   - type: Sprite
@@ -285,8 +285,8 @@
     state: white_rabbit
 
 - type: entity
-  parent: IS_CardStickerGalaxy
-  id: IS_CardStickerBlackCreeper
+  parent: IS14CardStickerGalaxy
+  id: IS14CardStickerBlackCreeper
   name: black star card sticker
   components:
   - type: Sprite
@@ -302,8 +302,8 @@
     state: black_creeper
 
 - type: entity
-  parent: IS_CardStickerGalaxy
-  id: IS_CardStickerRedCreeper
+  parent: IS14CardStickerGalaxy
+  id: IS14CardStickerRedCreeper
   name: red and black card sticker
   components:
   - type: Sprite
@@ -319,8 +319,8 @@
     state: red_creeper
 
 - type: entity
-  parent: IS_CardStickerGalaxy
-  id: IS_CardStickerGreenCross
+  parent: IS14CardStickerGalaxy
+  id: IS14CardStickerGreenCross
   name: little plus card sticker
   components:
   - type: Sprite

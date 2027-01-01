@@ -1,8 +1,8 @@
 # senior militia clothing
 
 - type: entity
-  parent: ClothingOuterIS14Base
-  id: ClothingOuterIS14SeniorMilitiaFormalJacket
+  parent: IS14ClothingOuterBase
+  id: IS14ClothingOuterSeniorMilitiaFormalJacket
   components:
   - type: Sprite
     sprite: _IS14/Clothing/OuterClothing/Militia/SeniorMilitia/senior_militia_formal_jacket.rsi

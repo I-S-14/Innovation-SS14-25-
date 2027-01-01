@@ -3,7 +3,7 @@
 - type: loadout
   id: IS14ExpeditionerArmor
   equipment:
-    outerClothing: ClothingOuterIS14ExpeditionerArmor
+    outerClothing: IS14ClothingOuterExpeditionerArmor
 
 - type: loadout
   id: IS14ExpeditionerBackpack
@@ -13,7 +13,7 @@
 - type: loadout
   id: IS14ExpeditionerBeret
   equipment:
-    head: ClothingHeadIS14ExpeditionerBeret
+    head: IS14ClothingHeadExpeditionerBeret
 
 - type: loadout
   id: IS14ExpeditionerBoots
@@ -37,13 +37,13 @@
 - type: loadout
   id: IS14ExpeditionerJumpsuit
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14Expeditioner
+    jumpsuit: IS14ClothingUniformJumpsuitExpeditioner
   groupBy: "jumpsuit"
 
 - type: loadout
   id: IS14ExpeditionerRespirator
   equipment:
-    mask: ClothingMaskIS14ExpeditionerRespirator
+    mask: IS14ClothingMaskExpeditionerRespirator
 
 - type: loadout
   id: IS14ExpeditionerSalvageJumpskirt

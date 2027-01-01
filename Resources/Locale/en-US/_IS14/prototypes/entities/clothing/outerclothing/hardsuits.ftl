@@ -1,10 +1,10 @@
-ent-ClothingOuterHardsuitIS14Pilot = pilot hardsuit
+ent-IS14ClothingOuterHardsuitPilot = pilot hardsuit
     .desc = Extra pockets for flasks, by popular request of workers.
-ent-ClothingOuterHardsuitIS14Militia = militia hardsuit
+ent-IS14ClothingOuterHardsuitMilitia = militia hardsuit
     .desc = Standard suit for law enforcement near the facility, in zero-g and corporate events.
-ent-ClothingOuterHardsuitIS14LrrChief = LRR chief hardsuit
+ent-IS14ClothingOuterHardsuitLrrChief = LRR chief hardsuit
     .desc = Self-tightening straps, visually slims up to 20 kg.
-ent-ClothingOuterHardsuitIS14MedOfficer = medical officer hardsuit
+ent-IS14ClothingOuterHardsuitMedOfficer = medical officer hardsuit
     .desc = Soft pockets that keep medical tools intact.
-ent-ClothingOuterHardsuitIS14Hos = head of militia hardsuit
+ent-IS14ClothingOuterHardsuitHos = head of militia hardsuit
     .desc = For drill in zero-g and marches from facility to facility in open space.

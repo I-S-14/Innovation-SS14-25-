@@ -24,85 +24,85 @@
 
 - type: loadout
   id: IS_CardStickerGalaxy
-  dummyEntity: IS_CardStickerGalaxy
+  dummyEntity: IS14CardStickerGalaxy
   cardSticker: IS_CardStickerGalaxy
 
 - type: loadout
   id: IS_CardStickerMementoUltionis
-  dummyEntity: IS_CardStickerMementoUltionis
+  dummyEntity: IS14CardStickerMementoUltionis
   cardSticker: IS_CardStickerMementoUltionis
 
 - type: loadout
   id: IS_CardStickerSkull
-  dummyEntity: IS_CardStickerSkull
+  dummyEntity: IS14CardStickerSkull
   cardSticker: IS_CardStickerSkull
 
 - type: loadout
   id: IS_CardStickerSyndicate
-  dummyEntity: IS_CardStickerSyndicate
+  dummyEntity: IS14CardStickerSyndicate
   cardSticker: IS_CardStickerSyndicate
 
 - type: loadout
   id: IS_CardStickerUSSP
-  dummyEntity: IS_CardStickerUSSP
+  dummyEntity: IS14CardStickerUSSP
   cardSticker: IS_CardStickerUSSP
 
 - type: loadout
   id: IS_CardStickerOrange
-  dummyEntity: IS_CardStickerOrange
+  dummyEntity: IS14CardStickerOrange
   cardSticker: IS_CardStickerOrange
 
 - type: loadout
   id: IS_CardStickerHolo
-  dummyEntity: IS_CardStickerHolo
+  dummyEntity: IS14CardStickerHolo
   cardSticker: IS_CardStickerHolo
 
 - type: loadout
   id: IS_CardStickerMashunist
-  dummyEntity: IS_CardStickerMashunist
+  dummyEntity: IS14CardStickerMashunist
   cardSticker: IS_CardStickerMashunist
 
 - type: loadout
   id: IS_CardStickerMelon
-  dummyEntity: IS_CardStickerMelon
+  dummyEntity: IS14CardStickerMelon
   cardSticker: IS_CardStickerMelon
 
 - type: loadout
   id: IS_CardStickerMIA
-  dummyEntity: IS_CardStickerMIA
+  dummyEntity: IS14CardStickerMIA
   cardSticker: IS_CardStickerMIA
 
 - type: loadout
   id: IS_CardStickerPlasma
-  dummyEntity: IS_CardStickerPlasma
+  dummyEntity: IS14CardStickerPlasma
   cardSticker: IS_CardStickerPlasma
 
 - type: loadout
   id: IS_CardStickerEmag
-  dummyEntity: IS_CardStickerEmag
+  dummyEntity: IS14CardStickerEmag
   cardSticker: IS_CardStickerEmag
 
 - type: loadout
   id: IS_CardStickerRedStar
-  dummyEntity: IS_CardStickerRedStar
+  dummyEntity: IS14CardStickerRedStar
   cardSticker: IS_CardStickerRedStar
 
 - type: loadout
   id: IS_CardStickerWhiteRabbit
-  dummyEntity: IS_CardStickerWhiteRabbit
+  dummyEntity: IS14CardStickerWhiteRabbit
   cardSticker: IS_CardStickerWhiteRabbit
 
 - type: loadout
   id: IS_CardStickerBlackCreeper
-  dummyEntity: IS_CardStickerBlackCreeper
+  dummyEntity: IS14CardStickerBlackCreeper
   cardSticker: IS_CardStickerBlackCreeper
 
 - type: loadout
   id: IS_CardStickerRedCreeper
-  dummyEntity: IS_CardStickerRedCreeper
+  dummyEntity: IS14CardStickerRedCreeper
   cardSticker: IS_CardStickerRedCreeper
 
 - type: loadout
   id: IS_CardStickerGreenCross
-  dummyEntity: IS_CardStickerGreenCross
+  dummyEntity: IS14CardStickerGreenCross
   cardSticker: IS_CardStickerGreenCross

@@ -2,7 +2,7 @@
 
 - type: entity
   parent: ClothingBackpackSatchel
-  id: ClothingBackpackIS14ShoulderBagEngineering
+  id: IS14ClothingBackpackShoulderBagEngineering
   name: engineering shoulder bag
   description: As its owner's experience grows, so does its layer of metal.
   components:
@@ -15,7 +15,7 @@
 
 - type: entity
   parent: ClothingBackpackSatchelCaptain
-  id: ClothingBackpackIS14ShoulderBagCaptain
+  id: IS14ClothingBackpackShoulderBagCaptain
   name: captain's shoulder bag
   description: Tailored to the latest fashion and the captain's demands.
   components:
@@ -28,7 +28,7 @@
 
 - type: entity
   parent: [ClothingBackpackSatchel, BaseCommandContraband]
-  id: ClothingBackpackIS14ShoulderBagCommand
+  id: IS14ClothingBackpackShoulderBagCommand
   name: command shoulder bag
   description: A collector edition for command staff who have misplaced their personal bag.
   components:
@@ -41,7 +41,7 @@
 
 - type: entity
   parent: ClothingBackpackSatchel
-  id: ClothingBackpackIS14ShoulderBagMedical
+  id: IS14ClothingBackpackShoulderBagMedical
   name: medical shoulder bag
   description: Preserves ten percent of its contents when shaken vigorously.
   components:
@@ -54,7 +54,7 @@
 
 - type: entity
   parent: ClothingBackpackSatchelSecurity
-  id: ClothingBackpackIS14ShoulderBagMilitia
+  id: IS14ClothingBackpackShoulderBagMilitia
   name: militia shoulder bag
   description: Suitable for arrests, self-defense, or catapulting a felinid officer.
   components:
@@ -67,7 +67,7 @@
 
 - type: entity
   parent: ClothingBackpackSatchelBlueshield
-  id: ClothingBackpackIS14ShoulderBagMoko
+  id: IS14ClothingBackpackShoulderBagMoko
   name: MOKO shoulder bag
   description: Unlimited potential, an astronomical price, and a threat to anyone outside MOKO who tries to claim it.
   components:
@@ -80,7 +80,7 @@
 
 - type: entity
   parent: ClothingBackpackSatchel
-  id: ClothingBackpackIS14ShoulderBagScience
+  id: IS14ClothingBackpackShoulderBagScience
   name: science shoulder bag
   description: Everything is relative, says the embroidery inside. Compared to a pocket, this bag is spacious.
   components:
@@ -93,7 +93,7 @@
 
 - type: entity
   parent: ClothingBackpackSatchel
-  id: ClothingBackpackIS14ShoulderBagService
+  id: IS14ClothingBackpackShoulderBagService
   name: service shoulder bag
   description: An elegant bag that doubles as a tray, lunchbox, or carrier for crew shorter than 150 centimeters.
   components:
@@ -106,7 +106,7 @@
 
 - type: entity
   parent: ClothingBackpackSatchel
-  id: ClothingBackpackIS14ShoulderBagCargo
+  id: IS14ClothingBackpackShoulderBagCargo
   name: cargo shoulder bag
   description: Like a magician's hat, it can hold just about anything.
   components:
@@ -119,7 +119,7 @@
 
 - type: entity
   parent: ClothingBackpackSatchel
-  id: ClothingBackpackIS14ShoulderBagLaw
+  id: IS14ClothingBackpackShoulderBagLaw
   name: legal shoulder bag
   description: Has never seen anything heavier than a pen. A whole pen. Belonging to the victim.
   components:
@@ -132,7 +132,7 @@
 
 - type: entity
   parent: ClothingBackpackSatchel
-  id: ClothingBackpackIS14ShoulderBagRed
+  id: IS14ClothingBackpackShoulderBagRed
   name: red shoulder bag
   description: A lifesaver when bleeding, and a way to skip laundry day.
   components:
@@ -145,7 +145,7 @@
 
 - type: entity
   parent: ClothingBackpackSatchel
-  id: ClothingBackpackIS14ShoulderBagBlack
+  id: IS14ClothingBackpackShoulderBagBlack
   name: elegant black shoulder bag
   description: Elegantly warms in the sun, keeping its contents cozy.
   components:
@@ -158,7 +158,7 @@
 
 - type: entity
   parent: ClothingBackpackSatchel
-  id: ClothingBackpackIS14ShoulderBagBlackRed
+  id: IS14ClothingBackpackShoulderBagBlackRed
   name: black and red shoulder bag
   description: A secret meeting of the Ascension union declared black and red the finest color combination.
   components:

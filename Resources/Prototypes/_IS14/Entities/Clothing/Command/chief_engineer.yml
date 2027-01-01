@@ -2,7 +2,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14CeBeret
+  id: IS14ClothingHeadCeBeret
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Command/ChiefEngineer/ce_beret.rsi
@@ -11,7 +11,7 @@
 
 - type: entity
   parent: ClothingNeckBase
-  id: ClothingNeckIS14CeCloak
+  id: IS14ClothingNeckCeCloak
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Neck/Command/ChiefEngineer/ce_cloak.rsi
@@ -22,7 +22,7 @@
 
 - type: entity
   parent: ClothingNeckBase
-  id: ClothingNeckIS14CeFormalCloak
+  id: IS14ClothingNeckCeFormalCloak
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Neck/Command/ChiefEngineer/ce_formal_cloak.rsi
@@ -30,8 +30,8 @@
     sprite: _IS14/Clothing/Neck/Command/ChiefEngineer/ce_formal_cloak.rsi
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14Ce
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitCe
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Command/ChiefEngineer/ce.rsi
@@ -41,8 +41,8 @@
       path: /Audio/Items/jumpsuit_equip.ogg
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14CeWork
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitCeWork
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Command/ChiefEngineer/ce_work.rsi

@@ -11,48 +11,48 @@ card-sticker-memento-ultionis = легитимисты
 card-sticker-galaxy = Цдар-Дао
 card-sticker-emag = ЕМАГ
 
-ent-IS_CardStickerGalaxy = наклейка Цдар-Дао
+ent-IS14CardStickerGalaxy = наклейка Цдар-Дао
     .desc = Изображает сингулярность, освобожденную бравыми советскими инженерами.
-ent-IS_CardStickerMementoUltionis = наклейка «Легитимисты»
+ent-IS14CardStickerMementoUltionis = наклейка «Легитимисты»
     .desc = Придаёт поддельным айди большей аутентичности.
-ent-IS_CardStickerSkull = наклейка «Вольные люди»
+ent-IS14CardStickerSkull = наклейка «Вольные люди»
     .desc = напоминает смотрящим о правилах безопасности.
-ent-IS_CardStickerSyndicate = наклейка «Cybersun»
+ent-IS14CardStickerSyndicate = наклейка «Cybersun»
     .desc = С - социализм, союз и многие другие аналогии, связанные с этой буквой.
-ent-IS_CardStickerUSSP = наклейка «СССП»
+ent-IS14CardStickerUSSP = наклейка «СССП»
     .desc = Предлогает смотрящему найти третью “С”.
-ent-IS_CardStickerOrange = наклейка с апельсином
+ent-IS14CardStickerOrange = наклейка с апельсином
     .desc = Одноразовый стикер для айди-карт. Сделайте свои доступы модными!
-ent-IS_CardStickerHolo = голо-наклейка СССП
+ent-IS14CardStickerHolo = голо-наклейка СССП
     .desc = Одноразовый стикер для айди-карт. Сделайте свои доступы модными!
-ent-IS_CardStickerMashunist = наклейка "Машьюнисты"
+ent-IS14CardStickerMashunist = наклейка "Машьюнисты"
     .desc = Одноразовый стикер для айди-карт. Сделайте свои доступы модными!
-ent-IS_CardStickerMelon = наклейка с арбузом
+ent-IS14CardStickerMelon = наклейка с арбузом
     .desc = Одноразовый стикер для айди-карт. Сделайте свои доступы модными!
-ent-IS_CardStickerMIA = наклейка "Militarum intergalactic aggregator"
+ent-IS14CardStickerMIA = наклейка "Militarum intergalactic aggregator"
     .desc = Одноразовый стикер для айди-карт. Сделайте свои доступы модными!
-ent-IS_CardStickerPlasma = наклейка "СовПлазма"
+ent-IS14CardStickerPlasma = наклейка "СовПлазма"
     .desc = Одноразовый стикер для айди-карт. Сделайте свои доступы модными!
-ent-IS_CardStickerEmag = наклейка "ЕМАГ"
+ent-IS14CardStickerEmag = наклейка "ЕМАГ"
     .desc = Одноразовый стикер для айди-карт. Сделайте свои доступы модными!
 
 card-sticker-red-star = Пульс революции
-ent-IS_CardStickerRedStar = наклейка «Пульс революции»
+ent-IS14CardStickerRedStar = наклейка «Пульс революции»
     .desc = Красная звезда мерцает в такт светлому будущему. Одноразовая наклейка для айди-карты.
 
 card-sticker-white-rabbit = Бронежилет
-ent-IS_CardStickerWhiteRabbit = наклейка «Бронежилет»
+ent-IS14CardStickerWhiteRabbit = наклейка «Бронежилет»
     .desc = Выдается за выслугу лет работникам МВД или за деньги людям, сочувствующим сотрудникам МВД.
 
 card-sticker-black-creeper = Черная звезда
-ent-IS_CardStickerBlackCreeper = наклейка «Черная звезда»
+ent-IS14CardStickerBlackCreeper = наклейка «Черная звезда»
     .desc = Из-за обильного использования наклейки “АнимированнаЯ”, фотоэлементы стерлись и теперь на
         наклейке есть только нищенская чёрная звезда.
 
 card-sticker-red-creeper = Красно-черная
-ent-IS_CardStickerRedCreeper = наклейка «Красно-черная»
+ent-IS14CardStickerRedCreeper = наклейка «Красно-черная»
     .desc = Даже то, что красный с черным хорошо сочетаются, на спасает от нищенства затёртую черную звезду.
 
 card-sticker-green-cross = Зелёный крест
-ent-IS_CardStickerGreenCross = наклейка «Зелёный крест»
+ent-IS14CardStickerGreenCross = наклейка «Зелёный крест»
     .desc = Собран из нарезаных фантиков из под мятных конфет. Медицинского образования владельцу не добавляет.

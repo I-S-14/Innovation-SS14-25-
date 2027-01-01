@@ -2,7 +2,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14IVKBeret
+  id: IS14ClothingHeadIVKBeret
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Minust/Ivk/ivk_beret.rsi
@@ -12,7 +12,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14IVKCap
+  id: IS14ClothingHeadIVKCap
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Minust/Ivk/ivk_cap.rsi
@@ -21,8 +21,8 @@
     equippedState: equipped-HEAD
 
 - type: entity
-  parent: ClothingOuterIS14Base
-  id: ClothingOuterIS14IVKShinel
+  parent: IS14ClothingOuterBase
+  id: IS14ClothingOuterIVKShinel
   components:
   - type: Sprite
     sprite: _IS14/Clothing/OuterClothing/Minust/Ivk/ivk_shinel.rsi
@@ -31,7 +31,7 @@
 
 - type: entity
   parent: ClothingOuterBase
-  id: ClothingOuterIS14IVKVest
+  id: IS14ClothingOuterIVKVest
   components:
   - type: Sprite
     sprite: _IS14/Clothing/OuterClothing/Minust/Ivk/ivk_vest.rsi
@@ -66,8 +66,8 @@
     knockdownTimeDelta: -2.5
 
 - type: entity
-  parent: ClothingUniformJumpskirtIS14Base
-  id: ClothingUniformJumpskirtIS14IVK
+  parent: IS14ClothingUniformJumpskirtBase
+  id: IS14ClothingUniformJumpskirtIVK
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Minust/Ivk/ivk.rsi

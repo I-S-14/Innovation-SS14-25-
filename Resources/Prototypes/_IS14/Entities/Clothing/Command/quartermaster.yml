@@ -2,7 +2,7 @@
 
 - type: entity
   parent: ClothingBeltStorageBase
-  id: ClothingBeltIS14Qm
+  id: IS14ClothingBeltQm
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Belt/Command/Quartermaster/qm_belt.rsi
@@ -11,7 +11,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14QmCap
+  id: IS14ClothingHeadQmCap
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Command/Quartermaster/qm_cap.rsi
@@ -20,7 +20,7 @@
 
 - type: entity
   parent: ClothingNeckBase
-  id: ClothingNeckIS14QmCloak
+  id: IS14ClothingNeckQmCloak
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Neck/Command/Quartermaster/qm_cloak.rsi
@@ -30,8 +30,8 @@
     stealGroup: [HeadCloak]
 
 - type: entity
-  parent: ClothingOuterIS14Base
-  id: ClothingOuterIS14QmGreatcoat
+  parent: IS14ClothingOuterBase
+  id: IS14ClothingOuterQmGreatcoat
   components:
   - type: Sprite
     sprite: _IS14/Clothing/OuterClothing/Command/Quartermaster/qm_greatcoat.rsi
@@ -39,8 +39,8 @@
     sprite: _IS14/Clothing/OuterClothing/Command/Quartermaster/qm_greatcoat.rsi
 
 - type: entity
-  parent: ClothingUniformJumpskirtIS14Base
-  id: ClothingUniformJumpskirtIS14Qm
+  parent: IS14ClothingUniformJumpskirtBase
+  id: IS14ClothingUniformJumpskirtQm
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Command/Quartermaster/qm_skirt.rsi
@@ -50,8 +50,8 @@
       path: /Audio/Items/jumpsuit_equip.ogg
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14Qm
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitQm
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Command/Quartermaster/qm.rsi

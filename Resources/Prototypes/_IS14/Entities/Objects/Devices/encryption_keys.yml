@@ -1,6 +1,6 @@
 - type: entity
   parent: EncryptionKeyStationMaster
-  id: EncryptionKeyIS14Captain
+  id: IS14EncryptionKeyCaptain
   name: captain encryption key
   description: Intended for communication within command.
   components:
@@ -26,7 +26,7 @@
 
 - type: entity
   parent: EncryptionKeyEngineering
-  id: EncryptionKeyIS14Engineering
+  id: IS14EncryptionKeyEngineering
   name: engineering encryption key
   description: Includes a translator from profanity into Galactic Common.
   components:
@@ -44,7 +44,7 @@
 
 - type: entity
   parent: EncryptionKeyCommand
-  id: EncryptionKeyIS14Command
+  id: IS14EncryptionKeyCommand
   name: command encryption key
   description: Intended for communication within command, unlike the captain's version.
   components:
@@ -62,7 +62,7 @@
 
 - type: entity
   parent: EncryptionKeySecurity
-  id: EncryptionKeyIS14Militia
+  id: IS14EncryptionKeyMilitia
   name: militia encryption key
   description: Veterans engrave icons, domes and other symbols on these keys.
   components:
@@ -80,7 +80,7 @@
 
 - type: entity
   parent: EncryptionKeyCargo
-  id: EncryptionKeyIS14Supply
+  id: IS14EncryptionKeySupply
   name: expedition and supply encryption key
   description: Gets reception even in the parking lot.
   components:
@@ -98,7 +98,7 @@
 
 - type: entity
   parent: EncryptionKeyMedical
-  id: EncryptionKeyIS14Medical
+  id: IS14EncryptionKeyMedical
   name: medical encryption key
   description: Noticeably soaked in ethyl alcohol.
   components:
@@ -116,7 +116,7 @@
 
 - type: entity
   parent: EncryptionKeyScience
-  id: EncryptionKeyIS14Science
+  id: IS14EncryptionKeyScience
   name: research center encryption key
   description: Made on site, with reception limited to the site as well.
   components:
@@ -134,7 +134,7 @@
 
 - type: entity
   parent: EncryptionKeyCommon
-  id: EncryptionKeyIS14Common
+  id: IS14EncryptionKeyCommon
   name: common encryption key
   description: Supplies the wearer's communicator with an endless stream of useless information.
   components:
@@ -152,7 +152,7 @@
 
 - type: entity
   parent: EncryptionKeyService
-  id: EncryptionKeyIS14Service
+  id: IS14EncryptionKeyService
   name: service encryption key
   description: Transmits rumors at the speed of sound.
   components:
@@ -170,7 +170,7 @@
 
 - type: entity
   parent: EncryptionKeyCentCom
-  id: EncryptionKeyIS14MOKO
+  id: IS14EncryptionKeyMOKO
   name: MOKO encryption key
   description: Can listen in on any staff frequency.
   components:
@@ -198,7 +198,7 @@
 
 - type: entity
   parent: EncryptionKeyLegal
-  id: EncryptionKeyIS14Legal
+  id: IS14EncryptionKeyLegal
   name: legal department encryption key
   description: Lets the judge, lawyer and IVK discuss their salaries.
   components:

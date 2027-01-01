@@ -23,12 +23,12 @@
 - type: loadout
   id: IS14SeniorMilitiaFormalJacket
   equipment:
-    outerClothing: ClothingOuterIS14SeniorMilitiaFormalJacket
+    outerClothing: IS14ClothingOuterSeniorMilitiaFormalJacket
 
 - type: loadout
   id: IS14SeniorMilitiaMilitiaBoots
   equipment:
-    shoes: ClothingShoesIS14MilitiaBoots
+    shoes: IS14ClothingShoesMilitiaBoots
 
 - type: loadout
   id: IS14SeniorMilitiaSatchel

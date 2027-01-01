@@ -18,17 +18,17 @@
 - type: loadout
   id: IS14HopBeret
   equipment:
-    head: ClothingHeadIS14HopBeret
+    head: IS14ClothingHeadHopBeret
 
 - type: loadout
   id: IS14HopCap
   equipment:
-    head: ClothingHeadIS14HopCap
+    head: IS14ClothingHeadHopCap
 
 - type: loadout
   id: IS14HopCloak
   equipment:
-    neck: ClothingNeckIS14HopCloak
+    neck: IS14ClothingNeckHopCloak
 
 # ========================
 # Chief Medical Officer
@@ -37,13 +37,13 @@
 - type: loadout
   id: IS14HopFormal
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14HopFormal
+    jumpsuit: IS14ClothingUniformJumpsuitHopFormal
   groupBy: "jumpsuit"
 
 - type: loadout
   id: IS14HopJumpsuit
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14Hop
+    jumpsuit: IS14ClothingUniformJumpsuitHop
   groupBy: "jumpsuit"
 
 - type: loadout

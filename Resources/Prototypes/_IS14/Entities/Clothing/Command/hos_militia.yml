@@ -2,7 +2,7 @@
 
 - type: entity
   parent: ClothingBeltSecurityWebbing
-  id: ClothingBeltIS14HosMilitia
+  id: IS14ClothingBeltHosMilitia
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Belt/Command/HosMilitia/hos_militia_belt.rsi
@@ -11,7 +11,7 @@
 
 - type: entity
   parent: ClothingHandsBase
-  id: ClothingHandsIS14HosMilitiaGloves
+  id: IS14ClothingHandsHosMilitiaGloves
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Hands/Command/HosMilitia/hos_militia_gloves.rsi
@@ -22,7 +22,7 @@
 
 - type: entity
   parent: ClothingHeadHardsuitWithLightBase
-  id: ClothingHeadHelmetIS14Hos
+  id: IS14ClothingHeadHelmetHos
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Militia/HosMilitia/hos_helmet.rsi
@@ -31,7 +31,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14HosBeret
+  id: IS14ClothingHeadHosBeret
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Militia/HosMilitia/hos_beret.rsi
@@ -41,7 +41,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14HosMilitiaBeret
+  id: IS14ClothingHeadHosMilitiaBeret
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Command/HosMilitia/hos_militia_beret.rsi
@@ -50,7 +50,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14HosMilitiaCap
+  id: IS14ClothingHeadHosMilitiaCap
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Command/HosMilitia/hos_militia_cap.rsi
@@ -59,7 +59,7 @@
 
 - type: entity
   parent: ClothingNeckBase
-  id: ClothingNeckIS14HosMilitiaCloak
+  id: IS14ClothingNeckHosMilitiaCloak
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Neck/Command/HosMilitia/hos_militia_cloak.rsi
@@ -70,7 +70,7 @@
 
 - type: entity
   parent: ClothingOuterHardsuitBase
-  id: ClothingOuterHardsuitIS14Hos
+  id: IS14ClothingOuterHardsuitHos
   components:
   - type: Sprite
     sprite: _IS14/Clothing/OuterClothing/Militia/HosMilitia/hos_suit.rsi
@@ -107,11 +107,11 @@
     damageCoefficient: 0.6
   - type: ToggleableClothing
     clothingPrototypes:
-      head: ClothingHeadHelmetIS14Hos
+      head: IS14ClothingHeadHelmetHos
 
 - type: entity
-  parent: ClothingOuterIS14Base
-  id: ClothingOuterIS14HosMilitiaGreatcoat
+  parent: IS14ClothingOuterBase
+  id: IS14ClothingOuterHosMilitiaGreatcoat
   components:
   - type: Sprite
     sprite: _IS14/Clothing/OuterClothing/Command/HosMilitia/hos_militia_greatcoat.rsi
@@ -119,8 +119,8 @@
     sprite: _IS14/Clothing/OuterClothing/Command/HosMilitia/hos_militia_greatcoat.rsi
 
 - type: entity
-  parent: ClothingOuterIS14Base
-  id: ClothingOuterIS14HosMilitiaJacket
+  parent: IS14ClothingOuterBase
+  id: IS14ClothingOuterHosMilitiaJacket
   components:
   - type: Sprite
     sprite: _IS14/Clothing/OuterClothing/Command/HosMilitia/hos_militia_jacket.rsi
@@ -129,7 +129,7 @@
 
 - type: entity
   parent: ClothingShoesBaseButcherable
-  id: ClothingShoesIS14HosMilitiaBoots
+  id: IS14ClothingShoesHosMilitiaBoots
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Shoes/Command/HosMilitia/hos_militia_boots.rsi
@@ -139,8 +139,8 @@
     modifier: 0.5
 
 - type: entity
-  parent: ClothingUniformJumpskirtIS14Base
-  id: ClothingUniformJumpskirtIS14HosMilitia
+  parent: IS14ClothingUniformJumpskirtBase
+  id: IS14ClothingUniformJumpskirtHosMilitia
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Command/HosMilitia/hos_militia_skirt.rsi
@@ -150,8 +150,8 @@
       path: /Audio/Items/jumpsuit_equip.ogg
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14HosMilitia
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitHosMilitia
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Command/HosMilitia/hos_militia.rsi
