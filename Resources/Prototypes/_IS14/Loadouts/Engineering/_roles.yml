@@ -10,9 +10,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - ChiefEngineerEnvirohelm
-  - ChiefEngineerEnvirosuit
-  - ChiefEngineerEnvirogloves
   - IS14StationEngineerBackpack
   - IS14CeJumpsuit
   - IS14CeHead
@@ -39,9 +36,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - AtmosEnvirohelm
-  - AtmosEnvirosuit
-  - AtmosEnvirogloves
 
 - type: roleLoadout
   id: JobStationEngineer
@@ -53,9 +47,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - StationEngineerEnvirohelm
-  - StationEngineerEnvirosuit
-  - StationEngineerEnvirogloves
 
 - type: roleLoadout
   id: JobTechnicalAssistant
@@ -67,6 +58,3 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - TechnicalAssistantEnvirohelm
-  - TechnicalAssistantEnvirosuit
-  - TechnicalAssistantEnvirogloves

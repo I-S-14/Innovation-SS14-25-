@@ -11,9 +11,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - HoPEnvirohelm
-  - HoPEnvirosuit
-  - HoPEnvirogloves
   - IS14HoPGloves
   - IS14HoPBackpack
   - IS14HopJumpsuit
@@ -32,9 +29,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - ChefEnvirohelm
-  - ChefEnvirosuit
-  - ChefEnvirogloves
 
 - type: roleLoadout
   id: JobBotanist
@@ -47,9 +41,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - BotanistEnvirohelm
-  - BotanistEnvirosuit
-  - BotanistEnvirogloves
 
 - type: roleLoadout
   id: JobBartender
@@ -62,9 +53,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - BartenderEnvirohelm
-  - BartenderEnvirosuit
-  - BartenderEnvirogloves
 
 - type: roleLoadout
   id: JobServiceWorker
@@ -77,9 +65,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - ServiceWorkerEnvirohelm
-  - ServiceWorkerEnvirosuit
-  - ServiceWorkerEnvirogloves
 
 - type: roleLoadout
   id: JobJanitor
@@ -93,9 +78,6 @@
   - JanitorJobTrinkets
   - Animals
   - GroupSpeciesBreathTool
-  - JanitorEnvirohelm
-  - JanitorEnvirosuit
-  - JanitorEnvirogloves
 
 - type: roleLoadout
   id: JobLibrarian
@@ -108,9 +90,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - LibrarianEnvirohelm
-  - LibrarianEnvirosuit
-  - LibrarianEnvirogloves
 
 - type: roleLoadout
   id: JobChaplain
@@ -124,9 +103,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - ChaplainEnvirohelm
-  - ChaplainEnvirosuit
-  - ChaplainEnvirogloves
 
 - type: roleLoadout
   id: JobChurchServant
@@ -149,9 +125,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - ReporterEnvirohelm
-  - ReporterEnvirosuit
-  - ReporterEnvirogloves
 
 - type: roleLoadout
   id: JobMusician
@@ -165,9 +138,6 @@
   - Instruments
   - Animals
   - GroupSpeciesBreathTool
-  - MusicianEnvirohelm
-  - MusicianEnvirosuit
-  - MusicianEnvirogloves
 
 - type: roleLoadout
   id: JobClown
@@ -180,9 +150,6 @@
   - SurvivalClown
   - Trinkets
   - Animals
-  - ClownEnvirohelm
-  - ClownEnvirosuit
-  - ClownEnvirogloves
 
 - type: roleLoadout
   id: JobMime
@@ -195,9 +162,6 @@
   - SurvivalMime
   - Trinkets
   - Animals
-  - MimeEnvirohelm
-  - MimeEnvirosuit
-  - MimeEnvirogloves
   - IS14MimeGloves
 
 - type: roleLoadout
@@ -211,6 +175,3 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - AssistantEnvirohelm
-  - AssistantEnvirosuit
-  - AssistantEnvirogloves
