@@ -11,9 +11,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - ResearchDirectorEnvirosuit
-  - ResearchDirectorEnvirohelm
-  - ResearchDirectorEnvirogloves
   - IS14ScientistBackpack
   - IS14RdJumpsuit
   - IS14RdHead
@@ -41,9 +38,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - ScientistEnvirohelm
-  - ScientistEnvirosuit
-  - ScientistEnvirogloves
 
 - type: roleLoadout
   id: JobRoboticist
@@ -63,9 +57,6 @@
   - Survival
   - Trinkets
   - GroupSpeciesBreathTool
-  - ScientistEnvirohelm
-  - ScientistEnvirosuit
-  - ScientistEnvirogloves
 
 - type: roleLoadout
   id: JobResearchAssistant
@@ -78,6 +69,3 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - ResearchAssistantEnvirohelm
-  - ResearchAssistantEnvirosuit
-  - ResearchAssistantEnvirogloves

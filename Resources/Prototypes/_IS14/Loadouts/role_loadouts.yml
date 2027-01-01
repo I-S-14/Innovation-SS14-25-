@@ -11,9 +11,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - LawyerEnvirohelm
-  - LawyerEnvirosuit
-  - LawyerEnvirogloves
 - type: roleLoadout
   id: JobHeadOfSecurity
   groups:
@@ -24,9 +21,6 @@
   - HeadofSecurityJobTrinkets
   - Animals
   - GroupSpeciesBreathToolSecurity
-  - HeadofSecurityEnvirohelm
-  - HeadofSecurityEnvirosuit
-  - HeadofSecurityEnvirogloves
   - HeadofSecurityGloves
 - type: roleLoadout
   id: JobWarden
@@ -38,9 +32,6 @@
   - WardenJobTrinkets
   - Animals
   - GroupSpeciesBreathToolSecurity
-  - WardenEnvirohelm
-  - WardenEnvirosuit
-  - WardenEnvirogloves
 - type: roleLoadout
   id: JobSecurityOfficer
   groups:
@@ -51,9 +42,6 @@
   - SecurityJobTrinkets
   - Animals
   - GroupSpeciesBreathToolSecurity
-  - SecurityOfficerEnvirohelm
-  - SecurityOfficerEnvirosuit
-  - SecurityOfficerEnvirogloves
 - type: roleLoadout
   id: JobDetective
   groups:
@@ -64,9 +52,6 @@
   - DetectiveJobTrinkets
   - Animals
   - GroupSpeciesBreathToolSecurity
-  - DetectiveEnvirohelm
-  - DetectiveEnvirosuit
-  - DetectiveEnvirogloves
   - DetectiveGloves
 - type: roleLoadout
   id: JobSecurityCadet
@@ -77,9 +62,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathToolSecurity
-  - SecurityCadetEnvirohelm
-  - SecurityCadetEnvirosuit
-  - SecurityCadetEnvirogloves
 - type: roleLoadout
   id: JobZookeeper
   groups:
@@ -92,9 +74,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - ZookeeperEnvirohelm
-  - ZookeeperEnvirosuit
-  - ZookeeperEnvirogloves
 - type: roleLoadout
   id: JobBoxer
   groups:
@@ -106,8 +85,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - BoxerEnvirohelm
-  - BoxerEnvirosuit
 - type: roleLoadout
   id: RoleSurvivalVoxSupport
   groups:

@@ -11,9 +11,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathToolMedical
-  - ChiefMedicalOfficerEnvirohelm
-  - ChiefMedicalOfficerEnvirosuit
-  - ChiefMedicalOfficerEnvirogloves
   - IS14MedicalBackpack
   - IS14CmoJumpsuit
   - IS14CmoHead
@@ -42,9 +39,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathToolMedical
-  - ChemistEnvirohelm
-  - ChemistEnvirosuit
-  - ChemistEnvirogloves
 
 - type: roleLoadout
   id: JobMedicalDoctor
@@ -57,9 +51,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathToolMedical
-  - MedicalDoctorEnvirohelm
-  - MedicalDoctorEnvirosuit
-  - MedicalDoctorEnvirogloves
 
 - type: roleLoadout
   id: JobParamedic
@@ -72,9 +63,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathToolMedical
-  - ParamedicEnvirohelm
-  - ParamedicEnvirosuit
-  - ParamedicEnvirogloves
 
 - type: roleLoadout
   id: JobPsychologist
@@ -87,9 +75,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathTool
-  - PsychologistEnvirohelm
-  - PsychologistEnvirosuit
-  - PsychologistEnvirogloves
 
 - type: roleLoadout
   id: JobMedicalIntern
@@ -102,6 +87,3 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathToolMedical
-  - MedicalInternEnvirohelm
-  - MedicalInternEnvirosuit
-  - MedicalInternEnvirogloves

@@ -19,10 +19,9 @@
   - Animals
   - GroupSpeciesBreathTool
   - Survival
-  # Goobstation - EE Plasmeme Change.
-  - NanotrasenRepresentativeEnvirohelm
-  - NanotrasenRepresentativeEnvirosuit
-  - NanotrasenRepresentativeEnvirogloves
+  # IS14-change start
+  # Plasmaman gear disabled.
+  # IS14-change end
 
 # IS14-edit: this role loadout now lives in Resources/Prototypes/_IS14/Loadouts
 #- type: roleLoadout
@@ -64,10 +63,9 @@
   - Animals
   - GroupSpeciesBreathTool
   - Survival
-  # Goobstation - EE Plasmeme Change.
-  - CentComOfficerEnvirohelm
-  - CentComOfficerEnvirosuit
-  - CentComOfficerEnvirogloves
+  # IS14-change start
+  # Plasmaman gear disabled.
+  # IS14-change end
 
 - type: roleLoadout
   id: RoleSurvivalNukieHonkops
@@ -120,10 +118,9 @@
   - BrigmedicJobTrinkets
   - Animals
   - GroupSpeciesBreathToolSecurity
-  # Goobstation - EE Plasmeme Change.
-  - BrigmedicEnvirohelm
-  - BrigmedicEnvirosuit
-  - BrigmedicEnvirogloves
+  # IS14-change start
+  # Plasmaman gear disabled.
+  # IS14-change end
 
 - type: roleLoadout
   id: JobRadioHost
@@ -139,9 +136,9 @@
   - GroupSpeciesBreathTool
 # - Glasses # CorvaxGoob-loadouts: replaced on a RadiohostGlasses loadout
   - GroupTankHarness
-  - ServiceWorkerEnvirohelm
-  - ServiceWorkerEnvirosuit
-  - ServiceWorkerEnvirogloves
+  # IS14-change start
+  # Plasmaman gear disabled.
+  # IS14-change end
 
 # gives plasmaman a plasma breathing tank
 # other species get nothing
@@ -192,6 +189,6 @@
    - SurvivalMedical
    - Trinkets
    - GroupSpeciesBreathToolMedical
-   - VirologyEnvirohelm
-   - VirologyEnvirosuit
-   - VirologyEnvirogloves
+  # IS14-change start
+  # Plasmaman gear disabled.
+  # IS14-change end

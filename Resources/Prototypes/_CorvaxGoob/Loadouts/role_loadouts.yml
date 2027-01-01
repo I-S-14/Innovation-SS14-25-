@@ -27,9 +27,9 @@
   - Animals
   - SurvivalMedical
   - GroupSpeciesBreathToolMedical
-  - MedicalDoctorEnvirohelm
-  - MedicalDoctorEnvirosuit
-  - MedicalDoctorEnvirogloves
+  # IS14-change start
+  # Plasmaman gear disabled.
+  # IS14-change end
 
 - type: roleLoadout
   id: JobWardenHelper
@@ -48,9 +48,9 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathToolSecurity
-  - WardenEnvirohelm
-  - WardenEnvirosuit
-  - WardenEnvirogloves
+  # IS14-change start
+  # Plasmaman gear disabled.
+  # IS14-change end
 
 - type: roleLoadout
   id: JobPilot
@@ -69,6 +69,6 @@
   - Trinkets
   - Animals
   - GroupSpeciesBreathToolSecurity
-  - SecurityOfficerEnvirohelm
-  - SecurityOfficerEnvirosuit
-  - SecurityOfficerEnvirogloves
+  # IS14-change start
+  # Plasmaman gear disabled.
+  # IS14-change end

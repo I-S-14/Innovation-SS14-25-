@@ -1,7 +1,9 @@
 - type: species
   id: Plasmaman
   name: species-name-plasmaman
-  roundStart: true
+  # IS14-change start
+  roundStart: false
+  # IS14-change end
   prototype: MobPlasmaman
   sprites: MobPlasmamanSprites
   defaultSkinTone: "#a349a4"
