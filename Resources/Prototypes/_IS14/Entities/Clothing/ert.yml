@@ -1,5 +1,5 @@
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
+  parent: IS14ClothingUniformJumpsuitBase
   id: ClothingUniformJumpsuitIS14ERTYellow
   components:
   - type: Sprite
@@ -17,7 +17,7 @@
     sprite: _IS14/Clothing/Head/ERT/yellow_cap.rsi
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
+  parent: IS14ClothingUniformJumpsuitBase
   id: ClothingUniformJumpsuitIS14ERTGreen
   components:
   - type: Sprite
@@ -35,7 +35,7 @@
     sprite: _IS14/Clothing/Head/ERT/green_cap.rsi
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
+  parent: IS14ClothingUniformJumpsuitBase
   id: ClothingUniformJumpsuitIS14ERTRed
   components:
   - type: Sprite
@@ -53,7 +53,7 @@
     sprite: _IS14/Clothing/Head/ERT/red_cap.rsi
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
+  parent: IS14ClothingUniformJumpsuitBase
   id: ClothingUniformJumpsuitIS14ERTOrange
   components:
   - type: Sprite
