@@ -3,7 +3,7 @@
 - type: entity
   abstract: true
   parent: ClothingOuterBase
-  id: ClothingOuterIS14Base
+  id: IS14ClothingOuterBase
   components:
   - type: EmitSoundOnPickup
     sound:
@@ -19,7 +19,7 @@
 - type: entity
   abstract: true
   parent: ClothingOuterStorageBase
-  id: ClothingOuterIS14LabCoatBase
+  id: IS14ClothingOuterLabCoatBase
   components:
   - type: Armor
     coverage:
@@ -35,7 +35,7 @@
 - type: entity
   abstract: true
   parent: ClothingUniformSkirtBase
-  id: ClothingUniformJumpskirtIS14Base
+  id: IS14ClothingUniformJumpskirtBase
   components:
   - type: EmitSoundOnPickup
     sound:
@@ -56,7 +56,7 @@
 - type: entity
   abstract: true
   parent: ClothingUniformBase
-  id: ClothingUniformJumpsuitIS14Base
+  id: IS14ClothingUniformJumpsuitBase
   components:
   - type: EmitSoundOnPickup
     sound:
@@ -76,8 +76,8 @@
 
 - type: entity
   abstract: true
-  parent: [ClothingOuterIS14Base, BaseFoldable]
-  id: ClothingOuterIS14FoldableBase
+  parent: [IS14ClothingOuterBase, BaseFoldable]
+  id: IS14ClothingOuterFoldableBase
   components:
   - type: Appearance
   - type: Foldable

@@ -1,8 +1,8 @@
 # lawyer clothing
 
 - type: entity
-  parent: ClothingUniformJumpskirtIS14Base
-  id: ClothingUniformJumpskirtIS14Lawyer
+  parent: IS14ClothingUniformJumpskirtBase
+  id: IS14ClothingUniformJumpskirtLawyer
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Minust/Lawyer/lawyer_skirt.rsi
@@ -12,8 +12,8 @@
       path: /Audio/Items/jumpsuit_equip.ogg
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14Lawyer
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitLawyer
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Minust/Lawyer/lawyer.rsi

@@ -3,17 +3,17 @@
 - type: loadout
   id: IS14CeBeret
   equipment:
-    head: ClothingHeadIS14CeBeret
+    head: IS14ClothingHeadCeBeret
 
 - type: loadout
   id: IS14CeCloak
   equipment:
-    neck: ClothingNeckIS14CeCloak
+    neck: IS14ClothingNeckCeCloak
 
 - type: loadout
   id: IS14CeFormalCloak
   equipment:
-    neck: ClothingNeckIS14CeFormalCloak
+    neck: IS14ClothingNeckCeFormalCloak
 
 # ========================
 # Quartermaster (ESO chief)
@@ -22,13 +22,13 @@
 - type: loadout
   id: IS14CeJumpsuit
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14Ce
+    jumpsuit: IS14ClothingUniformJumpsuitCe
   groupBy: "jumpsuit"
 
 - type: loadout
   id: IS14CeWorkJumpsuit
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14CeWork
+    jumpsuit: IS14ClothingUniformJumpsuitCeWork
   groupBy: "jumpsuit"
 
 - type: loadout

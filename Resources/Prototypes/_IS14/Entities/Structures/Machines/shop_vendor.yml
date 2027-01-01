@@ -1,6 +1,6 @@
 # IS14: preserve common vendor features without regular vending inventory on the points shop.
 - type: entity
-  id: BaseIS14ShopVendingMachine
+  id: IS14BaseShopVendingMachine
   parent: BaseVendingMachine
   abstract: true
   components:

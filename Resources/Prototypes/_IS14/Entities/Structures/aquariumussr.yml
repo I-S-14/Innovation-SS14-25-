@@ -1,5 +1,5 @@
 - type: entity
-  id: Aquariumussr
+  id: IS14Aquariumussr
   parent: BaseStructureDynamic
   name: aquarium
   description: aquarium and fish

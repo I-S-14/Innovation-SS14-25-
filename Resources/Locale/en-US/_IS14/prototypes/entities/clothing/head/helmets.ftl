@@ -1,4 +1,4 @@
-ent-ClothingHeadIS14AssaultHelmetGreen = assault helmet (green)
+ent-IS14ClothingHeadAssaultHelmetGreen = assault helmet (green)
     .desc = Can be used as a battering ram when no ram is available.
-ent-ClothingHeadIS14AssaultHelmetBlue = assault helmet (blue)
+ent-IS14ClothingHeadAssaultHelmetBlue = assault helmet (blue)
     .desc = Cannot be used as a battering ram when no ram is available.

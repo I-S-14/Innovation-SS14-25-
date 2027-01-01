@@ -1,5 +1,5 @@
 - type: entity
-  id: PetCarrierHoSDog
+  id: IS14PetCarrierHoSDog
   name: pet carrier
   description: Allows large animals to be carried comfortably. It smells vaguely of toilet water and explosives.
   parent: BaseItem

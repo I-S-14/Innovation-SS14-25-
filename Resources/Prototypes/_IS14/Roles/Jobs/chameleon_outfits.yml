@@ -7,103 +7,103 @@
   job: JobHosMilitia
   hasMindShield: true
   equipment:
-    head: ClothingHeadIS14HosMilitiaCap
-    eyes: ClothingEyesIS14MilitiaGlasses
+    head: IS14ClothingHeadHosMilitiaCap
+    eyes: IS14ClothingEyesMilitiaGlasses
     mask: ClothingMaskGasSecurity
-    neck: ClothingNeckIS14HosMilitiaCloak
-    outerClothing: ClothingOuterIS14HosMilitiaGreatcoat
-    gloves: ClothingHandsIS14HosMilitiaGloves
-    shoes: ClothingShoesIS14HosMilitiaBoots
+    neck: IS14ClothingNeckHosMilitiaCloak
+    outerClothing: IS14ClothingOuterHosMilitiaGreatcoat
+    gloves: IS14ClothingHandsHosMilitiaGloves
+    shoes: IS14ClothingShoesHosMilitiaBoots
 
 - type: chameleonOutfit
   id: MilitiaChameleonOutfit
   job: JobMilitia
   hasMindShield: true
   equipment:
-    head: ClothingHeadIS14MilitiaCap
-    eyes: ClothingEyesIS14MilitiaGlasses
+    head: IS14ClothingHeadMilitiaCap
+    eyes: IS14ClothingEyesMilitiaGlasses
     mask: ClothingMaskGasSecurity
-    outerClothing: ClothingOuterIS14MilitiaFormalJacket
+    outerClothing: IS14ClothingOuterMilitiaFormalJacket
     gloves: ClothingHandsGlovesColorBlack
-    shoes: ClothingShoesIS14MilitiaBoots
+    shoes: IS14ClothingShoesMilitiaBoots
 
 - type: chameleonOutfit
   id: SeniorMilitiaChameleonOutfit
   job: JobSeniorMilitia
   hasMindShield: true
   equipment:
-    head: ClothingHeadIS14MilitiaBeret
-    eyes: ClothingEyesIS14MilitiaEyeScanner
+    head: IS14ClothingHeadMilitiaBeret
+    eyes: IS14ClothingEyesMilitiaEyeScanner
     mask: ClothingMaskGasSecurity
-    outerClothing: ClothingOuterIS14SeniorMilitiaFormalJacket
+    outerClothing: IS14ClothingOuterSeniorMilitiaFormalJacket
     gloves: ClothingHandsGlovesColorBlack
-    shoes: ClothingShoesIS14MilitiaBoots
+    shoes: IS14ClothingShoesMilitiaBoots
 
 - type: chameleonOutfit
   id: IS14CadetChameleonOutfit
   job: IS_JobCadet
   hasMindShield: true
   equipment:
-    head: ClothingHeadIS14MilitiaPilotka
-    eyes: ClothingEyesIS14MilitiaGlasses
-    outerClothing: ClothingOuterIS14MilitiaFormalJacket
+    head: IS14ClothingHeadMilitiaPilotka
+    eyes: IS14ClothingEyesMilitiaGlasses
+    outerClothing: IS14ClothingOuterMilitiaFormalJacket
     gloves: ClothingHandsGlovesColorBlack
-    shoes: ClothingShoesIS14MilitiaBoots
+    shoes: IS14ClothingShoesMilitiaBoots
 
 - type: chameleonOutfit
   id: InvestigatorChameleonOutfit
   job: JobInvestigator
   hasMindShield: true
   equipment:
-    head: ClothingHeadIS14MilitiaBeret
-    eyes: ClothingEyesIS14MilitiaVisor
-    outerClothing: ClothingOuterIS14MilitiaFormalJacket
+    head: IS14ClothingHeadMilitiaBeret
+    eyes: IS14ClothingEyesMilitiaVisor
+    outerClothing: IS14ClothingOuterMilitiaFormalJacket
     gloves: ClothingHandsGlovesColorBlack
-    shoes: ClothingShoesIS14MilitiaBoots
+    shoes: IS14ClothingShoesMilitiaBoots
 
 - type: chameleonOutfit
   id: MedOfficerChameleonOutfit
   job: JobMedOfficer
   hasMindShield: true
   equipment:
-    head: ClothingHeadIS14MedOfficerBeret
-    eyes: ClothingEyesIS14MedEyeScanner
+    head: IS14ClothingHeadMedOfficerBeret
+    eyes: IS14ClothingEyesMedEyeScanner
     mask: ClothingMaskSterile
-    outerClothing: ClothingOuterIS14MedOfficerRobe
+    outerClothing: IS14ClothingOuterMedOfficerRobe
     gloves: ClothingHandsGlovesLatex
-    shoes: ClothingShoesIS14MilitiaBoots
+    shoes: IS14ClothingShoesMilitiaBoots
 
 - type: chameleonOutfit
   id: LrrChiefChameleonOutfit
   job: JobLrrChief
   hasMindShield: true
   equipment:
-    head: ClothingHeadIS14MilitiaCap
-    eyes: ClothingEyesIS14MilitiaEyeScanner
+    head: IS14ClothingHeadMilitiaCap
+    eyes: IS14ClothingEyesMilitiaEyeScanner
     mask: ClothingMaskGasSecurity
-    outerClothing: ClothingOuterIS14MilitiaFormalJacket
+    outerClothing: IS14ClothingOuterMilitiaFormalJacket
     gloves: ClothingHandsGlovesColorBlack
-    shoes: ClothingShoesIS14MilitiaBoots
+    shoes: IS14ClothingShoesMilitiaBoots
 
 - type: chameleonOutfit
   id: IS14PilotChameleonOutfit
   job: IS_JobPilot
   hasMindShield: true
   equipment:
-    head: ClothingHeadIS14MilitiaCap
-    eyes: ClothingEyesIS14MilitiaVisor
-    outerClothing: ClothingOuterIS14MilitiaFormalJacket
+    head: IS14ClothingHeadMilitiaCap
+    eyes: IS14ClothingEyesMilitiaVisor
+    outerClothing: IS14ClothingOuterMilitiaFormalJacket
     gloves: ClothingHandsGlovesColorBlack
-    shoes: ClothingShoesIS14MilitiaBoots
+    shoes: IS14ClothingShoesMilitiaBoots
 
 - type: chameleonOutfit
   id: IvkChameleonOutfit
   job: JobIvk
   equipment:
-    head: ClothingHeadIS14IVKCap
-    outerClothing: ClothingOuterIS14IVKShinel
+    head: IS14ClothingHeadIVKCap
+    outerClothing: IS14ClothingOuterIVKShinel
     gloves: ClothingHandsGlovesColorBlack
-    shoes: ClothingShoesIS14MilitiaBoots
+    shoes: IS14ClothingShoesMilitiaBoots
 
 - type: chameleonOutfit
   id: IS14LawyerChameleonOutfit
@@ -120,7 +120,7 @@
   job: JobMupRepresentative
   equipment:
     eyes: ClothingEyesGlasses
-    neck: ClothingNeckIS14MupRepresentative
+    neck: IS14ClothingNeckMupRepresentative
     outerClothing: ClothingOuterCoatDetective
     gloves: ClothingHandsGlovesColorBlack
     shoes: ClothingShoesColorBlack

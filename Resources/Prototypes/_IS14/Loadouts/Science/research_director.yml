@@ -3,23 +3,23 @@
 - type: loadout
   id: IS14RdBeret
   equipment:
-    head: ClothingHeadIS14RdBeret
+    head: IS14ClothingHeadRdBeret
 
 - type: loadout
   id: IS14RdJumpsuit
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14Rd
+    jumpsuit: IS14ClothingUniformJumpsuitRd
   groupBy: "jumpsuit"
 
 - type: loadout
   id: IS14RdLabCoat
   equipment:
-    outerClothing: ClothingOuterIS14RdLabCoat
+    outerClothing: IS14ClothingOuterRdLabCoat
 
 - type: loadout
   id: IS14RdRobe
   equipment:
-    outerClothing: ClothingOuterIS14RdRobe
+    outerClothing: IS14ClothingOuterRdRobe
 
 # ========================
 # Chief Engineer
@@ -28,7 +28,7 @@
 - type: loadout
   id: IS14RdWhiteJumpsuit
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14RdWhite
+    jumpsuit: IS14ClothingUniformJumpsuitRdWhite
   groupBy: "jumpsuit"
 
 - type: loadout

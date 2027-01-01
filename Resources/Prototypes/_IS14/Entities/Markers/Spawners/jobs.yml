@@ -3,7 +3,7 @@
 
 # Cargo
 - type: entity
-  id: SpawnPointSeniorExpeditioner
+  id: IS14SpawnPointSeniorExpeditioner
   parent: SpawnPointJobBase
   name: seniorexpeditioner
   components:
@@ -16,7 +16,7 @@
 
 # Civilian
 - type: entity
-  id: SpawnPointChurchServant
+  id: IS14SpawnPointChurchServant
   parent: SpawnPointJobBase
   name: churchservant
   components:
@@ -29,7 +29,7 @@
 
 # Command
 - type: entity
-  id: SpawnPointCommandSecretary
+  id: IS14SpawnPointCommandSecretary
   parent: SpawnPointJobBase
   name: commandsecretary
   components:
@@ -42,7 +42,7 @@
 
 # Security
 - type: entity
-  id: SpawnPointInternalControlExecutor
+  id: IS14SpawnPointInternalControlExecutor
   parent: SpawnPointJobBase
   name: internalcontrolexecutor
   components:
@@ -55,7 +55,7 @@
 
 # Engineering
 - type: entity
-  id: SpawnPointSeniorEngineer
+  id: IS14SpawnPointSeniorEngineer
   parent: SpawnPointJobBase
   name: seniorengineer
   components:
@@ -68,7 +68,7 @@
 
 # Medical
 - type: entity
-  id: SpawnPointSeniorPhysician
+  id: IS14SpawnPointSeniorPhysician
   parent: SpawnPointJobBase
   name: seniorphysician
   components:
@@ -81,7 +81,7 @@
 
 # Science
 - type: entity
-  id: SpawnPointSeniorResearcher
+  id: IS14SpawnPointSeniorResearcher
   parent: SpawnPointJobBase
   name: seniorresearcher
   components:

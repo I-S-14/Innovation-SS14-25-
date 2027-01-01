@@ -4,14 +4,14 @@
   id: IS14PizdecFillLockerClothes
   table: !type:AllSelector
     children:
-    - id: ClothingHeadIS14CrbOfficerBeret
-    - id: ClothingOuterIS14CrbOfficerShinel
-    - id: ClothingOuterIS14CrbOfficerCoat
-    - id: ClothingBeltIS14CrbOfficer
-    - id: ClothingShoesIS14CrbOfficerBoots
-    - id: ClothingHandsIS14CrbOfficerGloves
-    - id: ClothingUniformJumpsuitIS14CrbOfficer
-    - id: ClothingHeadIS14CrbOfficerCap
+    - id: IS14ClothingHeadCrbOfficerBeret
+    - id: IS14ClothingOuterCrbOfficerShinel
+    - id: IS14ClothingOuterCrbOfficerCoat
+    - id: IS14ClothingBeltCrbOfficer
+    - id: IS14ClothingShoesCrbOfficerBoots
+    - id: IS14ClothingHandsCrbOfficerGloves
+    - id: IS14ClothingUniformJumpsuitCrbOfficer
+    - id: IS14ClothingHeadCrbOfficerCap
 
 - type: entity
   id: IS14PizdecLockerFilled
@@ -27,19 +27,19 @@
   id: IS14WardenLockerFillClothes
   table: !type:AllSelector
     children:
-    - id: ClothingUniformJumpsuitIS14MilitiaSummer
-    - id: ClothingEyesIS14MilitiaVisor
-    - id: ClothingEyesIS14MilitiaGlasses
-    - id: ClothingHeadIS14MilitiaPilotka
-    - id: ClothingBeltIS14Militia
-    - id: ClothingShoesIS14MilitiaBoots
-    - id: ClothingHeadIS14HatBlueMilitiaUshanka
-    - id: ClothingUniformJumpsuitIS14MilitiaCeremonial
-    - id: ClothingBeltIS14MilitiaWebbing
-    - id: ClothingEyesIS14MilitiaEyeScanner
-    - id: ClothingOuterIS14MilitiaShinel
-    - id: ClothingOuterIS14MilitiaFormalJacket
-    - id: ClothingHeadIS14MilitiaCap
+    - id: IS14ClothingUniformJumpsuitMilitiaSummer
+    - id: IS14ClothingEyesMilitiaVisor
+    - id: IS14ClothingEyesMilitiaGlasses
+    - id: IS14ClothingHeadMilitiaPilotka
+    - id: IS14ClothingBeltMilitia
+    - id: IS14ClothingShoesMilitiaBoots
+    - id: IS14ClothingHeadHatBlueMilitiaUshanka
+    - id: IS14ClothingUniformJumpsuitMilitiaCeremonial
+    - id: IS14ClothingBeltMilitiaWebbing
+    - id: IS14ClothingEyesMilitiaEyeScanner
+    - id: IS14ClothingOuterMilitiaShinel
+    - id: IS14ClothingOuterMilitiaFormalJacket
+    - id: IS14ClothingHeadMilitiaCap
 
 - type: entityTable
   id: IS14FillLockerWarden
@@ -109,20 +109,20 @@
   id: IS14SecLockerFillClothes
   table: !type:AllSelector
     children:
-    - id: ClothingBeltIS14MilitiaWebbing
-    - id: ClothingEyesIS14MilitiaVisor
-    - id: ClothingHeadIS14MilitiaBeret
-    - id: ClothingEyesIS14MilitiaEyeScanner
-    - id: ClothingUniformJumpsuitIS14MilitiaSummer
-    - id: ClothingUniformJumpsuitIS14MilitiaJumpsuit
-    - id: ClothingOuterIS14MilitiaShinel
-    - id: ClothingEyesIS14MilitiaGlasses
-    - id: ClothingOuterIS14MilitiaFormalJacket
-    - id: ClothingHeadIS14MilitiaPilotka
-    - id: ClothingBeltIS14Militia
-    - id: ClothingShoesIS14MilitiaBoots
-    - id: ClothingHeadIS14HatBlueMilitiaUshanka
-    - id: ClothingHeadIS14MilitiaCap
+    - id: IS14ClothingBeltMilitiaWebbing
+    - id: IS14ClothingEyesMilitiaVisor
+    - id: IS14ClothingHeadMilitiaBeret
+    - id: IS14ClothingEyesMilitiaEyeScanner
+    - id: IS14ClothingUniformJumpsuitMilitiaSummer
+    - id: IS14ClothingUniformJumpsuitMilitiaJumpsuit
+    - id: IS14ClothingOuterMilitiaShinel
+    - id: IS14ClothingEyesMilitiaGlasses
+    - id: IS14ClothingOuterMilitiaFormalJacket
+    - id: IS14ClothingHeadMilitiaPilotka
+    - id: IS14ClothingBeltMilitia
+    - id: IS14ClothingShoesMilitiaBoots
+    - id: IS14ClothingHeadHatBlueMilitiaUshanka
+    - id: IS14ClothingHeadMilitiaCap
 
 - type: entityTable
   id: IS14FillLockerSecurity
@@ -194,13 +194,13 @@
   id: IS14BrigmedicLockerFillClothes
   table: !type:AllSelector
     children:
-    - id: ClothingHeadIS14MedOfficerBeret
-    - id: ClothingUnderIS14Tights
-    - id: ClothingEyesIS14MilitiaVisor
-    - id: ClothingEyesIS14MedEyeScanner
-    - id: ClothingUniformJumpsuitIS14MedOfficerJumpsuit
-    - id: ClothingOuterIS14MedOfficerRobe
-    - id: ClothingShoesIS14MilitiaBoots
+    - id: IS14ClothingHeadMedOfficerBeret
+    - id: IS14ClothingUnderTights
+    - id: IS14ClothingEyesMilitiaVisor
+    - id: IS14ClothingEyesMedEyeScanner
+    - id: IS14ClothingUniformJumpsuitMedOfficerJumpsuit
+    - id: IS14ClothingOuterMedOfficerRobe
+    - id: IS14ClothingShoesMilitiaBoots
 
 - type: entityTable
   id: IS14FillLockerBrigmedic
@@ -247,10 +247,10 @@
   id: IS14PilotLockerFillClothes
   table: !type:AllSelector
     children:
-    - id: ClothingUniformJumpsuitIS14PilotJumpsuit
-    - id: ClothingBeltIS14MilitiaWebbing
-    - id: ClothingEyesIS14MilitiaVisor
-    - id: ClothingHeadsetIS14Pilot
+    - id: IS14ClothingUniformJumpsuitPilotJumpsuit
+    - id: IS14ClothingBeltMilitiaWebbing
+    - id: IS14ClothingEyesMilitiaVisor
+    - id: IS14ClothingHeadsetPilot
 
 - type: entity
   id: IS14PilotLockerFilled
@@ -280,12 +280,12 @@
   id: IS14EvidenceLockerFillClothes
   table: !type:AllSelector
     children:
-    - id: ClothingBeltIS14MilitiaWebbing
-    - id: ClothingEyesIS14MilitiaVisor
-    - id: ClothingOuterIS14InvestigatorCoat
-    - id: ClothingOuterIS14InvestigatorTrenchcoat
-    - id: ClothingUniformJumpsuitIS14Investigator
-    - id: ClothingHeadIS14InvestigatorHat
+    - id: IS14ClothingBeltMilitiaWebbing
+    - id: IS14ClothingEyesMilitiaVisor
+    - id: IS14ClothingOuterInvestigatorCoat
+    - id: IS14ClothingOuterInvestigatorTrenchcoat
+    - id: IS14ClothingUniformJumpsuitInvestigator
+    - id: IS14ClothingHeadInvestigatorHat
 
 - type: entityTable
   id: IS14FillLockerDetective
@@ -338,8 +338,8 @@
   id: IS14PrisonLockerFillClothes
   table: !type:AllSelector
     children:
-    - id: ClothingUniformJumpsuitIS14Prisoner
-    - id: ClothingHeadIS14PrisonerCap
+    - id: IS14ClothingUniformJumpsuitPrisoner
+    - id: IS14ClothingHeadPrisonerCap
     - id: ClothingShoesColorBlack
 
 - type: entity

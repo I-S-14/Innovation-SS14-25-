@@ -109,7 +109,7 @@ entities:
     - type: GridTree
     - type: Broadphase
     - type: OccluderTree
-- proto: ClothingBeltIS14CrbOfficer
+- proto: IS14ClothingBeltCrbOfficer
   entities:
   - uid: 10
     components:
@@ -117,7 +117,7 @@ entities:
       pos: 0.5,0.5
       parent: 2
     - type: MapText
-      text: ClothingBeltIS14CrbOfficer
+      text: IS14ClothingBeltCrbOfficer
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -125,7 +125,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingBeltIS14HosMilitia
+- proto: IS14ClothingBeltHosMilitia
   entities:
   - uid: 11
     components:
@@ -133,7 +133,7 @@ entities:
       pos: 4.5,0.5
       parent: 2
     - type: MapText
-      text: ClothingBeltIS14HosMilitia
+      text: IS14ClothingBeltHosMilitia
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -141,7 +141,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingBeltIS14MedOfficerWebbing
+- proto: IS14ClothingBeltMedOfficerWebbing
   entities:
   - uid: 12
     components:
@@ -149,7 +149,7 @@ entities:
       pos: 8.5,0.5
       parent: 2
     - type: MapText
-      text: ClothingBeltIS14MedOfficerWebbing
+      text: IS14ClothingBeltMedOfficerWebbing
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -157,7 +157,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingBeltIS14Militia
+- proto: IS14ClothingBeltMilitia
   entities:
   - uid: 13
     components:
@@ -165,7 +165,7 @@ entities:
       pos: 12.5,0.5
       parent: 2
     - type: MapText
-      text: ClothingBeltIS14Militia
+      text: IS14ClothingBeltMilitia
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -173,7 +173,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingBeltIS14MilitiaWebbing
+- proto: IS14ClothingBeltMilitiaWebbing
   entities:
   - uid: 14
     components:
@@ -181,7 +181,7 @@ entities:
       pos: 16.5,0.5
       parent: 2
     - type: MapText
-      text: ClothingBeltIS14MilitiaWebbing
+      text: IS14ClothingBeltMilitiaWebbing
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -189,7 +189,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingBeltIS14Qm
+- proto: IS14ClothingBeltQm
   entities:
   - uid: 15
     components:
@@ -197,7 +197,7 @@ entities:
       pos: 20.5,0.5
       parent: 2
     - type: MapText
-      text: ClothingBeltIS14Qm
+      text: IS14ClothingBeltQm
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -205,7 +205,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingEyesIS14MedEyeScanner
+- proto: IS14ClothingEyesMedEyeScanner
   entities:
   - uid: 16
     components:
@@ -213,7 +213,7 @@ entities:
       pos: 24.5,0.5
       parent: 2
     - type: MapText
-      text: ClothingEyesIS14MedEyeScanner
+      text: IS14ClothingEyesMedEyeScanner
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -221,7 +221,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingEyesIS14MilitiaEyeScanner
+- proto: IS14ClothingEyesMilitiaEyeScanner
   entities:
   - uid: 17
     components:
@@ -229,7 +229,7 @@ entities:
       pos: 28.5,0.5
       parent: 2
     - type: MapText
-      text: ClothingEyesIS14MilitiaEyeScanner
+      text: IS14ClothingEyesMilitiaEyeScanner
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -237,7 +237,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingEyesIS14MilitiaGlasses
+- proto: IS14ClothingEyesMilitiaGlasses
   entities:
   - uid: 18
     components:
@@ -245,7 +245,7 @@ entities:
       pos: 0.5,-1.5
       parent: 2
     - type: MapText
-      text: ClothingEyesIS14MilitiaGlasses
+      text: IS14ClothingEyesMilitiaGlasses
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -253,7 +253,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingEyesIS14MilitiaVisor
+- proto: IS14ClothingEyesMilitiaVisor
   entities:
   - uid: 19
     components:
@@ -261,7 +261,7 @@ entities:
       pos: 4.5,-1.5
       parent: 2
     - type: MapText
-      text: ClothingEyesIS14MilitiaVisor
+      text: IS14ClothingEyesMilitiaVisor
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -269,7 +269,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHandsIS14CaptainGloves
+- proto: IS14ClothingHandsCaptainGloves
   entities:
   - uid: 20
     components:
@@ -277,7 +277,7 @@ entities:
       pos: 8.5,-1.5
       parent: 2
     - type: MapText
-      text: ClothingHandsIS14CaptainGloves
+      text: IS14ClothingHandsCaptainGloves
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -285,7 +285,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHandsIS14CrbOfficerGloves
+- proto: IS14ClothingHandsCrbOfficerGloves
   entities:
   - uid: 21
     components:
@@ -293,7 +293,7 @@ entities:
       pos: 12.5,-1.5
       parent: 2
     - type: MapText
-      text: ClothingHandsIS14CrbOfficerGloves
+      text: IS14ClothingHandsCrbOfficerGloves
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -301,7 +301,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHandsIS14HosMilitiaGloves
+- proto: IS14ClothingHandsHosMilitiaGloves
   entities:
   - uid: 22
     components:
@@ -309,7 +309,7 @@ entities:
       pos: 16.5,-1.5
       parent: 2
     - type: MapText
-      text: ClothingHandsIS14HosMilitiaGloves
+      text: IS14ClothingHandsHosMilitiaGloves
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -317,7 +317,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadHelmetIS14Expeditioner
+- proto: IS14ClothingHeadHelmetExpeditioner
   entities:
   - uid: 23
     components:
@@ -325,7 +325,7 @@ entities:
       pos: 20.5,-1.5
       parent: 2
     - type: MapText
-      text: ClothingHeadHelmetIS14Expeditioner
+      text: IS14ClothingHeadHelmetExpeditioner
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -333,7 +333,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadHelmetIS14Hos
+- proto: IS14ClothingHeadHelmetHos
   entities:
   - uid: 24
     components:
@@ -341,7 +341,7 @@ entities:
       pos: 24.5,-1.5
       parent: 2
     - type: MapText
-      text: ClothingHeadHelmetIS14Hos
+      text: IS14ClothingHeadHelmetHos
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -349,7 +349,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadHelmetIS14LrrChief
+- proto: IS14ClothingHeadHelmetLrrChief
   entities:
   - uid: 25
     components:
@@ -357,7 +357,7 @@ entities:
       pos: 28.5,-1.5
       parent: 2
     - type: MapText
-      text: ClothingHeadHelmetIS14LrrChief
+      text: IS14ClothingHeadHelmetLrrChief
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -365,7 +365,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadHelmetIS14MedOfficer
+- proto: IS14ClothingHeadHelmetMedOfficer
   entities:
   - uid: 26
     components:
@@ -373,7 +373,7 @@ entities:
       pos: 0.5,-3.5
       parent: 2
     - type: MapText
-      text: ClothingHeadHelmetIS14MedOfficer
+      text: IS14ClothingHeadHelmetMedOfficer
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -381,7 +381,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadHelmetIS14Militia
+- proto: IS14ClothingHeadHelmetMilitia
   entities:
   - uid: 27
     components:
@@ -389,7 +389,7 @@ entities:
       pos: 4.5,-3.5
       parent: 2
     - type: MapText
-      text: ClothingHeadHelmetIS14Militia
+      text: IS14ClothingHeadHelmetMilitia
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -397,7 +397,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadHelmetIS14Pilot
+- proto: IS14ClothingHeadHelmetPilot
   entities:
   - uid: 28
     components:
@@ -405,7 +405,7 @@ entities:
       pos: 8.5,-3.5
       parent: 2
     - type: MapText
-      text: ClothingHeadHelmetIS14Pilot
+      text: IS14ClothingHeadHelmetPilot
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -413,7 +413,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14AssaultHelmetBlue
+- proto: IS14ClothingHeadAssaultHelmetBlue
   entities:
   - uid: 29
     components:
@@ -421,7 +421,7 @@ entities:
       pos: 12.5,-3.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14AssaultHelmetBlue
+      text: IS14ClothingHeadAssaultHelmetBlue
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -429,7 +429,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14AssaultHelmetGreen
+- proto: IS14ClothingHeadAssaultHelmetGreen
   entities:
   - uid: 30
     components:
@@ -437,7 +437,7 @@ entities:
       pos: 16.5,-3.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14AssaultHelmetGreen
+      text: IS14ClothingHeadAssaultHelmetGreen
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -445,7 +445,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14CaptainCap
+- proto: IS14ClothingHeadCaptainCap
   entities:
   - uid: 31
     components:
@@ -453,7 +453,7 @@ entities:
       pos: 20.5,-3.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14CaptainCap
+      text: IS14ClothingHeadCaptainCap
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -461,7 +461,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14CargoTechCap
+- proto: IS14ClothingHeadCargoTechCap
   entities:
   - uid: 32
     components:
@@ -469,7 +469,7 @@ entities:
       pos: 24.5,-3.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14CargoTechCap
+      text: IS14ClothingHeadCargoTechCap
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -477,7 +477,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14CeBeret
+- proto: IS14ClothingHeadCeBeret
   entities:
   - uid: 33
     components:
@@ -485,7 +485,7 @@ entities:
       pos: 28.5,-3.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14CeBeret
+      text: IS14ClothingHeadCeBeret
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -493,7 +493,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14CmoBeret
+- proto: IS14ClothingHeadCmoBeret
   entities:
   - uid: 34
     components:
@@ -501,7 +501,7 @@ entities:
       pos: 0.5,-5.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14CmoBeret
+      text: IS14ClothingHeadCmoBeret
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -509,7 +509,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14CommandSecretaryCap
+- proto: IS14ClothingHeadCommandSecretaryCap
   entities:
   - uid: 35
     components:
@@ -517,7 +517,7 @@ entities:
       pos: 4.5,-5.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14CommandSecretaryCap
+      text: IS14ClothingHeadCommandSecretaryCap
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -525,7 +525,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14CrbOfficerBeret
+- proto: IS14ClothingHeadCrbOfficerBeret
   entities:
   - uid: 36
     components:
@@ -533,7 +533,7 @@ entities:
       pos: 8.5,-5.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14CrbOfficerBeret
+      text: IS14ClothingHeadCrbOfficerBeret
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -541,7 +541,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14CrbOfficerCap
+- proto: IS14ClothingHeadCrbOfficerCap
   entities:
   - uid: 37
     components:
@@ -549,7 +549,7 @@ entities:
       pos: 12.5,-5.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14CrbOfficerCap
+      text: IS14ClothingHeadCrbOfficerCap
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -557,7 +557,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14ExpeditionerBeret
+- proto: IS14ClothingHeadExpeditionerBeret
   entities:
   - uid: 38
     components:
@@ -565,7 +565,7 @@ entities:
       pos: 16.5,-5.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14ExpeditionerBeret
+      text: IS14ClothingHeadExpeditionerBeret
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -573,7 +573,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14HatBlueMilitiaUshanka
+- proto: IS14ClothingHeadHatBlueMilitiaUshanka
   entities:
   - uid: 39
     components:
@@ -581,7 +581,7 @@ entities:
       pos: 20.5,-5.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14HatBlueMilitiaUshanka
+      text: IS14ClothingHeadHatBlueMilitiaUshanka
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -589,7 +589,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14HatKnittedOrange
+- proto: IS14ClothingHeadHatKnittedOrange
   entities:
   - uid: 40
     components:
@@ -597,7 +597,7 @@ entities:
       pos: 24.5,-5.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14HatKnittedOrange
+      text: IS14ClothingHeadHatKnittedOrange
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -605,7 +605,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14HopBeret
+- proto: IS14ClothingHeadHopBeret
   entities:
   - uid: 41
     components:
@@ -613,7 +613,7 @@ entities:
       pos: 28.5,-5.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14HopBeret
+      text: IS14ClothingHeadHopBeret
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -621,7 +621,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14HopCap
+- proto: IS14ClothingHeadHopCap
   entities:
   - uid: 42
     components:
@@ -629,7 +629,7 @@ entities:
       pos: 0.5,-7.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14HopCap
+      text: IS14ClothingHeadHopCap
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -637,7 +637,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14HosBeret
+- proto: IS14ClothingHeadHosBeret
   entities:
   - uid: 43
     components:
@@ -645,7 +645,7 @@ entities:
       pos: 4.5,-7.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14HosBeret
+      text: IS14ClothingHeadHosBeret
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -653,7 +653,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14HosMilitiaBeret
+- proto: IS14ClothingHeadHosMilitiaBeret
   entities:
   - uid: 44
     components:
@@ -661,7 +661,7 @@ entities:
       pos: 8.5,-7.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14HosMilitiaBeret
+      text: IS14ClothingHeadHosMilitiaBeret
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -669,7 +669,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14HosMilitiaCap
+- proto: IS14ClothingHeadHosMilitiaCap
   entities:
   - uid: 45
     components:
@@ -677,7 +677,7 @@ entities:
       pos: 12.5,-7.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14HosMilitiaCap
+      text: IS14ClothingHeadHosMilitiaCap
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -685,7 +685,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14IVKBeret
+- proto: IS14ClothingHeadIVKBeret
   entities:
   - uid: 46
     components:
@@ -693,7 +693,7 @@ entities:
       pos: 16.5,-7.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14IVKBeret
+      text: IS14ClothingHeadIVKBeret
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -701,7 +701,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14IVKCap
+- proto: IS14ClothingHeadIVKCap
   entities:
   - uid: 47
     components:
@@ -709,7 +709,7 @@ entities:
       pos: 20.5,-7.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14IVKCap
+      text: IS14ClothingHeadIVKCap
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -717,7 +717,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14InvestigatorHat
+- proto: IS14ClothingHeadInvestigatorHat
   entities:
   - uid: 48
     components:
@@ -725,7 +725,7 @@ entities:
       pos: 24.5,-7.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14InvestigatorHat
+      text: IS14ClothingHeadInvestigatorHat
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -733,7 +733,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14MedOfficerBeret
+- proto: IS14ClothingHeadMedOfficerBeret
   entities:
   - uid: 49
     components:
@@ -741,7 +741,7 @@ entities:
       pos: 28.5,-7.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14MedOfficerBeret
+      text: IS14ClothingHeadMedOfficerBeret
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -749,7 +749,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14MilitiaBeret
+- proto: IS14ClothingHeadMilitiaBeret
   entities:
   - uid: 50
     components:
@@ -757,7 +757,7 @@ entities:
       pos: 0.5,-9.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14MilitiaBeret
+      text: IS14ClothingHeadMilitiaBeret
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -765,7 +765,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14MilitiaCap
+- proto: IS14ClothingHeadMilitiaCap
   entities:
   - uid: 51
     components:
@@ -773,7 +773,7 @@ entities:
       pos: 4.5,-9.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14MilitiaCap
+      text: IS14ClothingHeadMilitiaCap
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -781,7 +781,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14MilitiaPilotka
+- proto: IS14ClothingHeadMilitiaPilotka
   entities:
   - uid: 52
     components:
@@ -789,7 +789,7 @@ entities:
       pos: 8.5,-9.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14MilitiaPilotka
+      text: IS14ClothingHeadMilitiaPilotka
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -797,7 +797,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14MupRepresentativeCap
+- proto: IS14ClothingHeadMupRepresentativeCap
   entities:
   - uid: 53
     components:
@@ -805,7 +805,7 @@ entities:
       pos: 12.5,-9.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14MupRepresentativeCap
+      text: IS14ClothingHeadMupRepresentativeCap
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -813,7 +813,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14PostmanCap
+- proto: IS14ClothingHeadPostmanCap
   entities:
   - uid: 54
     components:
@@ -821,7 +821,7 @@ entities:
       pos: 16.5,-9.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14PostmanCap
+      text: IS14ClothingHeadPostmanCap
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -829,7 +829,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14PostmanPilotka
+- proto: IS14ClothingHeadPostmanPilotka
   entities:
   - uid: 55
     components:
@@ -837,7 +837,7 @@ entities:
       pos: 20.5,-9.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14PostmanPilotka
+      text: IS14ClothingHeadPostmanPilotka
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -845,7 +845,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14PrisonerCap
+- proto: IS14ClothingHeadPrisonerCap
   entities:
   - uid: 56
     components:
@@ -853,7 +853,7 @@ entities:
       pos: 24.5,-9.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14PrisonerCap
+      text: IS14ClothingHeadPrisonerCap
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -861,7 +861,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14QmCap
+- proto: IS14ClothingHeadQmCap
   entities:
   - uid: 57
     components:
@@ -869,7 +869,7 @@ entities:
       pos: 28.5,-9.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14QmCap
+      text: IS14ClothingHeadQmCap
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -877,7 +877,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadIS14RdBeret
+- proto: IS14ClothingHeadRdBeret
   entities:
   - uid: 58
     components:
@@ -885,7 +885,7 @@ entities:
       pos: 0.5,-11.5
       parent: 2
     - type: MapText
-      text: ClothingHeadIS14RdBeret
+      text: IS14ClothingHeadRdBeret
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -893,7 +893,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingHeadsetIS14Pilot
+- proto: IS14ClothingHeadsetPilot
   entities:
   - uid: 59
     components:
@@ -901,7 +901,7 @@ entities:
       pos: 4.5,-11.5
       parent: 2
     - type: MapText
-      text: ClothingHeadsetIS14Pilot
+      text: IS14ClothingHeadsetPilot
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -909,7 +909,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingMaskIS14ExpeditionerRespirator
+- proto: IS14ClothingMaskExpeditionerRespirator
   entities:
   - uid: 60
     components:
@@ -917,7 +917,7 @@ entities:
       pos: 8.5,-11.5
       parent: 2
     - type: MapText
-      text: ClothingMaskIS14ExpeditionerRespirator
+      text: IS14ClothingMaskExpeditionerRespirator
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -925,7 +925,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingNeckIS14CaptainCloak
+- proto: IS14ClothingNeckCaptainCloak
   entities:
   - uid: 61
     components:
@@ -933,7 +933,7 @@ entities:
       pos: 12.5,-11.5
       parent: 2
     - type: MapText
-      text: ClothingNeckIS14CaptainCloak
+      text: IS14ClothingNeckCaptainCloak
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -941,7 +941,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingNeckIS14CeCloak
+- proto: IS14ClothingNeckCeCloak
   entities:
   - uid: 62
     components:
@@ -949,7 +949,7 @@ entities:
       pos: 16.5,-11.5
       parent: 2
     - type: MapText
-      text: ClothingNeckIS14CeCloak
+      text: IS14ClothingNeckCeCloak
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -957,7 +957,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingNeckIS14CeFormalCloak
+- proto: IS14ClothingNeckCeFormalCloak
   entities:
   - uid: 63
     components:
@@ -965,7 +965,7 @@ entities:
       pos: 20.5,-11.5
       parent: 2
     - type: MapText
-      text: ClothingNeckIS14CeFormalCloak
+      text: IS14ClothingNeckCeFormalCloak
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -973,7 +973,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingNeckIS14CmoCloak
+- proto: IS14ClothingNeckCmoCloak
   entities:
   - uid: 64
     components:
@@ -981,7 +981,7 @@ entities:
       pos: 24.5,-11.5
       parent: 2
     - type: MapText
-      text: ClothingNeckIS14CmoCloak
+      text: IS14ClothingNeckCmoCloak
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -989,7 +989,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingNeckIS14CmoFormalCloak
+- proto: IS14ClothingNeckCmoFormalCloak
   entities:
   - uid: 65
     components:
@@ -997,7 +997,7 @@ entities:
       pos: 28.5,-11.5
       parent: 2
     - type: MapText
-      text: ClothingNeckIS14CmoFormalCloak
+      text: IS14ClothingNeckCmoFormalCloak
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1005,7 +1005,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingNeckIS14HopCloak
+- proto: IS14ClothingNeckHopCloak
   entities:
   - uid: 66
     components:
@@ -1013,7 +1013,7 @@ entities:
       pos: 0.5,-13.5
       parent: 2
     - type: MapText
-      text: ClothingNeckIS14HopCloak
+      text: IS14ClothingNeckHopCloak
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1021,7 +1021,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingNeckIS14HosMilitiaCloak
+- proto: IS14ClothingNeckHosMilitiaCloak
   entities:
   - uid: 67
     components:
@@ -1029,7 +1029,7 @@ entities:
       pos: 4.5,-13.5
       parent: 2
     - type: MapText
-      text: ClothingNeckIS14HosMilitiaCloak
+      text: IS14ClothingNeckHosMilitiaCloak
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1037,7 +1037,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingNeckIS14MupRepresentative
+- proto: IS14ClothingNeckMupRepresentative
   entities:
   - uid: 68
     components:
@@ -1045,7 +1045,7 @@ entities:
       pos: 8.5,-13.5
       parent: 2
     - type: MapText
-      text: ClothingNeckIS14MupRepresentative
+      text: IS14ClothingNeckMupRepresentative
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1053,7 +1053,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingNeckIS14QmCloak
+- proto: IS14ClothingNeckQmCloak
   entities:
   - uid: 69
     components:
@@ -1061,7 +1061,7 @@ entities:
       pos: 12.5,-13.5
       parent: 2
     - type: MapText
-      text: ClothingNeckIS14QmCloak
+      text: IS14ClothingNeckQmCloak
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1069,7 +1069,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterHardsuitIS14Expeditioner
+- proto: IS14ClothingOuterHardsuitExpeditioner
   entities:
   - uid: 70
     components:
@@ -1077,7 +1077,7 @@ entities:
       pos: 16.5,-13.5
       parent: 2
     - type: MapText
-      text: ClothingOuterHardsuitIS14Expeditioner
+      text: IS14ClothingOuterHardsuitExpeditioner
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1085,7 +1085,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterHardsuitIS14Hos
+- proto: IS14ClothingOuterHardsuitHos
   entities:
   - uid: 71
     components:
@@ -1093,7 +1093,7 @@ entities:
       pos: 20.5,-13.5
       parent: 2
     - type: MapText
-      text: ClothingOuterHardsuitIS14Hos
+      text: IS14ClothingOuterHardsuitHos
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1101,7 +1101,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterHardsuitIS14LrrChief
+- proto: IS14ClothingOuterHardsuitLrrChief
   entities:
   - uid: 72
     components:
@@ -1109,7 +1109,7 @@ entities:
       pos: 24.5,-13.5
       parent: 2
     - type: MapText
-      text: ClothingOuterHardsuitIS14LrrChief
+      text: IS14ClothingOuterHardsuitLrrChief
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1117,7 +1117,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterHardsuitIS14MedOfficer
+- proto: IS14ClothingOuterHardsuitMedOfficer
   entities:
   - uid: 73
     components:
@@ -1125,7 +1125,7 @@ entities:
       pos: 28.5,-13.5
       parent: 2
     - type: MapText
-      text: ClothingOuterHardsuitIS14MedOfficer
+      text: IS14ClothingOuterHardsuitMedOfficer
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1133,7 +1133,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterHardsuitIS14Militia
+- proto: IS14ClothingOuterHardsuitMilitia
   entities:
   - uid: 74
     components:
@@ -1141,7 +1141,7 @@ entities:
       pos: 0.5,-15.5
       parent: 2
     - type: MapText
-      text: ClothingOuterHardsuitIS14Militia
+      text: IS14ClothingOuterHardsuitMilitia
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1149,7 +1149,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterHardsuitIS14Pilot
+- proto: IS14ClothingOuterHardsuitPilot
   entities:
   - uid: 75
     components:
@@ -1157,7 +1157,7 @@ entities:
       pos: 4.5,-15.5
       parent: 2
     - type: MapText
-      text: ClothingOuterHardsuitIS14Pilot
+      text: IS14ClothingOuterHardsuitPilot
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1165,7 +1165,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14CmoFormalRobe
+- proto: IS14ClothingOuterCmoFormalRobe
   entities:
   - uid: 76
     components:
@@ -1173,7 +1173,7 @@ entities:
       pos: 8.5,-15.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14CmoFormalRobe
+      text: IS14ClothingOuterCmoFormalRobe
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1181,7 +1181,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14CmoRobe
+- proto: IS14ClothingOuterCmoRobe
   entities:
   - uid: 77
     components:
@@ -1189,7 +1189,7 @@ entities:
       pos: 12.5,-15.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14CmoRobe
+      text: IS14ClothingOuterCmoRobe
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1197,7 +1197,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14CommandSecretaryCoat
+- proto: IS14ClothingOuterCommandSecretaryCoat
   entities:
   - uid: 78
     components:
@@ -1205,7 +1205,7 @@ entities:
       pos: 16.5,-15.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14CommandSecretaryCoat
+      text: IS14ClothingOuterCommandSecretaryCoat
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1213,7 +1213,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14CommandSecretaryGreatcoat
+- proto: IS14ClothingOuterCommandSecretaryGreatcoat
   entities:
   - uid: 79
     components:
@@ -1221,7 +1221,7 @@ entities:
       pos: 20.5,-15.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14CommandSecretaryGreatcoat
+      text: IS14ClothingOuterCommandSecretaryGreatcoat
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1229,7 +1229,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14CrbOfficerCoat
+- proto: IS14ClothingOuterCrbOfficerCoat
   entities:
   - uid: 80
     components:
@@ -1237,7 +1237,7 @@ entities:
       pos: 24.5,-15.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14CrbOfficerCoat
+      text: IS14ClothingOuterCrbOfficerCoat
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1245,7 +1245,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14CrbOfficerShinel
+- proto: IS14ClothingOuterCrbOfficerShinel
   entities:
   - uid: 81
     components:
@@ -1253,7 +1253,7 @@ entities:
       pos: 28.5,-15.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14CrbOfficerShinel
+      text: IS14ClothingOuterCrbOfficerShinel
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1261,7 +1261,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14ExpeditionerArmor
+- proto: IS14ClothingOuterExpeditionerArmor
   entities:
   - uid: 82
     components:
@@ -1269,7 +1269,7 @@ entities:
       pos: 0.5,-17.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14ExpeditionerArmor
+      text: IS14ClothingOuterExpeditionerArmor
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1277,7 +1277,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14HosMilitiaGreatcoat
+- proto: IS14ClothingOuterHosMilitiaGreatcoat
   entities:
   - uid: 83
     components:
@@ -1285,7 +1285,7 @@ entities:
       pos: 4.5,-17.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14HosMilitiaGreatcoat
+      text: IS14ClothingOuterHosMilitiaGreatcoat
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1293,7 +1293,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14HosMilitiaJacket
+- proto: IS14ClothingOuterHosMilitiaJacket
   entities:
   - uid: 84
     components:
@@ -1301,7 +1301,7 @@ entities:
       pos: 8.5,-17.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14HosMilitiaJacket
+      text: IS14ClothingOuterHosMilitiaJacket
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1309,7 +1309,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14IVKShinel
+- proto: IS14ClothingOuterIVKShinel
   entities:
   - uid: 85
     components:
@@ -1317,7 +1317,7 @@ entities:
       pos: 12.5,-17.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14IVKShinel
+      text: IS14ClothingOuterIVKShinel
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1325,7 +1325,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14IVKVest
+- proto: IS14ClothingOuterIVKVest
   entities:
   - uid: 86
     components:
@@ -1333,7 +1333,7 @@ entities:
       pos: 16.5,-17.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14IVKVest
+      text: IS14ClothingOuterIVKVest
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1341,7 +1341,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14InvestigatorCoat
+- proto: IS14ClothingOuterInvestigatorCoat
   entities:
   - uid: 87
     components:
@@ -1349,7 +1349,7 @@ entities:
       pos: 20.5,-17.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14InvestigatorCoat
+      text: IS14ClothingOuterInvestigatorCoat
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1357,7 +1357,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14InvestigatorTrenchcoat
+- proto: IS14ClothingOuterInvestigatorTrenchcoat
   entities:
   - uid: 88
     components:
@@ -1365,7 +1365,7 @@ entities:
       pos: 24.5,-17.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14InvestigatorTrenchcoat
+      text: IS14ClothingOuterInvestigatorTrenchcoat
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1373,7 +1373,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14MedOfficerArmoredRobe
+- proto: IS14ClothingOuterMedOfficerArmoredRobe
   entities:
   - uid: 89
     components:
@@ -1381,7 +1381,7 @@ entities:
       pos: 28.5,-17.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14MedOfficerArmoredRobe
+      text: IS14ClothingOuterMedOfficerArmoredRobe
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1389,7 +1389,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14MedOfficerRobe
+- proto: IS14ClothingOuterMedOfficerRobe
   entities:
   - uid: 90
     components:
@@ -1397,7 +1397,7 @@ entities:
       pos: 0.5,-19.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14MedOfficerRobe
+      text: IS14ClothingOuterMedOfficerRobe
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1405,7 +1405,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14MilitiaFormalJacket
+- proto: IS14ClothingOuterMilitiaFormalJacket
   entities:
   - uid: 91
     components:
@@ -1413,7 +1413,7 @@ entities:
       pos: 4.5,-19.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14MilitiaFormalJacket
+      text: IS14ClothingOuterMilitiaFormalJacket
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1421,7 +1421,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14MilitiaShinel
+- proto: IS14ClothingOuterMilitiaShinel
   entities:
   - uid: 92
     components:
@@ -1429,7 +1429,7 @@ entities:
       pos: 8.5,-19.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14MilitiaShinel
+      text: IS14ClothingOuterMilitiaShinel
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1437,7 +1437,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14QmGreatcoat
+- proto: IS14ClothingOuterQmGreatcoat
   entities:
   - uid: 93
     components:
@@ -1445,7 +1445,7 @@ entities:
       pos: 12.5,-19.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14QmGreatcoat
+      text: IS14ClothingOuterQmGreatcoat
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1453,7 +1453,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14RdLabCoat
+- proto: IS14ClothingOuterRdLabCoat
   entities:
   - uid: 94
     components:
@@ -1461,7 +1461,7 @@ entities:
       pos: 16.5,-19.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14RdLabCoat
+      text: IS14ClothingOuterRdLabCoat
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1469,7 +1469,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14RdRobe
+- proto: IS14ClothingOuterRdRobe
   entities:
   - uid: 95
     components:
@@ -1477,7 +1477,7 @@ entities:
       pos: 20.5,-19.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14RdRobe
+      text: IS14ClothingOuterRdRobe
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1485,7 +1485,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14RiotVest
+- proto: IS14ClothingOuterRiotVest
   entities:
   - uid: 96
     components:
@@ -1493,7 +1493,7 @@ entities:
       pos: 24.5,-19.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14RiotVest
+      text: IS14ClothingOuterRiotVest
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1501,7 +1501,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingOuterIS14SeniorMilitiaFormalJacket
+- proto: IS14ClothingOuterSeniorMilitiaFormalJacket
   entities:
   - uid: 97
     components:
@@ -1509,7 +1509,7 @@ entities:
       pos: 28.5,-19.5
       parent: 2
     - type: MapText
-      text: ClothingOuterIS14SeniorMilitiaFormalJacket
+      text: IS14ClothingOuterSeniorMilitiaFormalJacket
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1517,7 +1517,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingShoesIS14CrbOfficerBoots
+- proto: IS14ClothingShoesCrbOfficerBoots
   entities:
   - uid: 98
     components:
@@ -1525,7 +1525,7 @@ entities:
       pos: 0.5,-21.5
       parent: 2
     - type: MapText
-      text: ClothingShoesIS14CrbOfficerBoots
+      text: IS14ClothingShoesCrbOfficerBoots
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1533,7 +1533,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingShoesIS14DressShoesBlack
+- proto: IS14ClothingShoesDressShoesBlack
   entities:
   - uid: 99
     components:
@@ -1541,7 +1541,7 @@ entities:
       pos: 4.5,-21.5
       parent: 2
     - type: MapText
-      text: ClothingShoesIS14DressShoesBlack
+      text: IS14ClothingShoesDressShoesBlack
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1549,7 +1549,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingShoesIS14HosMilitiaBoots
+- proto: IS14ClothingShoesHosMilitiaBoots
   entities:
   - uid: 100
     components:
@@ -1557,7 +1557,7 @@ entities:
       pos: 8.5,-21.5
       parent: 2
     - type: MapText
-      text: ClothingShoesIS14HosMilitiaBoots
+      text: IS14ClothingShoesHosMilitiaBoots
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1565,7 +1565,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingShoesIS14MilitiaBoots
+- proto: IS14ClothingShoesMilitiaBoots
   entities:
   - uid: 101
     components:
@@ -1573,7 +1573,7 @@ entities:
       pos: 12.5,-21.5
       parent: 2
     - type: MapText
-      text: ClothingShoesIS14MilitiaBoots
+      text: IS14ClothingShoesMilitiaBoots
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1581,7 +1581,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUnderIS14Tights
+- proto: IS14ClothingUnderTights
   entities:
   - uid: 102
     components:
@@ -1589,7 +1589,7 @@ entities:
       pos: 16.5,-21.5
       parent: 2
     - type: MapText
-      text: ClothingUnderIS14Tights
+      text: IS14ClothingUnderTights
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1597,7 +1597,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpskirtIS14Captain
+- proto: IS14ClothingUniformJumpskirtCaptain
   entities:
   - uid: 103
     components:
@@ -1605,7 +1605,7 @@ entities:
       pos: 20.5,-21.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpskirtIS14Captain
+      text: IS14ClothingUniformJumpskirtCaptain
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1613,7 +1613,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpskirtIS14CommandSecretary
+- proto: IS14ClothingUniformJumpskirtCommandSecretary
   entities:
   - uid: 104
     components:
@@ -1621,7 +1621,7 @@ entities:
       pos: 24.5,-21.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpskirtIS14CommandSecretary
+      text: IS14ClothingUniformJumpskirtCommandSecretary
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1629,7 +1629,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpskirtIS14HosMilitia
+- proto: IS14ClothingUniformJumpskirtHosMilitia
   entities:
   - uid: 105
     components:
@@ -1637,7 +1637,7 @@ entities:
       pos: 28.5,-21.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpskirtIS14HosMilitia
+      text: IS14ClothingUniformJumpskirtHosMilitia
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1645,7 +1645,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpskirtIS14IVK
+- proto: IS14ClothingUniformJumpskirtIVK
   entities:
   - uid: 106
     components:
@@ -1653,7 +1653,7 @@ entities:
       pos: 0.5,-23.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpskirtIS14IVK
+      text: IS14ClothingUniformJumpskirtIVK
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1661,7 +1661,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpskirtIS14Lawyer
+- proto: IS14ClothingUniformJumpskirtLawyer
   entities:
   - uid: 107
     components:
@@ -1669,7 +1669,7 @@ entities:
       pos: 4.5,-23.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpskirtIS14Lawyer
+      text: IS14ClothingUniformJumpskirtLawyer
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1677,7 +1677,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpskirtIS14MupRepresentative
+- proto: IS14ClothingUniformJumpskirtMupRepresentative
   entities:
   - uid: 108
     components:
@@ -1685,7 +1685,7 @@ entities:
       pos: 8.5,-23.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpskirtIS14MupRepresentative
+      text: IS14ClothingUniformJumpskirtMupRepresentative
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1693,7 +1693,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpskirtIS14Postman
+- proto: IS14ClothingUniformJumpskirtPostman
   entities:
   - uid: 109
     components:
@@ -1701,7 +1701,7 @@ entities:
       pos: 12.5,-23.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpskirtIS14Postman
+      text: IS14ClothingUniformJumpskirtPostman
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1709,7 +1709,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpskirtIS14Qm
+- proto: IS14ClothingUniformJumpskirtQm
   entities:
   - uid: 110
     components:
@@ -1717,7 +1717,7 @@ entities:
       pos: 16.5,-23.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpskirtIS14Qm
+      text: IS14ClothingUniformJumpskirtQm
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1725,7 +1725,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14Captain
+- proto: IS14ClothingUniformJumpsuitCaptain
   entities:
   - uid: 111
     components:
@@ -1733,7 +1733,7 @@ entities:
       pos: 20.5,-23.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14Captain
+      text: IS14ClothingUniformJumpsuitCaptain
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1741,7 +1741,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14CaptainFormal
+- proto: IS14ClothingUniformJumpsuitCaptainFormal
   entities:
   - uid: 112
     components:
@@ -1749,7 +1749,7 @@ entities:
       pos: 24.5,-23.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14CaptainFormal
+      text: IS14ClothingUniformJumpsuitCaptainFormal
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1757,7 +1757,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14CargoTech
+- proto: IS14ClothingUniformJumpsuitCargoTech
   entities:
   - uid: 113
     components:
@@ -1765,7 +1765,7 @@ entities:
       pos: 28.5,-23.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14CargoTech
+      text: IS14ClothingUniformJumpsuitCargoTech
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1773,7 +1773,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14CargoTechVest
+- proto: IS14ClothingUniformJumpsuitCargoTechVest
   entities:
   - uid: 114
     components:
@@ -1781,7 +1781,7 @@ entities:
       pos: 0.5,-25.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14CargoTechVest
+      text: IS14ClothingUniformJumpsuitCargoTechVest
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1789,7 +1789,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14Ce
+- proto: IS14ClothingUniformJumpsuitCe
   entities:
   - uid: 115
     components:
@@ -1797,7 +1797,7 @@ entities:
       pos: 4.5,-25.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14Ce
+      text: IS14ClothingUniformJumpsuitCe
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1805,7 +1805,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14CeWork
+- proto: IS14ClothingUniformJumpsuitCeWork
   entities:
   - uid: 116
     components:
@@ -1813,7 +1813,7 @@ entities:
       pos: 8.5,-25.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14CeWork
+      text: IS14ClothingUniformJumpsuitCeWork
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1821,7 +1821,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14Cmo
+- proto: IS14ClothingUniformJumpsuitCmo
   entities:
   - uid: 117
     components:
@@ -1829,7 +1829,7 @@ entities:
       pos: 12.5,-25.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14Cmo
+      text: IS14ClothingUniformJumpsuitCmo
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1837,7 +1837,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14CommandSecretary
+- proto: IS14ClothingUniformJumpsuitCommandSecretary
   entities:
   - uid: 118
     components:
@@ -1845,7 +1845,7 @@ entities:
       pos: 16.5,-25.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14CommandSecretary
+      text: IS14ClothingUniformJumpsuitCommandSecretary
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1853,7 +1853,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14CrbOfficer
+- proto: IS14ClothingUniformJumpsuitCrbOfficer
   entities:
   - uid: 119
     components:
@@ -1861,7 +1861,7 @@ entities:
       pos: 20.5,-25.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14CrbOfficer
+      text: IS14ClothingUniformJumpsuitCrbOfficer
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1869,7 +1869,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14Expeditioner
+- proto: IS14ClothingUniformJumpsuitExpeditioner
   entities:
   - uid: 120
     components:
@@ -1877,7 +1877,7 @@ entities:
       pos: 24.5,-25.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14Expeditioner
+      text: IS14ClothingUniformJumpsuitExpeditioner
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1885,7 +1885,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14FormalMupRepresentative
+- proto: IS14ClothingUniformJumpsuitFormalMupRepresentative
   entities:
   - uid: 121
     components:
@@ -1893,7 +1893,7 @@ entities:
       pos: 28.5,-25.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14FormalMupRepresentative
+      text: IS14ClothingUniformJumpsuitFormalMupRepresentative
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1901,7 +1901,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14Hop
+- proto: IS14ClothingUniformJumpsuitHop
   entities:
   - uid: 122
     components:
@@ -1909,7 +1909,7 @@ entities:
       pos: 0.5,-27.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14Hop
+      text: IS14ClothingUniformJumpsuitHop
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1917,7 +1917,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14HopFormal
+- proto: IS14ClothingUniformJumpsuitHopFormal
   entities:
   - uid: 123
     components:
@@ -1925,7 +1925,7 @@ entities:
       pos: 4.5,-27.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14HopFormal
+      text: IS14ClothingUniformJumpsuitHopFormal
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1933,7 +1933,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14HosMilitia
+- proto: IS14ClothingUniformJumpsuitHosMilitia
   entities:
   - uid: 124
     components:
@@ -1941,7 +1941,7 @@ entities:
       pos: 8.5,-27.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14HosMilitia
+      text: IS14ClothingUniformJumpsuitHosMilitia
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1949,7 +1949,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14Investigator
+- proto: IS14ClothingUniformJumpsuitInvestigator
   entities:
   - uid: 125
     components:
@@ -1957,7 +1957,7 @@ entities:
       pos: 12.5,-27.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14Investigator
+      text: IS14ClothingUniformJumpsuitInvestigator
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1965,7 +1965,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14Lawyer
+- proto: IS14ClothingUniformJumpsuitLawyer
   entities:
   - uid: 126
     components:
@@ -1973,7 +1973,7 @@ entities:
       pos: 16.5,-27.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14Lawyer
+      text: IS14ClothingUniformJumpsuitLawyer
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1981,7 +1981,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14MedOfficerJumpsuit
+- proto: IS14ClothingUniformJumpsuitMedOfficerJumpsuit
   entities:
   - uid: 127
     components:
@@ -1989,7 +1989,7 @@ entities:
       pos: 20.5,-27.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14MedOfficerJumpsuit
+      text: IS14ClothingUniformJumpsuitMedOfficerJumpsuit
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -1997,7 +1997,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14MilitiaCeremonial
+- proto: IS14ClothingUniformJumpsuitMilitiaCeremonial
   entities:
   - uid: 128
     components:
@@ -2005,7 +2005,7 @@ entities:
       pos: 24.5,-27.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14MilitiaCeremonial
+      text: IS14ClothingUniformJumpsuitMilitiaCeremonial
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -2013,7 +2013,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14MilitiaFormal
+- proto: IS14ClothingUniformJumpsuitMilitiaFormal
   entities:
   - uid: 129
     components:
@@ -2021,7 +2021,7 @@ entities:
       pos: 28.5,-27.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14MilitiaFormal
+      text: IS14ClothingUniformJumpsuitMilitiaFormal
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -2029,7 +2029,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14MilitiaJumpsuit
+- proto: IS14ClothingUniformJumpsuitMilitiaJumpsuit
   entities:
   - uid: 130
     components:
@@ -2037,7 +2037,7 @@ entities:
       pos: 0.5,-29.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14MilitiaJumpsuit
+      text: IS14ClothingUniformJumpsuitMilitiaJumpsuit
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -2045,7 +2045,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14MilitiaSummer
+- proto: IS14ClothingUniformJumpsuitMilitiaSummer
   entities:
   - uid: 131
     components:
@@ -2053,7 +2053,7 @@ entities:
       pos: 4.5,-29.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14MilitiaSummer
+      text: IS14ClothingUniformJumpsuitMilitiaSummer
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -2061,7 +2061,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14MupRepresentative
+- proto: IS14ClothingUniformJumpsuitMupRepresentative
   entities:
   - uid: 132
     components:
@@ -2069,7 +2069,7 @@ entities:
       pos: 8.5,-29.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14MupRepresentative
+      text: IS14ClothingUniformJumpsuitMupRepresentative
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -2077,7 +2077,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14PilotJumpsuit
+- proto: IS14ClothingUniformJumpsuitPilotJumpsuit
   entities:
   - uid: 133
     components:
@@ -2085,7 +2085,7 @@ entities:
       pos: 12.5,-29.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14PilotJumpsuit
+      text: IS14ClothingUniformJumpsuitPilotJumpsuit
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -2093,7 +2093,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14Postman
+- proto: IS14ClothingUniformJumpsuitPostman
   entities:
   - uid: 134
     components:
@@ -2101,7 +2101,7 @@ entities:
       pos: 16.5,-29.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14Postman
+      text: IS14ClothingUniformJumpsuitPostman
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -2109,7 +2109,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14Prisoner
+- proto: IS14ClothingUniformJumpsuitPrisoner
   entities:
   - uid: 135
     components:
@@ -2117,7 +2117,7 @@ entities:
       pos: 20.5,-29.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14Prisoner
+      text: IS14ClothingUniformJumpsuitPrisoner
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -2125,7 +2125,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14Qm
+- proto: IS14ClothingUniformJumpsuitQm
   entities:
   - uid: 136
     components:
@@ -2133,7 +2133,7 @@ entities:
       pos: 24.5,-29.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14Qm
+      text: IS14ClothingUniformJumpsuitQm
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -2141,7 +2141,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14Rd
+- proto: IS14ClothingUniformJumpsuitRd
   entities:
   - uid: 137
     components:
@@ -2149,7 +2149,7 @@ entities:
       pos: 28.5,-29.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14Rd
+      text: IS14ClothingUniformJumpsuitRd
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -2157,7 +2157,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14RdWhite
+- proto: IS14ClothingUniformJumpsuitRdWhite
   entities:
   - uid: 138
     components:
@@ -2165,7 +2165,7 @@ entities:
       pos: 0.5,-31.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14RdWhite
+      text: IS14ClothingUniformJumpsuitRdWhite
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -2173,7 +2173,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: ClothingUniformJumpsuitIS14SeniorExpeditioner
+- proto: IS14ClothingUniformJumpsuitSeniorExpeditioner
   entities:
   - uid: 139
     components:
@@ -2181,7 +2181,7 @@ entities:
       pos: 4.5,-31.5
       parent: 2
     - type: MapText
-      text: ClothingUniformJumpsuitIS14SeniorExpeditioner
+      text: IS14ClothingUniformJumpsuitSeniorExpeditioner
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand
@@ -2189,7 +2189,7 @@ entities:
       triggerOnce: true
       components:
       - type: MapText
-- proto: JetpackIS14Militia
+- proto: IS14JetpackMilitia
   entities:
   - uid: 140
     components:
@@ -2197,7 +2197,7 @@ entities:
       pos: 8.5,-31.5
       parent: 2
     - type: MapText
-      text: JetpackIS14Militia
+      text: IS14JetpackMilitia
       fontSize: 10
       offset: 0,30
     - type: TriggerOnGotEquippedHand

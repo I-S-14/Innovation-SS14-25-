@@ -8,7 +8,7 @@
 - type: loadout
   id: IS14MupRepresentativeCloak
   equipment:
-    neck: ClothingNeckIS14MupRepresentative
+    neck: IS14ClothingNeckMupRepresentative
 
 - type: loadout
   id: IS14MupRepresentativeDuffel
@@ -18,19 +18,19 @@
 - type: loadout
   id: IS14MupRepresentativeFormal
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14FormalMupRepresentative
+    jumpsuit: IS14ClothingUniformJumpsuitFormalMupRepresentative
   groupBy: "jumpsuit"
 
 - type: loadout
   id: IS14MupRepresentativeJumpskirt
   equipment:
-    jumpsuit: ClothingUniformJumpskirtIS14MupRepresentative
+    jumpsuit: IS14ClothingUniformJumpskirtMupRepresentative
   groupBy: "jumpskirt"
 
 - type: loadout
   id: IS14MupRepresentativeJumpsuit
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14MupRepresentative
+    jumpsuit: IS14ClothingUniformJumpsuitMupRepresentative
   groupBy: "jumpsuit"
 
 - type: loadout

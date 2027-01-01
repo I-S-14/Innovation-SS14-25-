@@ -2,7 +2,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14HopBeret
+  id: IS14ClothingHeadHopBeret
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Command/HeadOfPersonnel/hop_beret.rsi
@@ -11,7 +11,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14HopCap
+  id: IS14ClothingHeadHopCap
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Command/HeadOfPersonnel/hop_cap.rsi
@@ -20,7 +20,7 @@
 
 - type: entity
   parent: ClothingNeckBase
-  id: ClothingNeckIS14HopCloak
+  id: IS14ClothingNeckHopCloak
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Neck/Command/HeadOfPersonnel/hop_cloak.rsi
@@ -30,8 +30,8 @@
     stealGroup: [HeadCloak]
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14Hop
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitHop
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Command/HeadOfPersonnel/hop.rsi
@@ -41,8 +41,8 @@
       path: /Audio/Items/jumpsuit_equip.ogg
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14HopFormal
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitHopFormal
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Command/HeadOfPersonnel/hop_formal.rsi

@@ -8,12 +8,12 @@
 - type: loadout
   id: IS14IvkBeret
   equipment:
-    head: ClothingHeadIS14IVKBeret
+    head: IS14ClothingHeadIVKBeret
 
 - type: loadout
   id: IS14IvkBoots
   equipment:
-    shoes: ClothingShoesIS14MilitiaBoots
+    shoes: IS14ClothingShoesMilitiaBoots
 
 # ========================
 # Lawyer (militia)
@@ -22,7 +22,7 @@
 - type: loadout
   id: IS14IvkCap
   equipment:
-    head: ClothingHeadIS14IVKCap
+    head: IS14ClothingHeadIVKCap
 
 - type: loadout
   id: IS14IvkDuffel
@@ -32,7 +32,7 @@
 - type: loadout
   id: IS14IvkJumpskirt
   equipment:
-    jumpsuit: ClothingUniformJumpskirtIS14IVK
+    jumpsuit: IS14ClothingUniformJumpskirtIVK
   groupBy: "jumpskirt"
 
 - type: loadout
@@ -43,12 +43,12 @@
 - type: loadout
   id: IS14IvkShinel
   equipment:
-    outerClothing: ClothingOuterIS14IVKShinel
+    outerClothing: IS14ClothingOuterIVKShinel
 
 - type: loadout
   id: IS14IvkVest
   equipment:
-    outerClothing: ClothingOuterIS14IVKVest
+    outerClothing: IS14ClothingOuterIVKVest
 
 - type: loadoutGroup
   id: IS14IvkBackpack

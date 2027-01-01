@@ -13,7 +13,7 @@
 - type: loadout
   id: IS14HosBeret
   equipment:
-    head: ClothingHeadIS14HosBeret
+    head: IS14ClothingHeadHosBeret
 
 - type: loadout
   id: IS14HosBoots
@@ -28,32 +28,32 @@
 - type: loadout
   id: IS14HosMilitiaBelt
   equipment:
-    belt: ClothingBeltIS14HosMilitia
+    belt: IS14ClothingBeltHosMilitia
 
 - type: loadout
   id: IS14HosMilitiaBeret
   equipment:
-    head: ClothingHeadIS14HosMilitiaBeret
+    head: IS14ClothingHeadHosMilitiaBeret
 
 - type: loadout
   id: IS14HosMilitiaBoots
   equipment:
-    shoes: ClothingShoesIS14MilitiaBoots
+    shoes: IS14ClothingShoesMilitiaBoots
 
 - type: loadout
   id: IS14HosMilitiaCap
   equipment:
-    head: ClothingHeadIS14HosMilitiaCap
+    head: IS14ClothingHeadHosMilitiaCap
 
 - type: loadout
   id: IS14HosMilitiaCloak
   equipment:
-    neck: ClothingNeckIS14HosMilitiaCloak
+    neck: IS14ClothingNeckHosMilitiaCloak
 
 - type: loadout
   id: IS14HosMilitiaGloves
   equipment:
-    gloves: ClothingHandsIS14HosMilitiaGloves
+    gloves: IS14ClothingHandsHosMilitiaGloves
 
 # ========================
 # Command secretary
@@ -62,29 +62,29 @@
 - type: loadout
   id: IS14HosMilitiaGreatcoat
   equipment:
-    outerClothing: ClothingOuterIS14HosMilitiaGreatcoat
+    outerClothing: IS14ClothingOuterHosMilitiaGreatcoat
 
 - type: loadout
   id: IS14HosMilitiaJacket
   equipment:
-    outerClothing: ClothingOuterIS14HosMilitiaJacket
+    outerClothing: IS14ClothingOuterHosMilitiaJacket
 
 - type: loadout
   id: IS14HosMilitiaJumpskirt
   equipment:
-    jumpsuit: ClothingUniformJumpskirtIS14HosMilitia
+    jumpsuit: IS14ClothingUniformJumpskirtHosMilitia
   groupBy: "jumpskirt"
 
 - type: loadout
   id: IS14HosMilitiaJumpsuit
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14HosMilitia
+    jumpsuit: IS14ClothingUniformJumpsuitHosMilitia
   groupBy: "jumpsuit"
 
 - type: loadout
   id: IS14HosMilitiaTacticalBoots
   equipment:
-    shoes: ClothingShoesIS14HosMilitiaBoots
+    shoes: IS14ClothingShoesHosMilitiaBoots
 
 - type: loadout
   id: IS14HosSatchel

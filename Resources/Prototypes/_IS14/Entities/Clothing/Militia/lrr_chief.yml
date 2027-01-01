@@ -2,7 +2,7 @@
 
 - type: entity
   parent: ClothingHeadHardsuitWithLightBase
-  id: ClothingHeadHelmetIS14LrrChief
+  id: IS14ClothingHeadHelmetLrrChief
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Militia/LrrChief/lrr_chief_helmet.rsi
@@ -11,7 +11,7 @@
 
 - type: entity
   parent: ClothingOuterHardsuitBase
-  id: ClothingOuterHardsuitIS14LrrChief
+  id: IS14ClothingOuterHardsuitLrrChief
   components:
   - type: Sprite
     sprite: _IS14/Clothing/OuterClothing/Militia/LrrChief/lrr_chief_suit.rsi
@@ -48,4 +48,4 @@
     damageCoefficient: 0.6
   - type: ToggleableClothing
     clothingPrototypes:
-      head: ClothingHeadHelmetIS14LrrChief
+      head: IS14ClothingHeadHelmetLrrChief

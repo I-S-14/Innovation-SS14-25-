@@ -8,12 +8,12 @@
 - type: loadout
   id: IS14InternalControlExecutorBelt
   equipment:
-    belt: ClothingBeltIS14Militia
+    belt: IS14ClothingBeltMilitia
 
 - type: loadout
   id: IS14InternalControlExecutorBeret
   equipment:
-    head: ClothingHeadIS14MilitiaBeret
+    head: IS14ClothingHeadMilitiaBeret
 
 - type: loadout
   id: IS14InternalControlExecutorBoots
@@ -23,7 +23,7 @@
 - type: loadout
   id: IS14InternalControlExecutorCap
   equipment:
-    head: ClothingHeadIS14MilitiaCap
+    head: IS14ClothingHeadMilitiaCap
 
 - type: loadout
   id: IS14InternalControlExecutorDuffel
@@ -42,18 +42,18 @@
 - type: loadout
   id: IS14InternalControlExecutorJacket
   equipment:
-    outerClothing: ClothingOuterIS14MilitiaFormalJacket
+    outerClothing: IS14ClothingOuterMilitiaFormalJacket
 
 - type: loadout
   id: IS14InternalControlExecutorJumpsuit
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14MilitiaFormal
+    jumpsuit: IS14ClothingUniformJumpsuitMilitiaFormal
   groupBy: "jumpsuit"
 
 - type: loadout
   id: IS14InternalControlExecutorMilitiaBoots
   equipment:
-    shoes: ClothingShoesIS14MilitiaBoots
+    shoes: IS14ClothingShoesMilitiaBoots
 
 - type: loadout
   id: IS14InternalControlExecutorSatchel

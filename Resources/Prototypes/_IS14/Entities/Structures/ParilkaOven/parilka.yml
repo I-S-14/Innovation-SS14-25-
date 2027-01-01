@@ -1,5 +1,5 @@
 - type: entity
-  id: ParilkaOven
+  id: IS14ParilkaOven
   parent: BaseStructureDynamic
   name: parilka oven
   description: "A traditional Russian steam bath oven, used to heat the parilka and create steam by pouring water over hot stones."

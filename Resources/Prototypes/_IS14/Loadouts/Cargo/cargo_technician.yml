@@ -13,7 +13,7 @@
 - type: loadout
   id: IS14CargoTechCap
   equipment:
-    head: ClothingHeadIS14CargoTechCap
+    head: IS14ClothingHeadCargoTechCap
 
 - type: loadout
   id: IS14CargoTechDuffel
@@ -32,7 +32,7 @@
 - type: loadout
   id: IS14CargoTechJumpsuit
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14CargoTech
+    jumpsuit: IS14ClothingUniformJumpsuitCargoTech
   groupBy: "jumpsuit"
 
 - type: loadout
@@ -43,7 +43,7 @@
 - type: loadout
   id: IS14CargoTechVest
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14CargoTechVest
+    jumpsuit: IS14ClothingUniformJumpsuitCargoTechVest
   groupBy: "jumpsuit"
 
 # The postman set has no job of its own yet, so the cargo technician wears it.
@@ -51,24 +51,24 @@
 - type: loadout
   id: IS14PostmanCap
   equipment:
-    head: ClothingHeadIS14PostmanCap
+    head: IS14ClothingHeadPostmanCap
 
 - type: loadout
   id: IS14PostmanJumpskirt
   equipment:
-    jumpsuit: ClothingUniformJumpskirtIS14Postman
+    jumpsuit: IS14ClothingUniformJumpskirtPostman
   groupBy: "jumpskirt"
 
 - type: loadout
   id: IS14PostmanJumpsuit
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14Postman
+    jumpsuit: IS14ClothingUniformJumpsuitPostman
   groupBy: "jumpsuit"
 
 - type: loadout
   id: IS14PostmanPilotka
   equipment:
-    head: ClothingHeadIS14PostmanPilotka
+    head: IS14ClothingHeadPostmanPilotka
 
 - type: loadoutGroup
   id: IS14CargoTechBackpack

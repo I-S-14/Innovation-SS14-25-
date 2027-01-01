@@ -2,7 +2,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14AssaultHelmetBlue
+  id: IS14ClothingHeadAssaultHelmetBlue
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Militia/assault_helmet_blue.rsi
@@ -12,7 +12,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14AssaultHelmetGreen
+  id: IS14ClothingHeadAssaultHelmetGreen
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Militia/assault_helmet_green.rsi
@@ -22,7 +22,7 @@
 
 - type: entity
   parent: ClothingOuterBase
-  id: ClothingOuterIS14RiotVest
+  id: IS14ClothingOuterRiotVest
   components:
   - type: Sprite
     sprite: _IS14/Clothing/OuterClothing/Militia/riot_vest.rsi

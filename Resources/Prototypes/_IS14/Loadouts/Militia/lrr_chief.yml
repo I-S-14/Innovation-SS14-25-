@@ -23,7 +23,7 @@
 - type: loadout
   id: IS14LrrChiefMilitiaBoots
   equipment:
-    shoes: ClothingShoesIS14MilitiaBoots
+    shoes: IS14ClothingShoesMilitiaBoots
 
 - type: loadout
   id: IS14LrrChiefSatchel

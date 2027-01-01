@@ -2,7 +2,7 @@
 
 - type: entity
   parent: ClothingHeadHardsuitWithLightBase
-  id: ClothingHeadHelmetIS14Pilot
+  id: IS14ClothingHeadHelmetPilot
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Militia/Pilot/pilot_helmet.rsi
@@ -11,7 +11,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14MilitiaPilotka
+  id: IS14ClothingHeadMilitiaPilotka
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Militia/Militia/militia_pilotka.rsi
@@ -21,7 +21,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14PostmanPilotka
+  id: IS14ClothingHeadPostmanPilotka
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Cargo/Postman/postman_pilotka.rsi
@@ -31,7 +31,7 @@
 
 - type: entity
   parent: ClothingOuterHardsuitBase
-  id: ClothingOuterHardsuitIS14Pilot
+  id: IS14ClothingOuterHardsuitPilot
   components:
   - type: Sprite
     sprite: _IS14/Clothing/OuterClothing/Militia/Pilot/pilot_suit.rsi
@@ -68,11 +68,11 @@
     damageCoefficient: 0.6
   - type: ToggleableClothing
     clothingPrototypes:
-      head: ClothingHeadHelmetIS14Pilot
+      head: IS14ClothingHeadHelmetPilot
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14PilotJumpsuit
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitPilotJumpsuit
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Militia/Pilot/pilot_jumpsuit.rsi
@@ -83,7 +83,7 @@
 
 - type: entity
   parent: ClothingHeadset
-  id: ClothingHeadsetIS14Pilot
+  id: IS14ClothingHeadsetPilot
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Militia/Pilot/pilot_headset.rsi

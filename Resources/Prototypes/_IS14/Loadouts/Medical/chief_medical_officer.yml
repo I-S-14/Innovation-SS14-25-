@@ -3,22 +3,22 @@
 - type: loadout
   id: IS14CmoBeret
   equipment:
-    head: ClothingHeadIS14CmoBeret
+    head: IS14ClothingHeadCmoBeret
 
 - type: loadout
   id: IS14CmoCloak
   equipment:
-    neck: ClothingNeckIS14CmoCloak
+    neck: IS14ClothingNeckCmoCloak
 
 - type: loadout
   id: IS14CmoFormalCloak
   equipment:
-    neck: ClothingNeckIS14CmoFormalCloak
+    neck: IS14ClothingNeckCmoFormalCloak
 
 - type: loadout
   id: IS14CmoFormalRobe
   equipment:
-    outerClothing: ClothingOuterIS14CmoFormalRobe
+    outerClothing: IS14ClothingOuterCmoFormalRobe
 
 # ========================
 # Research Director
@@ -27,13 +27,13 @@
 - type: loadout
   id: IS14CmoJumpsuit
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14Cmo
+    jumpsuit: IS14ClothingUniformJumpsuitCmo
   groupBy: "jumpsuit"
 
 - type: loadout
   id: IS14CmoRobe
   equipment:
-    outerClothing: ClothingOuterIS14CmoRobe
+    outerClothing: IS14ClothingOuterCmoRobe
 
 - type: loadout
   id: IS14MedicalDoctorBackpack

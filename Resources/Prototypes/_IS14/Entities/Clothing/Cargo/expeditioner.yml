@@ -2,7 +2,7 @@
 
 - type: entity
   parent: ClothingHeadHardsuitWithLightBase
-  id: ClothingHeadHelmetIS14Expeditioner
+  id: IS14ClothingHeadHelmetExpeditioner
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Cargo/Expeditioner/expeditioner_helmet.rsi
@@ -11,7 +11,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14ExpeditionerBeret
+  id: IS14ClothingHeadExpeditionerBeret
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Cargo/Expeditioner/expeditioner_beret.rsi
@@ -21,7 +21,7 @@
 
 - type: entity
   parent: ClothingMaskGas
-  id: ClothingMaskIS14ExpeditionerRespirator
+  id: IS14ClothingMaskExpeditionerRespirator
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Masks/Cargo/Expeditioner/expeditioner_respirator.rsi
@@ -36,7 +36,7 @@
 
 - type: entity
   parent: ClothingOuterHardsuitBase
-  id: ClothingOuterHardsuitIS14Expeditioner
+  id: IS14ClothingOuterHardsuitExpeditioner
   components:
   - type: Sprite
     sprite: _IS14/Clothing/OuterClothing/Cargo/Expeditioner/expeditioner_suit.rsi
@@ -80,11 +80,11 @@
     damageCoefficient: 0.7
   - type: ToggleableClothing
     clothingPrototypes:
-      head: ClothingHeadHelmetIS14Expeditioner
+      head: IS14ClothingHeadHelmetExpeditioner
 
 - type: entity
   parent: ClothingOuterBase
-  id: ClothingOuterIS14ExpeditionerArmor
+  id: IS14ClothingOuterExpeditionerArmor
   components:
   - type: Sprite
     sprite: _IS14/Clothing/OuterClothing/Cargo/Expeditioner/expeditioner_armor.rsi
@@ -117,8 +117,8 @@
     damageCoefficient: 0.8
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14Expeditioner
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitExpeditioner
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Cargo/Expeditioner/expeditioner.rsi

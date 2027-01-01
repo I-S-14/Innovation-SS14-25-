@@ -1,6 +1,6 @@
 - type: entity
   parent: BaseAction
-  id: ActionModsuitToggleDeploy
+  id: IS14ActionModsuitToggleDeploy
   name: Deploy MODsuit
   description: Deploys or retracts every part of the suit.
   components:
@@ -20,7 +20,7 @@
 
 - type: entity
   parent: BaseAction
-  id: ActionModsuitToggleSeal
+  id: IS14ActionModsuitToggleSeal
   name: Seal MODsuit
   description: Seals or unseals the deployed parts, one at a time.
   components:
@@ -38,7 +38,7 @@
 
 - type: entity
   parent: BaseAction
-  id: ActionModsuitOpenPanel
+  id: IS14ActionModsuitOpenPanel
   name: MODsuit panel
   description: Opens the suit's readout — charge, plating, modules and their settings.
   components:
@@ -52,7 +52,7 @@
 
 - type: entity
   parent: BaseAction
-  id: ActionModsuitOpenModules
+  id: IS14ActionModsuitOpenModules
   name: MODsuit modules
   description: Brings up the module ring for quick switching.
   components:

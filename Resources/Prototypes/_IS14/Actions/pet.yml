@@ -1,6 +1,6 @@
 - type: entity
   parent: BaseAction
-  id: ActionPetStay
+  id: IS14ActionPetStay
   name: Stay
   description: Order to stay
   components:
@@ -19,7 +19,7 @@
 
 - type: entity
   parent: BaseAction
-  id: ActionPetAttack
+  id: IS14ActionPetAttack
   name: Attack
   description: Order to attack
   components:
@@ -39,7 +39,7 @@
 
 - type: entity
   parent: BaseAction
-  id: ActionPetFollow
+  id: IS14ActionPetFollow
   name: Follow
   description: Order to follow
   components:

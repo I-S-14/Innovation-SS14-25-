@@ -34,7 +34,7 @@
           True: {state: icon-activated}
           False: {state: icon}
   - type: ToggleClothing
-    action: ActionOutClaws
+    action: IS14ActionOutClaws
     mustEquip: false
   - type: Tag
     tags:
@@ -65,7 +65,7 @@
 
 - type: entity
   parent: BaseAction
-  id: ActionOutClaws
+  id: IS14ActionOutClaws
   name: Out Claws
   description: Out claws of your gloves
   components:

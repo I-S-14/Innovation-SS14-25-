@@ -1,14 +1,14 @@
 - type: entity
   parent: ClothingHeadset
-  id: ClothingHeadsetIS14Command
+  id: IS14ClothingHeadsetCommand
   name: command headset
   description: The ostentatious earpiece marks its wearer as a senior official.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Command
-      - EncryptionKeyIS14Common
+      - IS14EncryptionKeyCommand
+      - IS14EncryptionKeyCommon
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/command.rsi
   - type: Clothing
@@ -16,16 +16,16 @@
 
 - type: entity
   parent: ClothingHeadsetAlt
-  id: ClothingHeadsetIS14ResearchDirector
+  id: IS14ClothingHeadsetResearchDirector
   name: research director's over-ear headset
   description: Produces a perfectly natural electrical spark when charged.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Science
-      - EncryptionKeyIS14Command
-      - EncryptionKeyIS14Common
+      - IS14EncryptionKeyScience
+      - IS14EncryptionKeyCommand
+      - IS14EncryptionKeyCommon
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/researchdirector.rsi
   - type: Clothing
@@ -33,16 +33,16 @@
 
 - type: entity
   parent: ClothingHeadsetAlt
-  id: ClothingHeadsetIS14ChiefMedicalOfficer
+  id: IS14ClothingHeadsetChiefMedicalOfficer
   name: chief medical officer's over-ear headset
   description: Constantly slips out of place during surgery.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Medical
-      - EncryptionKeyIS14Command
-      - EncryptionKeyIS14Common
+      - IS14EncryptionKeyMedical
+      - IS14EncryptionKeyCommand
+      - IS14EncryptionKeyCommon
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/chiefmedicalofficer.rsi
   - type: Clothing
@@ -50,16 +50,16 @@
 
 - type: entity
   parent: ClothingHeadsetAlt
-  id: ClothingHeadsetIS14ChiefEngineer
+  id: IS14ClothingHeadsetChiefEngineer
   name: chief engineer's over-ear headset
   description: The reused materials are quite noticeable.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Engineering
-      - EncryptionKeyIS14Command
-      - EncryptionKeyIS14Common
+      - IS14EncryptionKeyEngineering
+      - IS14EncryptionKeyCommand
+      - IS14EncryptionKeyCommon
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/chiefengineer.rsi
   - type: Clothing
@@ -67,14 +67,14 @@
 
 - type: entity
   parent: ClothingHeadsetAlt
-  id: ClothingHeadsetIS14CommandAlt
+  id: IS14ClothingHeadsetCommandAlt
   name: command over-ear headset
   description: Features built-in ear warmers.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Captain
+      - IS14EncryptionKeyCaptain
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/commandalt.rsi
   - type: Clothing
@@ -82,16 +82,16 @@
 
 - type: entity
   parent: ClothingHeadsetAlt
-  id: ClothingHeadsetIS14HeadOfMilitia
+  id: IS14ClothingHeadsetHeadOfMilitia
   name: head of militia's over-ear headset
   description: The flashing light was removed from the design to cut costs.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Militia
-      - EncryptionKeyIS14Command
-      - EncryptionKeyIS14Common
+      - IS14EncryptionKeyMilitia
+      - IS14EncryptionKeyCommand
+      - IS14EncryptionKeyCommon
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/headofmilitia.rsi
   - type: Clothing
@@ -99,16 +99,16 @@
 
 - type: entity
   parent: ClothingHeadsetAlt
-  id: ClothingHeadsetIS14HeadOfSupply
+  id: IS14ClothingHeadsetHeadOfSupply
   name: expedition and supply director's over-ear headset
   description: A special dial increases the volume of issued orders.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Supply
-      - EncryptionKeyIS14Command
-      - EncryptionKeyIS14Common
+      - IS14EncryptionKeySupply
+      - IS14EncryptionKeyCommand
+      - IS14EncryptionKeyCommon
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/headofsupply.rsi
   - type: Clothing
@@ -116,15 +116,15 @@
 
 - type: entity
   parent: ClothingHeadset
-  id: ClothingHeadsetIS14Engineering
+  id: IS14ClothingHeadsetEngineering
   name: engineering headset
   description: Repair instructions are engraved on the side of the headset.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Engineering
-      - EncryptionKeyIS14Common
+      - IS14EncryptionKeyEngineering
+      - IS14EncryptionKeyCommon
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/engineering.rsi
   - type: Clothing
@@ -132,15 +132,15 @@
 
 - type: entity
   parent: ClothingHeadset
-  id: ClothingHeadsetIS14Medical
+  id: IS14ClothingHeadsetMedical
   name: medical headset
   description: Inspect the earpieces before putting it on.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Medical
-      - EncryptionKeyIS14Common
+      - IS14EncryptionKeyMedical
+      - IS14EncryptionKeyCommon
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/medical.rsi
   - type: Clothing
@@ -148,16 +148,16 @@
 
 - type: entity
   parent: ClothingHeadset
-  id: ClothingHeadsetIS14MedicalOfficer
+  id: IS14ClothingHeadsetMedicalOfficer
   name: medical officer headset
   description: Combines the defects of militia and medical headsets.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Militia
-      - EncryptionKeyIS14Medical
-      - EncryptionKeyIS14Common
+      - IS14EncryptionKeyMilitia
+      - IS14EncryptionKeyMedical
+      - IS14EncryptionKeyCommon
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/medicalofficer.rsi
   - type: Clothing
@@ -165,15 +165,15 @@
 
 - type: entity
   parent: ClothingHeadset
-  id: ClothingHeadsetIS14Militia
+  id: IS14ClothingHeadsetMilitia
   name: militia headset
   description: Sometimes protects the wearer's ears from a kick.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Militia
-      - EncryptionKeyIS14Common
+      - IS14EncryptionKeyMilitia
+      - IS14EncryptionKeyCommon
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/militia.rsi
   - type: Clothing
@@ -181,14 +181,14 @@
 
 - type: entity
   parent: ClothingHeadset
-  id: ClothingHeadsetIS14MOKO
+  id: IS14ClothingHeadsetMOKO
   name: MOKO headset
   description: Helps identify the most senior official in a crowd of personnel.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14MOKO
+      - IS14EncryptionKeyMOKO
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/moko.rsi
   - type: Clothing
@@ -196,15 +196,15 @@
 
 - type: entity
   parent: ClothingHeadset
-  id: ClothingHeadsetIS14Science
+  id: IS14ClothingHeadsetScience
   name: research center headset
   description: Features a built-in AI voice assistant (a laborer).
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Science
-      - EncryptionKeyIS14Common
+      - IS14EncryptionKeyScience
+      - IS14EncryptionKeyCommon
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/science.rsi
   - type: Clothing
@@ -212,14 +212,14 @@
 
 - type: entity
   parent: ClothingHeadset
-  id: ClothingHeadsetIS14Worker
+  id: IS14ClothingHeadsetWorker
   name: worker headset
   description: Awkward but necessary, it is always threatening to fall out.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Common
+      - IS14EncryptionKeyCommon
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/worker.rsi
   - type: Clothing
@@ -227,15 +227,15 @@
 
 - type: entity
   parent: ClothingHeadset
-  id: ClothingHeadsetIS14Service
+  id: IS14ClothingHeadsetService
   name: service headset
   description: Barely noticeable to customers, just as intended.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Service
-      - EncryptionKeyIS14Common
+      - IS14EncryptionKeyService
+      - IS14EncryptionKeyCommon
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/service.rsi
   - type: Clothing
@@ -243,16 +243,16 @@
 
 - type: entity
   parent: ClothingHeadset
-  id: ClothingHeadsetIS14StateProtection
+  id: IS14ClothingHeadsetStateProtection
   name: state protection service operative headset
   description: Tuned to the frequency of the department head under protection.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Command
-      - EncryptionKeyIS14Militia
-      - EncryptionKeyIS14Common
+      - IS14EncryptionKeyCommand
+      - IS14EncryptionKeyMilitia
+      - IS14EncryptionKeyCommon
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/stateprotection.rsi
   - type: Clothing
@@ -260,14 +260,14 @@
 
 - type: entity
   parent: ClothingHeadset
-  id: ClothingHeadsetIS14CRB
+  id: IS14ClothingHeadsetCRB
   name: CRB agent headset
   description: Tuned to all underground channels and several adult broadcasts.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Captain
+      - IS14EncryptionKeyCaptain
       - EncryptionKeySyndie
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/crb.rsi
@@ -276,15 +276,15 @@
 
 - type: entity
   parent: ClothingHeadset
-  id: ClothingHeadsetIS14Supply
+  id: IS14ClothingHeadsetSupply
   name: expedition and supply headset
   description: Sometimes produces interference near abandoned facilities.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Supply
-      - EncryptionKeyIS14Common
+      - IS14EncryptionKeySupply
+      - IS14EncryptionKeyCommon
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/supply.rsi
   - type: Clothing
@@ -292,16 +292,16 @@
 
 - type: entity
   parent: ClothingHeadset
-  id: ClothingHeadsetIS14JusticeRepresentative
+  id: IS14ClothingHeadsetJusticeRepresentative
   name: justice ministry representative headset
   description: Designed by law students to help each other during exams.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Legal
-      - EncryptionKeyIS14Command
-      - EncryptionKeyIS14Common
+      - IS14EncryptionKeyLegal
+      - IS14EncryptionKeyCommand
+      - IS14EncryptionKeyCommon
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/justicerepresentative.rsi
   - type: Clothing
@@ -309,15 +309,15 @@
 
 - type: entity
   parent: ClothingHeadset
-  id: ClothingHeadsetIS14Legal
+  id: IS14ClothingHeadsetLegal
   name: legal department headset
   description: Directly connected to the judge's headset to suggest how to handle the accused.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Legal
-      - EncryptionKeyIS14Common
+      - IS14EncryptionKeyLegal
+      - IS14EncryptionKeyCommon
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/legal.rsi
   - type: Clothing
@@ -325,16 +325,16 @@
 
 - type: entity
   parent: ClothingHeadsetAlt
-  id: ClothingHeadsetIS14JusticeRepresentativeAlt
+  id: IS14ClothingHeadsetJusticeRepresentativeAlt
   name: justice ministry representative over-ear headset
   description: High noise cancellation helps the wearer tune out their surroundings.
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyIS14Legal
-      - EncryptionKeyIS14Command
-      - EncryptionKeyIS14Common
+      - IS14EncryptionKeyLegal
+      - IS14EncryptionKeyCommand
+      - IS14EncryptionKeyCommon
   - type: Sprite
     sprite: _IS14/Clothing/Ears/Headsets/justicerepresentativealt.rsi
   - type: Clothing

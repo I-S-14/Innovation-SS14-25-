@@ -30,7 +30,7 @@
 - type: loadout
   id: IS14GiftDressShoes
   equipment:
-    shoes: ClothingShoesIS14DressShoesBlack
+    shoes: IS14ClothingShoesDressShoesBlack
 
 # ========================
 # Round-start defaults
@@ -41,37 +41,37 @@
 - type: loadout
   id: IS14GiftKnittedOrange
   equipment:
-    head: ClothingHeadIS14HatKnittedOrange
+    head: IS14ClothingHeadHatKnittedOrange
 
 - type: loadout
   id: IS14GiftTights
   equipment:
-    shoes: ClothingUnderIS14Tights
+    shoes: IS14ClothingUnderTights
 
 - type: loadout
   id: IS14MilitiaBelt
   equipment:
-    belt: ClothingBeltIS14Militia
+    belt: IS14ClothingBeltMilitia
 
 - type: loadout
   id: IS14MilitiaEyeScanner
   equipment:
-    eyes: ClothingEyesIS14MilitiaEyeScanner
+    eyes: IS14ClothingEyesMilitiaEyeScanner
 
 - type: loadout
   id: IS14MilitiaGlasses
   equipment:
-    eyes: ClothingEyesIS14MilitiaGlasses
+    eyes: IS14ClothingEyesMilitiaGlasses
 
 - type: loadout
   id: IS14MilitiaVisor
   equipment:
-    eyes: ClothingEyesIS14MilitiaVisor
+    eyes: IS14ClothingEyesMilitiaVisor
 
 - type: loadout
   id: IS14MilitiaWebbing
   equipment:
-    belt: ClothingBeltIS14MilitiaWebbing
+    belt: IS14ClothingBeltMilitiaWebbing
 
 - type: loadout
   id: IS14ScientistBackpack

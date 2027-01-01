@@ -1,10 +1,10 @@
-ent-ClothingHeadHelmetIS14Pilot = шлем пилота
+ent-IS14ClothingHeadHelmetPilot = шлем пилота
     .desc = Создан опираясь на многочисленные запросы пилотов десантных шаттлов, выдерживает удар бутылкой как об затылок, так и об лоб.
-ent-ClothingHeadHelmetIS14Militia = шлем милиционера
+ent-IS14ClothingHeadHelmetMilitia = шлем милиционера
     .desc = Обустроен для поддержания дыхания в разгерметизированных помещениях, внешняя бронепластина спасает от неожиданностей.
-ent-ClothingHeadHelmetIS14LrrChief = шлем главы ЛРР
+ent-IS14ClothingHeadHelmetLrrChief = шлем главы ЛРР
     .desc = Спроектирован для продолжения комфортной работы в участках в условиях разгерметизации.
-ent-ClothingHeadHelmetIS14MedOfficer = шлем медицинского офицера
+ent-IS14ClothingHeadHelmetMedOfficer = шлем медицинского офицера
     .desc = Обеспечен набором сканеров, системой поддержания жизнедеятельности и бумажкой с рецептами в правом-верхнем углу шлема.
-ent-ClothingHeadHelmetIS14Hos = шлем главы милиции
+ent-IS14ClothingHeadHelmetHos = шлем главы милиции
     .desc = Гордое облачение главы милиции служит напоминанием для подчиненных и мишенью для правонарушителей.

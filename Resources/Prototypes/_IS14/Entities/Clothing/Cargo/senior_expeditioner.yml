@@ -1,8 +1,8 @@
 # senior expeditioner clothing
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14SeniorExpeditioner
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitSeniorExpeditioner
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Cargo/SeniorExpeditioner/senior_expeditioner.rsi

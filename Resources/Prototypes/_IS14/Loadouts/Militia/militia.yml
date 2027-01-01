@@ -13,7 +13,7 @@
 - type: loadout
   id: IS14MilitiaBeret
   equipment:
-    head: ClothingHeadIS14MilitiaBeret
+    head: IS14ClothingHeadMilitiaBeret
 
 - type: loadout
   id: IS14MilitiaBoots
@@ -23,7 +23,7 @@
 - type: loadout
   id: IS14MilitiaCap
   equipment:
-    head: ClothingHeadIS14MilitiaCap
+    head: IS14ClothingHeadMilitiaCap
 
 - type: loadout
   id: IS14MilitiaDuffel
@@ -33,24 +33,24 @@
 - type: loadout
   id: IS14MilitiaFormalJacket
   equipment:
-    outerClothing: ClothingOuterIS14MilitiaFormalJacket
+    outerClothing: IS14ClothingOuterMilitiaFormalJacket
 
 - type: loadout
   id: IS14MilitiaFormalJumpsuit
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14MilitiaFormal
+    jumpsuit: IS14ClothingUniformJumpsuitMilitiaFormal
   groupBy: "jumpsuit"
 
 - type: loadout
   id: IS14MilitiaJumpsuit
   equipment:
-    jumpsuit: ClothingUniformJumpsuitIS14MilitiaJumpsuit
+    jumpsuit: IS14ClothingUniformJumpsuitMilitiaJumpsuit
   groupBy: "jumpsuit"
 
 - type: loadout
   id: IS14MilitiaPilotka
   equipment:
-    head: ClothingHeadIS14MilitiaPilotka
+    head: IS14ClothingHeadMilitiaPilotka
 
 - type: loadout
   id: IS14MilitiaSatchel

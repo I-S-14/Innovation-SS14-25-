@@ -1,6 +1,6 @@
-ent-ClothingBeltIS14Militia = пояс милиции
+ent-IS14ClothingBeltMilitia = пояс милиции
     .desc = "Бесконечность не предел!" - вот девиз кб, создавшего безразмерный ремень для сотрудников милиции.
-ent-ClothingBeltIS14MilitiaWebbing = РПС милиции
+ent-IS14ClothingBeltMilitiaWebbing = РПС милиции
     .desc = Ременно-плечевая система для хранения орудий способствования послушанию и законопорядку.
-ent-ClothingBeltIS14MedOfficerWebbing = РПС медицинского офицера
+ent-IS14ClothingBeltMedOfficerWebbing = РПС медицинского офицера
     .desc = Оснащен увеличенным объемом карманов, а также красивым красным крестиком.

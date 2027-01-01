@@ -2,7 +2,7 @@
 
 - type: entity
   parent: ClothingNeckBase
-  id: ClothingNeckIS14MupRepresentative
+  id: IS14ClothingNeckMupRepresentative
   components:
     - type: Sprite
       sprite: _IS14/Clothing/Neck/Minust/MupRepresentative/mup_representative.rsi
@@ -10,8 +10,8 @@
       stealGroup: [HeadCloak] # а почему бы и не сделать)))
 
 - type: entity
-  parent: ClothingUniformJumpskirtIS14Base
-  id: ClothingUniformJumpskirtIS14MupRepresentative
+  parent: IS14ClothingUniformJumpskirtBase
+  id: IS14ClothingUniformJumpskirtMupRepresentative
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Minust/MupRepresentative/mup_representative_skirt.rsi
@@ -21,8 +21,8 @@
       path: /Audio/Items/jumpsuit_equip.ogg
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14FormalMupRepresentative
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitFormalMupRepresentative
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Minust/MupRepresentative/formal_mup_representative.rsi
@@ -32,8 +32,8 @@
       path: /Audio/Items/jumpsuit_equip.ogg
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14MupRepresentative
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitMupRepresentative
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Minust/MupRepresentative/mup_representative.rsi
@@ -44,7 +44,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14MupRepresentativeCap
+  id: IS14ClothingHeadMupRepresentativeCap
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Minust/MupRepresentative/mup_representative_cap.rsi

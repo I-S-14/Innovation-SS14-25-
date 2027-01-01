@@ -2,7 +2,7 @@
 
 - type: entity
   parent: ClothingHeadBase
-  id: ClothingHeadIS14PostmanCap
+  id: IS14ClothingHeadPostmanCap
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Head/Cargo/Postman/postman_cap.rsi
@@ -11,8 +11,8 @@
     equippedState: equipped-HEAD
 
 - type: entity
-  parent: ClothingUniformJumpskirtIS14Base
-  id: ClothingUniformJumpskirtIS14Postman
+  parent: IS14ClothingUniformJumpskirtBase
+  id: IS14ClothingUniformJumpskirtPostman
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Cargo/Postman/postman_skirt.rsi
@@ -22,8 +22,8 @@
       path: /Audio/Items/jumpsuit_equip.ogg
 
 - type: entity
-  parent: ClothingUniformJumpsuitIS14Base
-  id: ClothingUniformJumpsuitIS14Postman
+  parent: IS14ClothingUniformJumpsuitBase
+  id: IS14ClothingUniformJumpsuitPostman
   components:
   - type: Sprite
     sprite: _IS14/Clothing/Uniforms/Cargo/Postman/postman.rsi

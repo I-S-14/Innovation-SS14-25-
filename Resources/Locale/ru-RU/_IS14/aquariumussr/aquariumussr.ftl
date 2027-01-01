@@ -1,6 +1,6 @@
 comp-aquarium-knock = Вы постучали по окну и, вероятно, напугали рыбок.
 comp-aquariumu-knock = кто-то постучал по окну и, вероятно, напугал рыбок.
-ent-Aquariumussr = аквариум СССП
+ent-IS14Aquariumussr = аквариум СССП
     .desc = Это аквариум с рыбами и крабом
-ent-Aquarium = аквариум
+ent-IS14Aquarium = аквариум
     .desc = Это аквариум

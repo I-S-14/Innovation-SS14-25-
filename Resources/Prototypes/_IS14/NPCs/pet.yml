@@ -1,5 +1,5 @@
 - type: entity
-  id: HoSDog
+  id: IS14HoSDog
   parent: MobCorgi
   name: hos dog
   description: powerfuel dog

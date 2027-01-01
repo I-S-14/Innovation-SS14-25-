@@ -5,9 +5,9 @@
   parent: FloorGold
   name: tiles-gold-rich
   sprite: /Textures/_IS14/Tiles/gold.png
-  itemDrop: FloorTileItemGoldRich
+  itemDrop: IS14FloorTileItemGoldRich
 - type: entity
-  id: FloorTileItemGoldRich
+  id: IS14FloorTileItemGoldRich
   parent: FloorTileItemGold
   name: gold rich tile
   components:
@@ -23,20 +23,20 @@
   id: FloorTileGoldRich
   parent: BaseTileStack
   name: stack-gold-rich-tile
-  spawn: FloorTileItemGoldRich
+  spawn: IS14FloorTileItemGoldRich
 - type: latheRecipe
   id: FloorTileItemGoldRich
   parent: FloorTileItemGold
-  result: FloorTileItemGoldRich
+  result: IS14FloorTileItemGoldRich
   iconPath: /Textures/_IS14/Tiles/gold.png
 - type: tile
   id: FloorSilverRich
   parent: FloorSilver
   name: tiles-silver-rich
   sprite: /Textures/_IS14/Tiles/silver.png
-  itemDrop: FloorTileItemSilverRich
+  itemDrop: IS14FloorTileItemSilverRich
 - type: entity
-  id: FloorTileItemSilverRich
+  id: IS14FloorTileItemSilverRich
   parent: FloorTileItemSilver
   name: silver rich tile
   components:
@@ -52,9 +52,9 @@
   id: FloorTileSilverRich
   parent: BaseTileStack
   name: stack-silver-rich-tile
-  spawn: FloorTileItemSilverRich
+  spawn: IS14FloorTileItemSilverRich
 - type: latheRecipe
   id: FloorTileItemSilverRich
   parent: FloorTileItemSilver
-  result: FloorTileItemSilverRich
+  result: IS14FloorTileItemSilverRich
   iconPath: /Textures/_IS14/Tiles/silver.png
