@@ -1,0 +1,15 @@
+- type: entity
+  parent: Bola
+  id: IS14MilitiaBola
+  components:
+  - type: Sprite
+    sprite: _IS14/Objects/Militia/bola.rsi
+    state: icon
+
+- type: entity
+  parent: SecurityWhistle
+  id: IS14MilitiaWhistle
+  components:
+  - type: Sprite
+    sprite: _IS14/Objects/Militia/whistle.rsi
+    state: icon

@@ -1,0 +1,8 @@
+- type: entity
+  parent: ClothingOuterArmorBasic
+  id: ClothingOuterArmorIS14TypeOne
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/OuterClothing/Armor/type_one.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/OuterClothing/Armor/type_one.rsi

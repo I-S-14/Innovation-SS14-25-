@@ -1,0 +1,71 @@
+- type: entity
+  parent: ClothingUniformJumpsuitIS14Base
+  id: ClothingUniformJumpsuitIS14ERTYellow
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Uniforms/ERT/yellow_uniform.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Uniforms/ERT/yellow_uniform.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadIS14ERTYellow
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Head/ERT/yellow_cap.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Head/ERT/yellow_cap.rsi
+
+- type: entity
+  parent: ClothingUniformJumpsuitIS14Base
+  id: ClothingUniformJumpsuitIS14ERTGreen
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Uniforms/ERT/green_uniform.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Uniforms/ERT/green_uniform.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadIS14ERTGreen
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Head/ERT/green_cap.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Head/ERT/green_cap.rsi
+
+- type: entity
+  parent: ClothingUniformJumpsuitIS14Base
+  id: ClothingUniformJumpsuitIS14ERTRed
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Uniforms/ERT/red_uniform.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Uniforms/ERT/red_uniform.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadIS14ERTRed
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Head/ERT/red_cap.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Head/ERT/red_cap.rsi
+
+- type: entity
+  parent: ClothingUniformJumpsuitIS14Base
+  id: ClothingUniformJumpsuitIS14ERTOrange
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Uniforms/ERT/orange_uniform.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Uniforms/ERT/orange_uniform.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadIS14ERTOrange
+  components:
+  - type: Sprite
+    sprite: _IS14/Clothing/Head/ERT/orange_cap.rsi
+  - type: Clothing
+    sprite: _IS14/Clothing/Head/ERT/orange_cap.rsi
